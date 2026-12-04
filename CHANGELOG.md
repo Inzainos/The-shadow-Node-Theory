@@ -8,6 +8,23 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [2.7.5] — 2026-11-04 (en desarrollo)
 
+### 2026-12-03 — Glosario con estatus A/B/C y salvedades de afirmaciones
+
+- Nuevo `docs/GLOSARIO_SNT.md`: términos del marco (A), propuestas del autor sin
+  operacionalizar (B) y analogías (C), con colisiones de nombre. No modifica el
+  marco v34 ni `claims.yaml`. Las fuentes que viven en Drive se marcan como no
+  versionadas.
+- `README.md`: la «separación perfecta» de ASI deja de citarse como resultado;
+  el Muro de 5 Eventos pasa de «umbral crítico» a afirmación de trabajo con la
+  salvedad de la medición honesta (gradiente, sin acantilado en 5); el LOO de
+  la tela en dominio (50.7%) lleva al lado su línea base mayoritaria (60.5%).
+  Ninguna cifra de `claims.yaml` cambia.
+- `papers/SNT_Colapso_Acoplado.md`: nota junto a ρ = −0.68 (correlación cruda
+  no significativa a nivel de dominio ni en la prueba pre-registrada).
+- `docs/ueno-2026-11-07/finanzas-mundo-snt.md`: se marca como retirada la
+  fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
+  «luz de costo» y el guion de video quedan pendientes.
+
 ### 2026-11-04 — Integración macro como variable exógena en eje u
 
 - `eje_u_permutacion_dimcor.py` genera ahora `eje_u_dimcor_crypto_macro_merged.csv`, uniendo por caso D2 con correlación del índice macro global anual.

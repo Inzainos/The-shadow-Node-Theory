@@ -32,7 +32,7 @@ Este documento somete Finanzas-mundo a la SNT con la plantilla por dominio (fluj
 | **Flujo** | Dinero y crédito entre países y dentro de cada sistema bancario: crédito al sector privado (% PIB), crédito/depósitos, morosidad (la parte dañada del flujo), reservas totales (el stock acumulado) | Dinero y crédito; fondos públicos en Ueno |
 | **Luz** | Capital regulatorio (Basilea 8%), capital/activos, provisiones/morosidad, Z-score (distancia a la insolvencia) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas |
 | **Hub** | Los acumuladores de reservas (Nivel 0: China 23.25% del mundo; Nivel 1: Japón, Suiza, EE. UU., India, Rusia, Arabia Saudita) | Continental, Itaú, Ueno (híbrido) |
-| **Sombra** | Los sistemas bancarios con señales de decaimiento (92 países con ≥1 señal; 19 con ≥3): mueven el mismo flujo sin pagar la luz (no provisionan, no capitalizan) | Empresa salvadora, cooperativa fuera de FGD, financiera que presta a su grupo |
+| **Sombra** | Los sistemas bancarios con señales de decaimiento (92 países con ≥1 señal; 19 con ≥3): mueven el mismo flujo sin pagar la luz (no provisionan, no capitalizan) [fórmula retirada por el autor, ver [glosario](../GLOSARIO_SNT.md)] | Empresa salvadora, cooperativa fuera de FGD, financiera que presta a su grupo |
 | **Puente** | Corresponsalía bancaria, centros offshore, corredores de remesas: conectan hub con sombra y cobran por traducir — **rol definido, NO medido con estos datos** (gap, §9) | Fintech wallet, casa de bolsa que coloca CDA |
 
 ## 2. FLUJO: qué se mide y por qué
@@ -88,7 +88,7 @@ Los hubs del sistema-mundo son los acumuladores de reservas. Niveles por cuota d
 
 ## 5. SOMBRA: fichas por nodo
 
-La sombra en Finanzas-mundo es el sistema bancario que mueve el mismo flujo sin pagar la luz: no provisiona, no capitaliza, deja que la morosidad crezca. **92 países tienen ≥1 señal de decaimiento; 19 tienen ≥3.** Las fichas se hacen por observables (qué dice la serie), no por lo que el país dice de su banca. **Todos los nodos sombra con ≥3 señales son Nivel 3** (<1% de las reservas mundiales): la deriva se concentra en los nodos chicos; los hubs (N0–N2) tienen como máximo 1 señal cada uno (ver §8).
+La sombra en Finanzas-mundo es el sistema bancario que mueve el mismo flujo sin pagar la luz [fórmula retirada por el autor, ver [glosario](../GLOSARIO_SNT.md)]: no provisiona, no capitaliza, deja que la morosidad crezca. **92 países tienen ≥1 señal de decaimiento; 19 tienen ≥3.** Las fichas se hacen por observables (qué dice la serie), no por lo que el país dice de su banca. **Todos los nodos sombra con ≥3 señales son Nivel 3** (<1% de las reservas mundiales): la deriva se concentra en los nodos chicos; los hubs (N0–N2) tienen como máximo 1 señal cada uno (ver §8).
 
 ### Chad (TCD) — 6 señales, el más deteriorado
 
