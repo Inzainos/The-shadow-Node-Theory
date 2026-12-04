@@ -183,6 +183,8 @@ Rango ~1,460×. WaMu ≈ 21 h valida contra el hecho real (toma del FDIC en ~48 
 también gobierna la forma de Δ** (el modo de colapso). La fricción es la palanca
 de los dos ejes.
 
+> **Nota (2026-12-03).** ρ = −0.68 (n = 714) es la correlación cruda por caso. No es significativa a nivel de dominio (ρ = −0.556, p = 0.25, n = 6 dominios) ni se sostuvo en la prueba pre-registrada con dominios nuevos (ρ = −0.131, p = 0.39). Ver `papers/CHANGELOG_marco.md` (2026-09-27) y la tabla «Qué se sostiene» del `README.md`.
+
 ### 6.4 Fricción operacionalizada (primer resultado)
 
 Test controlado dentro del cohorte financiero 2008 (mismo dominio y unidades).
@@ -307,6 +309,8 @@ SNT con estos marcos.
 2. **La fricción es la palanca de los dos ejes.** Gobierna **b** (velocidad de
    satelización, ρ=−0.68, n=714) y la **forma de Δ** (el modo de colapso). Una
    sola variable une "cómo dominas" y "cómo colapsas".
+
+   > **Nota (2026-12-03).** ρ = −0.68 (n = 714) es la correlación cruda por caso. No es significativa a nivel de dominio (ρ = −0.556, p = 0.25, n = 6 dominios) ni se sostuvo en la prueba pre-registrada con dominios nuevos (ρ = −0.131, p = 0.39). Ver `papers/CHANGELOG_marco.md` (2026-09-27) y la tabla «Qué se sostiene» del `README.md`.
 3. **Un solo principio genera todos los modos.** Mínima fricción = flujo
    gradiente sobre un paisaje de estabilidad; la geometría del campo de fricción
    (× trigger × piso) decide si el colapso es regulado, craquelado, caída-a-piso

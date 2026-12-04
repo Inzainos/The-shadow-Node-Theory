@@ -36,7 +36,7 @@ los CSV versionados con [`reconstruction_real/claims.yaml`](reconstruction_real/
 ![Campo φ](figures/campo_phi.png)
 
 **Capa 4 — Tela de incertidumbre**
-Tela integrada de 740 trayectorias con 699 series reales versionadas y 41 sombras. Métricas LOO dominio 50.7%, tono 66.2%.
+Tela integrada de 740 trayectorias con 699 series reales versionadas y 41 sombras. Métricas LOO dominio 50.7%, tono 66.2%. La línea base mayoritaria es 60.5% (dominio) y 63.8% (tono): en dominio la tela queda por debajo de la base ([baseline](reconstruction_real/audits/TELA_CLASIFICACION_BASELINE_2026-10-25.md)).
 
 ![Tela incertidumbre](figures/tela_incertidumbre.png)
 
@@ -46,7 +46,7 @@ Representación cimática de patrones de resonancia entre dominios, basada en co
 ![Tela simática](figures/tela_simática.png)
 
 **Índice de Soberanía Atómica ASI**
-`ASI = δH · α / F`. Computable desde datos de comportamiento. Umbral ASI >1 define soberanía; separación perfecta en datos HackerEarth. Operacionalización pendiente de validación independiente.
+`ASI = δH · α / F`. Computable desde datos de comportamiento. Umbral ASI >1 define soberanía (definición, no resultado validado; otros documentos citan 0.167, sin resolver). La «separación perfecta» en datos HackerEarth no está verificada de forma independiente y no se cita como resultado. Operacionalización pendiente de validación independiente. Ver [glosario](docs/GLOSARIO_SNT.md).
 
 **Formas de colapso y superlinealidad**
 - Entrada al radio de Roche → colapso abrupto, Δ negativo, A(τ) decreciente
@@ -87,7 +87,7 @@ Cymatic representation of resonance patterns
 | Dominio B no estimables | 290/446 |
 | Cointegración B detectada | 12.3% |
 | Mediana potencia EG | 45.9% |
-| Tela LOO dominio | 50.7% |
+| Tela LOO dominio | 50.7% (base mayoritaria 60.5%) |
 | ACO nulos AR(1) p | 0.013 |
 
 *Ver `reconstruction_real/claims.yaml` para verificación completa.*
@@ -119,7 +119,7 @@ EN: Domain comparison table above.
 **Dominio B Países**
 - Casos: 446, no estimables: 290
 - Cointegración detectada 12.3% vs 93.3% I(1)
-- Tela LOO dominio 50.7%, tono 66.2%
+- Tela LOO dominio 50.7%, tono 66.2% (base mayoritaria 60.5% / 63.8%)
 
 **Dominio E3 Epidémico**
 - 233/234 reproducibles
@@ -129,7 +129,7 @@ EN: Domain comparison table above.
 - Distribución D2 mostrada arriba, integración macro completada
 
 **Muro de los 5 eventos**
-Umbral crítico en dominios digital y genómico: usuarios con <5 tipos de evento distintos tienen >90% probabilidad de churn; en TCGA, 2-5% de pacientes presentan ≥5 eventos hub simultáneos definiendo el 5-Event Wall. Es el equivalente de diversidad funcional mínima para escapar de la satelización.
+Afirmación de trabajo (no umbral demostrado) en dominios digital y genómico: usuarios con <5 tipos de evento distintos tienen >90% probabilidad de churn; en TCGA, 2-5% de pacientes presentan ≥5 eventos hub simultáneos definiendo el 5-Event Wall. Es el equivalente de diversidad funcional mínima para escapar de la satelización. **Salvedad:** en una medición posterior con la población honesta de HackerEarth la relación es un gradiente suave, sin acantilado en 5 (<5 tipos: 97.4% de churn; ≥5: 86.2%; tasa base 92.7%, que vuelve casi vacío el «>90%»); esa medición vive en Drive y aún no está versionada. En finanzas, «tipo de evento» no está definido. Ver [glosario](docs/GLOSARIO_SNT.md).
 
 **Genomic Topologic Analyzer**
 Aplicación funcional de SNT en genómica: diagnóstico topológico hub-satélite, no mutacional. 51 pares hub-satélite, 976 casos TCGA validados, nivel 1 O(K) y nivel 2 escaneo por cromosoma. Repo independiente `/home/deamon/genomic_agent`. Ver README del agente para arquitectura Docker, guardrails y validación real.
@@ -385,7 +385,7 @@ Capa de proyección θ=(B,V,ρ,W,λ). Tono φ.
 | Trayectorias tela | 740 |
 | Series reales | 699 |
 | Sombras | 41 |
-| LOO dominio | 50.7% |
+| LOO dominio | 50.7% (base mayoritaria 60.5%) |
 | LOO tono φ | 66.2% |
 
 Figuras: `figures/tela_incertidumbre.png`, `figures/tela_simática.png`
