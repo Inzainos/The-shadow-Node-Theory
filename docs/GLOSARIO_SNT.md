@@ -151,6 +151,9 @@ Son los términos contra los que se definen los B. Sin ellos, los B quedan colga
 7. **«Retroceso» = «decaimiento»:** ¿se registra como sinónimo o es otra cosa?
 8. **Hub distribuidor:** ¿qué métrica lo prueba en cada dominio?
 9. **Lectura bipolar del muro:** ¿entra al marco o queda como propuesta para Ueno?
+10. **D-01 (Salud):** ¿hub y sombra de Salud? Elán no los definió; sin ellos no hay análisis pesado posible.
+11. **D-02 (Energía):** ¿flujo, hub, sombra y puente de Energía? Elán no los definió; solo la luz está definida.
+12. **«5 modos de decaimiento»:** nombre del autor, 2026-11-10 (advertencia en `taxonomia-llenada.md` §0); la taxonomía oficial del repo es «modos de colapso» (ACO-A). ¿Cuál nombre queda?
 
 ---
 

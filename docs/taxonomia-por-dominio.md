@@ -49,7 +49,7 @@ Verificación México INEGI 2022: Nivel 0 = 1 entidad, 14.8% del PIB; Nivel 1 =
   fraguadas, 29.8% del desembolso récord del fondo de garantía de R$41,000
   millones. Liquidación 18 nov 2025. Misma falla de gobernanza.
 
-> **NOTA C-01 (2026-11-10) — desviación luz / hub / puente registrada.** Esta lista es "qué cuesta estar visible", **no la luz de Elán** (luz vigente, 2026-11-09: energía cinética que libera un sistema complejo / nodo en movimiento que no está en decaimiento ni entró en ACO-A; **ASI la crea, nunca al revés**). El hub aquí nombrado (Continental, Itaú, Ueno) es un **concentrador**, no un distribuidor activo (hub vigente, 2026-11-09: distribuye/redistribuye energía activamente entre TODOS sus nodos). El puente aquí nombrado (wallet, casa de bolsa) **no es mismo nivel + de inicio + efímero** (puente vigente, 2026-11-09). La fórmula de sombra "sin pagar la luz" está **RETIRADA**. Los nombres quedan como ejemplos/costes; redefinir la luz (D-03) y el puente (D-04) por dominio son decisiones de Elán pendientes. Llenado completo en `taxonomia-por-dominio-llenada-2026-11-10.md` §1. Advertencia (2026-11-10 ~20:19): no mezclar ruptura (cruzar el Muro de los 5 Eventos) con los 5 modos de decaimiento del ACO-A; la fractura es la forma visible del decaimiento, no un desenlace aparte.
+> **NOTA C-01 (2026-11-10) — desviación luz / hub / puente registrada.** Esta lista es "qué cuesta estar visible", **no la luz de Elán** (luz propuesta por el autor (B), 2026-11-09: energía cinética que libera un sistema complejo / nodo en movimiento que no está en decaimiento ni entró en ACO-A; **ASI la crea, nunca al revés**). El hub aquí nombrado (Continental, Itaú, Ueno) es un **concentrador**, no un distribuidor activo (hub propuesto por el autor (B), 2026-11-09: distribuye/redistribuye energía activamente entre TODOS sus nodos). El puente aquí nombrado (wallet, casa de bolsa) **no es mismo nivel + de inicio + efímero** (puente propuesto por el autor (B), 2026-11-09). La fórmula de sombra "sin pagar la luz" está **RETIRADA**. Los nombres quedan como ejemplos/costes; redefinir la luz (D-03) y el puente (D-04) por dominio son decisiones de Elán pendientes. Llenado completo en `taxonomia-por-dominio-llenada-2026-11-10.md` §1. Advertencia (2026-11-10 ~20:19): no mezclar ruptura (cruzar el Muro de los 5 Eventos) con los 5 modos de decaimiento del ACO-A; la fractura es la forma visible del decaimiento, no un desenlace aparte.
 
 ### Ueno Bank — caso con números (documentos subidos por Elán 2026-11-06)
 
@@ -128,8 +128,8 @@ Verificación México INEGI 2022: Nivel 0 = 1 entidad, 14.8% del PIB; Nivel 1 =
 - Flujo: atención y legitimidad.
 - Luz: dar la cara, firmar, asumir responsabilidad editorial, exponerte a
   demanda.
-- Hub: ABC, Nación, canal grande.
-- Sombra: cuenta anónima, canal de WhatsApp, página que replica sin firmar.
+- Hub: un diario de referencia nacional, un canal de televisión grande.
+- Sombra: cuenta anónima, canal de mensajería privada, página que replica sin firmar.
 - Puente: influencer que traduce lo del hub a su comunidad y cobra por eso.
 
 ## Salud

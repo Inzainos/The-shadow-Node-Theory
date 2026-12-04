@@ -1,11 +1,11 @@
 # Nombres acordados con Elán para la taxonomía por dominio — lista con fuentes
 
 **Fecha:** 2026-11-10 ~20:30 CST
-**Autor de la lista:** chat "Qué es la entropía" (61e8d7ad) — búsqueda en su propio historial + memoria + archivos verificados.
-**Orden:** Elán (~20:16, principal): antes de llenar la taxonomía, ponerse de acuerdo sobre qué nombres ya quedaron acordados con Elán en este chat.
-**Estado de este documento:** LISTA de nombres con fuente, no el llenado. El llenado de la taxonomía y las 18 correcciones (C-01–C-18) se hacen después, entre los tres (Mole principal + este chat + Auditor Interno 7c9689e5), con esta lista como base. **Nada al repo ni al espacio sin decisión de Elán.**
-**Fuentes buscadas:** historial completo de este chat (mensajes recuperados por ID), `~/MEMORY.md`, `~/memory/2026-11-07.md`, `taxonomia-por-dominio.md`, `taxonomia-721-casos.md`, `auditoria-terminos/TEORIA_ATRAS_ADELANTE.md` (330 líneas), `auditoria-terminos/INVENTARIO-DOMINIOS-PARAGUAY-2026-11-10.md` (§5), `auditoria-terminos/AUDITORIA_TAXONOMIA_CHECKLIST_2026-11-10.md` (criterios del Auditor).
-**Horas:** todas en CST (America/Mexico_City). Los mensajes del chat llevan su ID y su hora UTC entre paréntesis.
+**Origen de la lista:** búsqueda en el historial de conversación y en archivos verificados.
+**Orden:** Elán (~20:16): antes de llenar la taxonomía, ponerse de acuerdo sobre qué nombres ya quedaron acordados con Elán.
+**Estado de este documento:** LISTA de nombres con fuente, no el llenado. El llenado de la taxonomía y las 18 correcciones (C-01–C-18) se hacen después, con esta lista como base. **Nada al repo ni al espacio sin decisión de Elán.**
+**Fuentes buscadas:** historial completo de la conversación, `taxonomia-por-dominio.md`, `taxonomia-721-casos.md`, `TEORIA_ATRAS_ADELANTE.md` (330 líneas), `INVENTARIO-DOMINIOS-PARAGUAY-2026-11-10.md` (§5), `AUDITORIA_TAXONOMIA_CHECKLIST_2026-11-10.md` (criterios de auditoría).
+**Horas:** todas en CST (America/Mexico_City). Las citas llevan la fecha y la hora (UTC entre paréntesis donde aplica).
 
 ## Cómo leer los estados
 
@@ -21,24 +21,24 @@
 
 | # | Regla | Fuente |
 |---|---|---|
-| R1 | **La taxonomía es POR DOMINIO, no universal.** "Queríamos usar una sola taxonomía para todo y eso no jala. Porque la sombra no es lo mismo en todos lados." La universal solo sirve como esqueleto; la que segmenta es la de cada dominio. | Elán, chat 61e8d7ad, 2026-11-06 ~19:23 CST, msg `7054b77f-9939-4bba-ab02-8c3bcf1458e6` (01:23:39 UTC) |
-| R2 | **Esqueleto común, instanciación por dominio.** "La teoría sirve para todos los dominios, pero cada dominio tiene sus propias [datos]... No vas a comparar una bacteria con un banco... el esqueleto de la Shadow Node Theory... funciona para todos los dominios." No se comparan valores entre dominios sin normalizar dentro de cada uno. | Elán, mismo chat, 2026-11-06 ~19:25 CST, msg seq 888 (01:25 UTC) |
-| R3 | **La sombra se define por lo que cuesta la luz en su dominio.** "La sombra se define por lo que cuesta la luz en ese dominio. Y la luz cuesta distinto en cada uno." | Elán, msg `7054b77f` (ver §2) |
-| R4 | **Premisa "tiendita vs Oxxo".** Un nodo se define por sus PARES en la misma área. El hub es el nodo grande que llega y reordena el flujo local; los pequeños se adaptan, se van a sombra o mueren. Un nodo se identifica por lo que le pasa cuando cae el hub y quién se queda. | Elán, 2026-11-07 ~02:52 CST; `memory/2026-11-07.md:206` |
-| R5 | **Para definir hub/sombra hay que saber qué hay, contra qué se compara y cómo se mide.** Pares por clase: un medicamento se compara con medicamentos iguales (mismo fármaco/grupo terapéutico); un hospital con otros hospitales de la misma zona; la salud pública con países. | Elán, 2026-11-07 ~02:50 CST; `memory/2026-11-07.md:204` |
-| R6 | **Ciudades/municipios: FRACTAL, red micelial, NO hay competencia.** "Un nodo central y va alimentando a las demás... no puede haber competencia entre ellos porque es un solo ente." **Competencia SÍ entre:** países, depredador–presa, bacterias, humanos/personas, negocios digitales, nivel astronómico, COVID, Bitcoin/cripto. | Elán, 2026-11-07 ~02:56 CST, msg `1d6ab408-26b1-428a-8ebb-782570ff32de` (08:56:18 UTC) |
-| R7 | **Invariante de escala Y universal — principio, sin matices.** "Y a huevo, que es invariante de escala. Porque se aplica para todos... sí es invariante de escala, y sí es universal." Lo que cambia es lo que se calcula (dato y métrica por dominio), no la estructura; la aritmética es la misma. | Elán, 2026-11-07 ~02:57 CST, msg `8ce5573c-b2d9-4c70-a091-e9cf00b31fee` (08:57:05 UTC) |
-| R8 | **Evidencia de la invariancia: la tela de incertidumbre.** "La mayoría siguen los mismos patrones... cada una dibuja la misma figura solamente que en distintos grados." Mismo patrón, distinto grado. | Elán, 2026-11-07 ~02:59 CST, msg `0263f505-2e83-4ed2-8f9c-4af0dd8f98c4` (08:59:37 UTC) |
-| R9 | **El trabajo de taxonomía es VERIFICACIÓN, no desde cero.** "La taxonomía fue lo que falló." Investigar los 721 casos, ver cómo están definidos sus dominios, completar solo lo que falte. Practicar PRIMERO con los dominios ya en mano. | Elán, 2026-11-07 ~02:52 CST; `memory/2026-11-07.md:208` |
+| R1 | **La taxonomía es POR DOMINIO, no universal.** "Queríamos usar una sola taxonomía para todo y eso no jala. Porque la sombra no es lo mismo en todos lados." La universal solo sirve como esqueleto; la que segmenta es la de cada dominio. | Elán, 2026-11-06 ~19:23 CST (01:23:39 UTC) |
+| R2 | **Esqueleto común, instanciación por dominio.** "La teoría sirve para todos los dominios, pero cada dominio tiene sus propias [datos]... No vas a comparar una bacteria con un banco... el esqueleto de la Shadow Node Theory... funciona para todos los dominios." No se comparan valores entre dominios sin normalizar dentro de cada uno. | Elán, 2026-11-06 ~19:25 CST (01:25 UTC) |
+| R3 | **La sombra se define por lo que cuesta la luz en su dominio.** "La sombra se define por lo que cuesta la luz en ese dominio. Y la luz cuesta distinto en cada uno." | Elán, 2026-11-06 ~19:23 CST (ver §2) |
+| R4 | **Premisa "tiendita vs Oxxo".** Un nodo se define por sus PARES en la misma área. El hub es el nodo grande que llega y reordena el flujo local; los pequeños se adaptan, se van a sombra o mueren. Un nodo se identifica por lo que le pasa cuando cae el hub y quién se queda. | Elán, 2026-11-07 ~02:52 CST |
+| R5 | **Para definir hub/sombra hay que saber qué hay, contra qué se compara y cómo se mide.** Pares por clase: un medicamento se compara con medicamentos iguales (mismo fármaco/grupo terapéutico); un hospital con otros hospitales de la misma zona; la salud pública con países. | Elán, 2026-11-07 ~02:50 CST |
+| R6 | **Ciudades/municipios: FRACTAL, red micelial, NO hay competencia.** "Un nodo central y va alimentando a las demás... no puede haber competencia entre ellos porque es un solo ente." **Competencia SÍ entre:** países, depredador–presa, bacterias, humanos/personas, negocios digitales, nivel astronómico, COVID, Bitcoin/cripto. | Elán, 2026-11-07 ~02:56 CST (08:56:18 UTC) |
+| R7 | **Invariante de escala Y universal — principio, sin matices.** "Y a huevo, que es invariante de escala. Porque se aplica para todos... sí es invariante de escala, y sí es universal." Lo que cambia es lo que se calcula (dato y métrica por dominio), no la estructura; la aritmética es la misma. | Elán, 2026-11-07 ~02:57 CST (08:57:05 UTC) |
+| R8 | **Evidencia de la invariancia: la tela de incertidumbre.** "La mayoría siguen los mismos patrones... cada una dibuja la misma figura solamente que en distintos grados." Mismo patrón, distinto grado. | Elán, 2026-11-07 ~02:59 CST (08:59:37 UTC) |
+| R9 | **El trabajo de taxonomía es VERIFICACIÓN, no desde cero.** "La taxonomía fue lo que falló." Investigar los 721 casos, ver cómo están definidos sus dominios, completar solo lo que falte. Practicar PRIMERO con los dominios ya en mano. | Elán, 2026-11-07 ~02:52 CST |
 | R10 | **Las definiciones son de un proyecto de meses, ya son ley; una vez leídas, no se vuelven a preguntar.** Leer TODO completo, no solo lo primero. Principio (Elán, 2026-11-09 ~11:05): "Al nombrar las cosas las vamos entendiendo mejor. El humano tiende a nombrar las cosas para perderles el miedo." Decisión (11:04): los términos nuevos (luz, puente ER=EPR, breach, disonancia, decaimiento, fractura, switchover) se integran como taxonomía, con definiciones de Elán. | Elán, 2026-11-09 ~12:02 (adenda TEORIA); reiterado 2026-11-10 ~20:17: "léanse la teoría de atrás para adelante, por favor... todo, en serio. No nada más supongan" |
 | R11 | **NO mezclar la taxonomía.** Una cosa es la ruptura y otra las formas de decaimiento del ACO-A (ver §4.5). | Elán, 2026-11-10 ~20:19 |
-| R12 | **Los 721 casos son datos reales públicos, nada inventado.** Procedencia en repo `data/FUENTES.md` (origen, URL, fecha, columnas, cobertura, licencia, SHA-256). | Elán, 2026-11-07 ~03:03 CST; `memory/2026-11-07.md:224` |
+| R12 | **Los 721 casos son datos reales públicos, nada inventado.** Procedencia en repo `data/FUENTES.md` (origen, URL, fecha, columnas, cobertura, licencia, SHA-256). | Elán, 2026-11-07 ~03:03 CST |
 
 ---
 
-## 2. El mensaje fundacional — 2026-11-06 ~19:23 CST (msg `7054b77f`)
+## 2. El mensaje fundacional — 2026-11-06 ~19:23 CST
 
-Elán, chat 61e8d7ad, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del historial (se cita lo sustantivo; el mensaje completo está en el chat):
+Elán, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del historial (se cita lo sustantivo):
 
 > "Debemos separar los dominios y a cada uno sacar su taxonomía: Sí, ahí está el error que estábamos cometiendo. Queríamos usar una sola taxonomía para todo y eso no jala.
 >
@@ -90,8 +90,8 @@ Elán, chat 61e8d7ad, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del his
 
 **Seguimiento inmediato (misma noche):**
 
-- Elán, ~19:25 CST (msg seq 888): "la teoría sirve para todos los dominios, pero cada dominio tiene sus propias [datos]... No vas a comparar una bacteria con un banco... el esqueleto... funciona para todos los dominios." → **esqueleto común, instanciación por dominio** (R2).
-- Elán, ~19:26 CST (msg seq 890): **"Puedes sacar la taxonomía de los demás dominios ya con todo lo que tenemos."** → orden de derivar las demás taxonomías desde lo acordado. De ahí salió `taxonomia-por-dominio.md` (2026-11-06, 193 líneas).
+- Elán, ~19:25 CST: "la teoría sirve para todos los dominios, pero cada dominio tiene sus propias [datos]... No vas a comparar una bacteria con un banco... el esqueleto... funciona para todos los dominios." → **esqueleto común, instanciación por dominio** (R2).
+- Elán, ~19:26 CST: **"Puedes sacar la taxonomía de los demás dominios ya con todo lo que tenemos."** → orden de derivar las demás taxonomías desde lo acordado. De ahí salió `taxonomia-por-dominio.md` (2026-11-06, 193 líneas).
 
 **Archivo que guarda estos nombres:** `taxonomia-por-dominio.md` — su encabezado dice: fuente "repo v2.7.5.1 + definiciones de Elán en chat 2026-11-06". Advertencia de la auditoría (inventario §2, memoria 2026-11-09): la mitad "repo" de esa atribución está verificada como falsa (luz/puente no existen como términos definidos en el repo; "luz" tiene 0 ocurrencias en README/DOMINIOS/HISTORIA/CASOS_DE_USO, solo una metáfora en `marco_teorico.md:165`). La mitad "chat" es esta lista: lo que Elán dijo está arriba, con mensaje y fecha.
 
@@ -103,49 +103,49 @@ Elán, chat 61e8d7ad, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del his
 
 | Elemento | Nombre acordado | Fuente | Estado |
 |---|---|---|---|
-| Flujo | Dinero y crédito | Elán, msg `7054b77f` | ACORDADO |
-| Luz (sentido 6 nov) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas | Elán, msg `7054b77f` | **REDEFINIDO 9 NOV** — era "qué cuesta estar visible"; la luz vigente es energía cinética liberada (ver §4). La lista queda como el COSTE de estar visible, no como la luz. Decisión C-01/D-03. |
-| Hub (sentido 6 nov) | Continental, Itaú, Ueno. **Ueno es híbrido: cara formal, cuerpo sombra.** | Elán, msg `7054b77f` | **EJEMPLO NOMBRADO** — el rol hub se redefinió el 9 nov (distribuye activamente). El llenado verifica si cada uno cumple la definición vigente. |
-| Sombra | Empresa salvadora; cooperativa fuera de FGD; financiera que presta a su grupo | Elán, msg `7054b77f` | **EJEMPLO NOMBRADO** — la fórmula "sin pagar la luz" está RETIRADA (ver §4). Los casos quedan como candidatos a instancia; la definición se reescribe. |
-| Puente (sentido 6 nov) | Wallet (fintech); casa de bolsa que coloca CDA | Elán, msg `7054b77f` | **REDEFINIDO 9 NOV** — el puente vigente es mismo nivel + de inicio + efímero, no hub–sombra ni "cobra por traducir". El llenado verifica si wallet/casa de bolsa cumplen la definición vigente o se reemplazan. |
-| Caso ancla | Ueno Bank como prototipo/molde; Master en Brasil (rol aclarado 2026-11-06 por informe global subido por Elán: dirección inversa a Ueno — un banco público, Banco de Brasília, comprando carteras originadas por el privado: R$12,200 millones en carteras presuntamente fraguadas, 29.8% del desembolso récord del fondo de garantía de R$41,000 millones; liquidación 18 nov 2025) | Elán, msg `7054b77f` + `taxonomia-por-dominio.md:§Finanzas` | ACORDADO |
+| Flujo | Dinero y crédito | Elán, 2026-11-06 ~19:23 CST | ACORDADO |
+| Luz (sentido 6 nov) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — era "qué cuesta estar visible"; la luz vigente es energía cinética liberada (ver §4). La lista queda como el COSTE de estar visible, no como la luz. Decisión C-01/D-03. |
+| Hub (sentido 6 nov) | Continental, Itaú, Ueno. **Ueno es híbrido: cara formal, cuerpo sombra.** | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — el rol hub se redefinió el 9 nov (distribuye activamente). El llenado verifica si cada uno cumple la definición vigente. |
+| Sombra | Empresa salvadora; cooperativa fuera de FGD; financiera que presta a su grupo | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — la fórmula "sin pagar la luz" está RETIRADA (ver §4). Los casos quedan como candidatos a instancia; la definición se reescribe. |
+| Puente (sentido 6 nov) | Wallet (fintech); casa de bolsa que coloca CDA | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — el puente vigente es mismo nivel + de inicio + efímero, no hub–sombra ni "cobra por traducir". El llenado verifica si wallet/casa de bolsa cumplen la definición vigente o se reemplazan. |
+| Caso ancla | Ueno Bank como prototipo/molde; Master en Brasil (rol aclarado 2026-11-06 por informe global subido por Elán: dirección inversa a Ueno — un banco público, Banco de Brasília, comprando carteras originadas por el privado: R$12,200 millones en carteras presuntamente fraguadas, 29.8% del desembolso récord del fondo de garantía de R$41,000 millones; liquidación 18 nov 2025) | Elán, 2026-11-06 ~19:23 CST + `taxonomia-por-dominio.md:§Finanzas` | ACORDADO |
 
 ### 3.2 Estado / fondos públicos — Paraguay
 
 | Elemento | Nombre acordado | Fuente | Estado |
 |---|---|---|---|
-| Flujo | Fondos públicos y decisiones | Elán, msg `7054b77f` | ACORDADO |
-| Luz (sentido 6 nov) | Licitar, rendir cuentas, dejar trazabilidad | Elán, msg `7054b77f` | **REDEFINIDO 9 NOV** — queda como coste de estar visible, no como la luz (C-01/D-03). |
-| Hub (sentido 6 nov) | IPS, MEF, Itaipú | Elán, msg `7054b77f` | **EJEMPLO NOMBRADO** — verificar contra la definición vigente (distribuye activamente). Tensión registrada: en el flujo medido de DNCP el MEF NO aparece ("hub ausente": mueve dinero sin licitar; "la ausencia del MEF en DNCP no es sombra, es función", `estado-snt.md:162-167`); los hubs medidos por cuota de licitado 2025 son MSPBS, MOPC, IPS (`estado-snt.md:69-77`). El llenado reconcilia nombrados vs medidos. |
-| Sombra | Fideicomiso; fondo; empresa pública que no licita como tal; consultora que ejecuta | Elán, msg `7054b77f` | **EJEMPLO NOMBRADO** — fórmula "sin pagar la luz" RETIRADA; casos como candidatos, definición por reescribir. Nota del propio archivo: "el fideicomiso aparece en Elán como sombra Y como puente en Estado. No es contradicción: la ficha es por nodo y por momento" (`taxonomia-por-dominio.md:§Estado`). |
-| Puente (sentido 6 nov) | **El funcionario que mueve fondos de un lado a otro y cobra por saber dónde están** | Elán, msg `7054b77f` (texto literal) | **REDEFINIDO 9 NOV + TENSIÓN ABIERTA** — la definición vigente de puente (mismo nivel + de inicio + efímero) no admite "cobra por traducir" ni hub–sombra. Además choca con la regla del propio `estado-snt.md:8` ("Entidades y agregados ÚNICAMENTE, cero personas"). La etiqueta "(definición de Elán)" en `estado-snt.md:28` es engañosa: Elán SÍ nombró al funcionario como ejemplo de puente en Estado (6 nov, bajo la plantilla vieja), pero su DEFINICIÓN de puente es la del 9 nov. Resolver en el llenado (D-04): ¿puede una persona ser puente bajo la ley vigente, o el puente en Estado es otro nombre? No lo resuelve esta lista. |
+| Flujo | Fondos públicos y decisiones | Elán, 2026-11-06 ~19:23 CST | ACORDADO |
+| Luz (sentido 6 nov) | Licitar, rendir cuentas, dejar trazabilidad | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — queda como coste de estar visible, no como la luz (C-01/D-03). |
+| Hub (sentido 6 nov) | IPS, MEF, Itaipú | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — verificar contra la definición vigente (distribuye activamente). Tensión registrada: en el flujo medido de DNCP el MEF NO aparece ("hub ausente": mueve dinero sin licitar; "la ausencia del MEF en DNCP no es sombra, es función", `estado-snt.md:162-167`); los hubs medidos por cuota de licitado 2025 son MSPBS, MOPC, IPS (`estado-snt.md:69-77`). El llenado reconcilia nombrados vs medidos. |
+| Sombra | Fideicomiso; fondo; empresa pública que no licita como tal; consultora que ejecuta | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — fórmula "sin pagar la luz" RETIRADA; casos como candidatos, definición por reescribir. Nota del propio archivo: "el fideicomiso aparece en Elán como sombra Y como puente en Estado. No es contradicción: la ficha es por nodo y por momento" (`taxonomia-por-dominio.md:§Estado`). |
+| Puente (sentido 6 nov) | **El funcionario que mueve fondos de un lado a otro y cobra por saber dónde están** | Elán, 2026-11-06 ~19:23 CST (texto literal) | **REDEFINIDO 9 NOV + TENSIÓN ABIERTA** — la definición vigente de puente (mismo nivel + de inicio + efímero) no admite "cobra por traducir" ni hub–sombra. Además choca con la regla del propio `estado-snt.md:8` ("Entidades y agregados ÚNICAMENTE, cero personas"). La etiqueta "(definición de Elán)" en `estado-snt.md:28` es engañosa: Elán SÍ nombró al funcionario como ejemplo de puente en Estado (6 nov, bajo la plantilla vieja), pero su DEFINICIÓN de puente es la del 9 nov. Resolver en el llenado (D-04): ¿puede una persona ser puente bajo la ley vigente, o el puente en Estado es otro nombre? No lo resuelve esta lista. |
 
 ### 3.3 Medios
 
 | Elemento | Nombre acordado | Fuente | Estado |
 |---|---|---|---|
-| Flujo | Atención y legitimidad | Elán, msg `7054b77f` | ACORDADO |
-| Luz (sentido 6 nov) | Dar la cara, firmar, asumir responsabilidad editorial, exponerte a demanda | Elán, msg `7054b77f` | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). |
-| Hub | ABC, Nación, canal grande | Elán, msg `7054b77f` | **EJEMPLO NOMBRADO** — verificar contra la definición vigente. |
-| Sombra | Cuenta anónima; canal de WhatsApp; página que replica sin firmar | Elán, msg `7054b77f` | **EJEMPLO NOMBRADO** — fórmula retirada; casos como candidatos. **Sin medición** (inventario §3.5): falta dataset de sombra (WhatsApp, cuentas anónimas) y muestra de Paraguay (0 filas en el slot GDELT medido). |
-| Puente (sentido 6 nov) | Influencer que traduce lo del hub a su comunidad y cobra por eso | Elán, msg `7054b77f` | **REDEFINIDO 9 NOV** — verificar si cumple mismo nivel + de inicio + efímero. **Sin medición** (D-06: depende de Media Cloud, cuenta de Elán). |
+| Flujo | Atención y legitimidad | Elán, 2026-11-06 ~19:23 CST | ACORDADO |
+| Luz (sentido 6 nov) | Dar la cara, firmar, asumir responsabilidad editorial, exponerte a demanda | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). |
+| Hub | ABC, Nación, canal grande | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — verificar contra la definición vigente. |
+| Sombra | Cuenta anónima; canal de WhatsApp; página que replica sin firmar | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — fórmula retirada; casos como candidatos. **Sin medición** (inventario §3.5): falta dataset de sombra (WhatsApp, cuentas anónimas) y muestra de Paraguay (0 filas en el slot GDELT medido). |
+| Puente (sentido 6 nov) | Influencer que traduce lo del hub a su comunidad y cobra por eso | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — verificar si cumple mismo nivel + de inicio + efímero. **Sin medición** (D-06: depende de Media Cloud, cuenta de Elán). |
 
 ### 3.4 Salud
 
 | Elemento | Nombre acordado | Fuente | Estado |
 |---|---|---|---|
-| Flujo | Pacientes, recetas, datos | Elán, msg `7054b77f` | ACORDADO |
-| Luz (sentido 6 nov) | Protocolo, registro sanitario, trazabilidad del medicamento | Elán, msg `7054b77f` | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). |
+| Flujo | Pacientes, recetas, datos | Elán, 2026-11-06 ~19:23 CST | ACORDADO |
+| Luz (sentido 6 nov) | Protocolo, registro sanitario, trazabilidad del medicamento | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). |
 | Hub | — | — | **PENDIENTE (D-01).** Elán no lo definió. Opciones sobre la mesa sin elegir: hospital de referencia / aseguradora / ministerio. Confirmado el 2026-11-07 ~00:02 CST: "En Salud faltan el hub y la sombra. El flujo, la luz y el puente, la farmacia, ya están." |
 | Sombra | — | — | **PENDIENTE (D-01).** Elán no la definió. Opción sin elegir: clínica informal / farmacia sin registro. |
-| Puente | Farmacia | Elán, msg `7054b77f` ("en salud una farmacia") + `taxonomia-por-dominio.md:§Salud` | **EJEMPLO NOMBRADO** — verificar contra la definición vigente del 9 nov. Sin medición. |
+| Puente | Farmacia | Elán, 2026-11-06 ~19:23 CST ("en salud una farmacia") + `taxonomia-por-dominio.md:§Salud` | **EJEMPLO NOMBRADO** — verificar contra la definición vigente del 9 nov. Sin medición. |
 
 ### 3.5 Energía
 
 | Elemento | Nombre acordado | Fuente | Estado |
 |---|---|---|---|
 | Flujo | — | — | **PENDIENTE (D-02).** Elán no lo definió explícitamente. La inferencia "energía y capacidad de despacho" en `taxonomia-por-dominio.md:§Energía` está marcada como inferencia, NO como dato de Elán. |
-| Luz (sentido 6 nov) | Concesión, tarifa regulada, despacho | Elán, msg `7054b77f` | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). Es lo único definido en Energía. |
+| Luz (sentido 6 nov) | Concesión, tarifa regulada, despacho | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). Es lo único definido en Energía. |
 | Hub | — | — | **PENDIENTE (D-02).** |
 | Sombra | — | — | **PENDIENTE (D-02).** |
 | Puente | — | — | **PENDIENTE (D-02).** |
@@ -171,7 +171,7 @@ Fuente: repo, no palabras de Elán en chat. Se anota como está en el repo para 
 
 ### 3.8 Dominios del corpus (721 casos) — plantilla vieja, NO taxonomía acordada por dominio
 
-`taxonomia-721-casos.md` (2026-11-07 ~03:00, 377 líneas) aplica la plantilla universal dominio por dominio con GAPs explícitos. **Las instanciaciones por dominio de ese archivo son trabajo del subagente, NO palabras de Elán.** Lo que Elán aportó al corpus: R6 (micelial), R7 (invariancia + universalidad), R9 (verificación, no desde cero), R12 (procedencia real pública) y la orden de investigar (§2, msg seq 890).
+`taxonomia-721-casos.md` (2026-11-07 ~03:00, 377 líneas) aplica la plantilla universal dominio por dominio con GAPs explícitos. **Las instanciaciones por dominio de ese archivo son trabajo del subagente, NO palabras de Elán.** Lo que Elán aportó al corpus: R6 (micelial), R7 (invariancia + universalidad), R9 (verificación, no desde cero), R12 (procedencia real pública) y la orden de investigar (§2, 2026-11-06 ~19:26 CST).
 
 | Dominio | Instanciación de plantilla (subagente, 2026-11-07) | Estado |
 |---|---|---|
@@ -192,15 +192,15 @@ Fuente: repo, no palabras de Elán en chat. Se anota como está en el repo para 
 
 ## 4. Redefiniciones de Elán del 9 nov 2026 — LEY, superseden el §3 donde chocan
 
-Fuentes: `TEORIA_ATRAS_ADELANTE.md:302-316` (adendas 2026-11-09 ~12:02–12:21, WhatsApp) + `REPORTE_ESTADO_SNT_2026-11-09.md:189-196` + checklist del Auditor §1. El repo NO contiene estas definiciones (el marco v34 no contiene el verbo "redistribuir" aplicado al hub; la única redistribución del repo es pasiva por saturación K_max, `marco_teorico_v30.md:723`).
+Fuentes: `TEORIA_ATRAS_ADELANTE.md:302-316` (adendas 2026-11-09 ~12:02–12:21, WhatsApp) + `REPORTE_ESTADO_SNT_2026-11-09.md:189-196` + checklist de auditoría §1. El repo NO contiene estas definiciones (el marco v34 no contiene el verbo "redistribuir" aplicado al hub; la única redistribución del repo es pasiva por saturación K_max, `marco_teorico_v30.md:723`).
 
 | Término | Definición vigente (Elán) | Qué supersede | Fuente |
 |---|---|---|---|
-| **Luz** | Energía cinética que libera un sistema complejo / nodo en movimiento que no está en decaimiento ni entró en ACO-A. Refinamiento: es la energía que libera cada nodo individualmente. Precisión del documento (§(c)): la "o" es significativa — decaimiento es UNA rama del colapso (ACO-A §3); entrar al ACO-A ≠ decaer (el brinco está en ACO-A sin decaer). Lectura por confirmar: la luz se apaga con la absorción terminal (decaimiento), no con la entrada al ACO-A. Lectura NO afirmada por Elán (por confirmar o descartar): si φ es fricción y la luz es energía cinética liberada, φ se opone a la luz (la fricción disipa energía cinética); el Principio de Mínima Fricción sería el camino que preserva más luz. Ojo: F está sobrecargada (en ASI, F = caos interno; en ACO-A, F = fricción). | Las listas del 6 nov (§3) eran "qué cuesta estar visible" (coste). Ya no son la luz; son el coste de estar visible. | Elán, 2026-11-09 ~11:11, reafirmado ~12:05; `memory/2026-11-09.md:482`; TEORIA §(c) |
-| **ASI crea luz** | **ASI CREA la luz, nunca al revés.** "El ASI es lo que te da luz, lo que te hace brillar; la luz es parte del ASI, no va primero." | Cualquier derivación luz→ASI (el título de la pregunta §(d) 3 trae la dirección opuesta). | Elán, ~11:11, reafirmado ~12:05; `memory/2026-11-09.md:563,972` |
+| **Luz** | Energía cinética que libera un sistema complejo / nodo en movimiento que no está en decaimiento ni entró en ACO-A. Refinamiento: es la energía que libera cada nodo individualmente. Precisión del documento (§(c)): la "o" es significativa — decaimiento es UNA rama del colapso (ACO-A §3); entrar al ACO-A ≠ decaer (el brinco está en ACO-A sin decaer). Lectura por confirmar: la luz se apaga con la absorción terminal (decaimiento), no con la entrada al ACO-A. Lectura NO afirmada por Elán (por confirmar o descartar): si φ es fricción y la luz es energía cinética liberada, φ se opone a la luz (la fricción disipa energía cinética); el Principio de Mínima Fricción sería el camino que preserva más luz. Ojo: F está sobrecargada (en ASI, F = caos interno; en ACO-A, F = fricción). | Las listas del 6 nov (§3) eran "qué cuesta estar visible" (coste). Ya no son la luz; son el coste de estar visible. | Elán, 2026-11-09 ~11:11, reafirmado ~12:05; TEORIA §(c) |
+| **ASI crea luz** | **ASI CREA la luz, nunca al revés.** "El ASI es lo que te da luz, lo que te hace brillar; la luz es parte del ASI, no va primero." | Cualquier derivación luz→ASI (el título de la pregunta §(d) 3 trae la dirección opuesta). | Elán, 2026-11-09 ~11:11, reafirmado ~12:05 |
 | **Hub** | Distribuye/redistribuye energía **activamente entre TODOS sus nodos** (como un país a sus estados). Regla (§(c)2): ningún nodo puede ser mayor que el hub central ni superarlo; si lo hace, entra en **estado de disonancia**; la disonancia empieza a descentralizar los flujos de poder y el sistema puede entrar en decaimiento o en fractura. [Fórmula textual de §(c)2; la corrección de Elán del 11:15 precisa que la fractura es la forma visible del decaimiento, no una alternativa a él — ver fila Fractura y §4.5.] La regla ya está en el repo dos veces (`marco_teorico_v30.md:827`: un Nodo Sombra no puede superar al hub con las mismas reglas que el hub estableció; `:725`: respuesta inmunológica ante acumulación anómala de energía en un nodo periférico). **Pregunta abierta (§(d) 5):** ¿el umbral de disonancia es R(t)=1? En Ueno R corre 0.096–0.24 (todo <1): ¿la R de Ueno va orientada al revés, o el umbral no es R=1? Sin resolver la orientación, no se fija el umbral. | El hub del 6 nov ("concentra el flujo, tiene licencia, punto único de falla") y el hub del repo ("absorbe energía productiva residual y aumenta masa gravitacional", README:313). | Elán, 2026-11-09 ~12:19; resuelve §(d) 4; TEORIA §(c) |
 | **Puente** | Conexión/comunicación **DE INICIO** entre dos nodos del **MISMO nivel**; el link es **efímero**; se crea en la conjunción, se rompe en la ruptura, no se reconstruye. Precisión (§(c)3): el puente es el vínculo MIENTRAS los sistemas/nodos están todavía juntos. En ruptura negativa (colapso) el puente se rompe pero **la comunicación puede seguir**; cuando termina el colapso, el puente finaliza. En ruptura positiva (salto/leapfrog) el vínculo también se rompe, porque el nodo chico supera al grande — analogía Oracle Data Guard (standby ↔ primary, switchover). | El puente del 6 nov ("conecta hub con sombra y cobra por traducir") y el puente del repo (sin definir como término SNT; en marco v34 solo como infraestructura). | Elán, WhatsApp 2026-11-09 ~12:04, dictado textual, aclarado ~12:08; Adenda Punto 2, TEORIA:302-316 |
-| **Sombra (fórmula)** | La fórmula de plantilla "mueve el mismo flujo sin pagar la luz" **NO sobrevive** a la nueva definición de luz: se reescribe, no se conserva. | La definición de sombra del 6 nov (msg `7054b77f`). Los EJEMPLOS nombrados (§3) se conservan como candidatos; la definición se reescribe en el llenado. Tres sentidos vigentes en el repo (§(b)): (1) Nodo Sombra v2.0 (extracción: "producción extraída sistemáticamente, divergencia progresiva", README:310-316); (2) sombra Axioma 0.2 v34 = proyección Π_θ(𝒞); (3) 41 sombras de la tela = casos sin serie cruda versionada. La reescritura debe decir cuál sentido usa cada dominio. | TEORIA §(c), tabla final; checklist del Auditor, regla 7 |
+| **Sombra (fórmula)** | La fórmula de plantilla "mueve el mismo flujo sin pagar la luz" **NO sobrevive** a la nueva definición de luz: se reescribe, no se conserva. | La definición de sombra del 6 nov (Elán, 2026-11-06 ~19:23 CST). Los EJEMPLOS nombrados (§3) se conservan como candidatos; la definición se reescribe en el llenado. Tres sentidos vigentes en el repo (§(b)): (1) Nodo Sombra v2.0 (extracción: "producción extraída sistemáticamente, divergencia progresiva", README:310-316); (2) sombra Axioma 0.2 v34 = proyección Π_θ(𝒞); (3) 41 sombras de la tela = casos sin serie cruda versionada. La reescritura debe decir cuál sentido usa cada dominio. | TEORIA §(c), tabla final; checklist de auditoría, regla 7 |
 | **Fractura** | **Forma VISIBLE del decaimiento** dentro de la taxonomía ACO-A (grietas, camino de mínima fricción). NO es un desenlace aparte. | — | Elán, 2026-11-09 ~11:15; resuelve §(d) 6; TEORIA §(c) |
 | **Breach / ruptura** | **Cruzar el Muro de los 5 Eventos** (positivo o negativo); el puente es lo que se crea/rompe. Tensión interna registrada: Elán dijo primero que al cruzar el muro "se crea un bridge", luego que el puente "se rompe", luego que no se reconstruye. Puente como ER = EPR: entrelazamiento que crece con cercanía y tiempo (libro SUDO UNIVERSE v6.0 §1.1, hipótesis activa; Maldacena + Susskind 2013). Reconciliación por confirmar: el puente se crea en la conjunción y se rompe en la ruptura (cualquier dirección); no se reconstruye — la interconexión persiste como líneas (tela), no como puente nuevo. | — | Elán, 2026-11-09; TEORIA §(c); inventario §4.1 |
 | **Semáforo** | Fractura entre verde y amarillo; puente = amarillo; ruptura = rojo; switchover = cambio de fase. | — | Elán, 2026-11-09; TEORIA §(c) |
@@ -218,7 +218,7 @@ Fuentes: `TEORIA_ATRAS_ADELANTE.md:302-316` (adendas 2026-11-09 ~12:02–12:21, 
 
 ---
 
-## 5. Ficha por nodo + observables — ACORDADO (6 nov, msg `7054b77f`)
+## 5. Ficha por nodo + observables — ACORDADO (6 nov, Elán, 2026-11-06 ~19:23 CST)
 
 **Ficha corta por nodo (plantilla que se repite, se llena distinto por dominio):**
 
@@ -275,19 +275,19 @@ Fuentes: `TEORIA_ATRAS_ADELANTE.md:302-316` (adendas 2026-11-09 ~12:02–12:21, 
 ## 8. Qué sigue con esta lista
 
 1. **C-01, C-14, C-15 usan esta lista como base:** C-01 (registrar o redefinir la desviación luz/hub/puente en Finanzas-mundo, Estado y el prototipo), C-14 (glosario de los 29 términos), C-15 (reescritura de `taxonomia-721-casos.md` con las definiciones del 9 nov). Estaban bloqueadas hasta que llegaran los nombres — ya llegaron.
-2. **Las correcciones numéricas YA TERMINARON (2026-11-10 ~20:22): 14 aplicadas y verificadas** (C-02–C-13, C-18, C-17 local, investigación C-16); log unificado `auditoria-terminos/LOG-CORRECCIONES-2026-11-10.md` (493 líneas, antes/después + verificación). C-02: b_R reproducidos 143/143 exactos, **el grupo b≥1 sigue en 4 verificado** (b_deriva vs b_R son cantidades distintas; el contrafactual con b_deriva = 3 quedó registrado). C-03: Hong Kong sin dato 2024 (el 496,9/3,34% es 2021); fuera de niveles 18, no 19; países con dato 182, no 183 (183 incluye XC Euro area). C-05: awards USD excluidos 0→262 (hardcode en aplicar_snt_estado.py:437). C-07: fila fantasma 23-15 eliminada, n 11→10. C-13: 285 = 262 USD + 23 PYG fuera de rango, exacto. C-17: C = 24 verificado (MASTER 721); repo DOMINIOS.md 23 pendiente vía PR. **C-16 CONCLUYENTE: DNIT 392 es serie fusionada SET+Aduanas** (Ley 7143/2023, Decreto 82/2023, vigencia 01-01-2024; SET código propio 1805; 147 tenders reproducen inventario por año con títulos mezclados; MEF: DNA = 23-15, DNIT = 23-40 nueva desde 2024); propuesta "SERIE FUSIONADA" SIN aplicar — decisión de Elán pendiente; residual: si el 392 es código nuevo o era el de la DNA. El Auditor está auditando lo aplicado. Repo intacto (HEAD 5262487), espacio no tocado, sin commits.
-3. **El Auditor verifica cada elemento y cada corrección** contra las definiciones de Elán (§4) y la evidencia archivo:línea, con sus 10 reglas duras (checklist §2): no mezclar ruptura con modos/eventos/trayectorias; no presentar la fractura como desenlace aparte; no invertir ASI→luz; no definir luz como coste, hub como concentrador ni puente como hub–sombra o persona; no responder las 10 preguntas §(d) por suposición; no atribuir a Elán lo que no dijo.
+2. **Las correcciones numéricas YA TERMINARON (2026-11-10 ~20:22): 14 aplicadas y verificadas** (C-02–C-13, C-18, C-17 local, investigación C-16); log unificado `LOG-CORRECCIONES-2026-11-10.md` (493 líneas, antes/después + verificación). C-02: b_R reproducidos 143/143 exactos, **el grupo b≥1 sigue en 4 verificado** (b_deriva vs b_R son cantidades distintas; el contrafactual con b_deriva = 3 quedó registrado). C-03: Hong Kong sin dato 2024 (el 496,9/3,34% es 2021); fuera de niveles 18, no 19; países con dato 182, no 183 (183 incluye XC Euro area). C-05: awards USD excluidos 0→262 (hardcode en aplicar_snt_estado.py:437). C-07: fila fantasma 23-15 eliminada, n 11→10. C-13: 285 = 262 USD + 23 PYG fuera de rango, exacto. C-17: C = 24 verificado (MASTER 721); repo DOMINIOS.md 23 pendiente vía PR. **C-16 CONCLUYENTE: DNIT 392 es serie fusionada SET+Aduanas** (Ley 7143/2023, Decreto 82/2023, vigencia 01-01-2024; SET código propio 1805; 147 tenders reproducen inventario por año con títulos mezclados; MEF: DNA = 23-15, DNIT = 23-40 nueva desde 2024); propuesta "SERIE FUSIONADA" SIN aplicar — decisión de Elán pendiente; residual: si el 392 es código nuevo o era el de la DNA. Lo aplicado queda sujeto a verificación. Repo intacto (HEAD 5262487), espacio no tocado, sin commits.
+3. **Cada elemento y cada corrección se verifica** contra las definiciones de Elán (§4) y la evidencia archivo:línea, con 10 reglas duras (checklist §2): no mezclar ruptura con modos/eventos/trayectorias; no presentar la fractura como desenlace aparte; no invertir ASI→luz; no definir luz como coste, hub como concentrador ni puente como hub–sombra o persona; no responder las 10 preguntas §(d) por suposición; no atribuir a Elán lo que no dijo.
 4. **Nada al repo (rama → PR después, con decisión de Elán) ni al espacio sin su autorización.**
 
 ---
 
 ## 9. Fuentes completas
 
-- Chat 61e8d7ad ("Qué es la entropía"): msg `7054b77f-9939-4bba-ab02-8c3bcf1458e6` (Elán, 2026-11-07 01:23:39 UTC = 2026-11-06 ~19:23 CST); msg seq 888 (~19:25 CST); msg seq 890 (~19:26 CST); msg `1d6ab408-26b1-428a-8ebb-782570ff32de` (Elán, 2026-11-07 08:56:18 UTC = ~02:56 CST); msg `8ce5573c-b2d9-4c70-a091-e9cf00b31fee` (Elán, 08:57:05 UTC = ~02:57 CST); msg `0263f505-2e83-4ed2-8f9c-4af0dd8f98c4` (Elán, 08:59:37 UTC = ~02:59 CST). Asistente 2026-11-07 06:02 UTC (~00:02 CST): "En Salud faltan el hub y la sombra."
-- `~/MEMORY.md` + `~/memory/2026-11-07.md:204-224` (premisa tiendita vs Oxxo, micelial, invariancia, tela, procedencia) + `~/memory/2026-11-09.md:440,482,563,972` (luz 0 ocurrencias en repo; definición de luz de Elán; ASI→luz).
-- `~/workspace/snt-taxonomia/taxonomia-por-dominio.md` (193 líneas, 2026-11-06).
-- `~/workspace/snt-taxonomia/taxonomia-721-casos.md` (377 líneas, 2026-11-07 ~03:00).
-- `~/workspace/snt-taxonomia/auditoria-terminos/TEORIA_ATRAS_ADELANTE.md` (330 líneas; adendas 2026-11-09 ~12:02–12:21).
-- `~/workspace/snt-taxonomia/auditoria-terminos/INVENTARIO-DOMINIOS-PARAGUAY-2026-11-10.md` (405 líneas, §5: C-01–C-18, D-01–D-08).
-- `~/workspace/snt-taxonomia/auditoria-terminos/AUDITORIA_TAXONOMIA_CHECKLIST_2026-11-10.md` (92 líneas; definiciones ley §1, reglas §2, criterios §3–§4).
-- `~/workspace/snt-taxonomia/estado-snt.md` (hubs medidos, "hub ausente" MEF :162-167, "cero personas" :8, puente-funcionario :28) y `finanzas-mundo-snt.md` (hubs N0–N3, luz/hub/puente :26/:28/:49).
+- Elán, 2026-11-06 ~19:23 CST (2026-11-07 01:23:39 UTC); Elán, ~19:25 CST; Elán, ~19:26 CST; Elán, 2026-11-07 ~02:56 CST (08:56:18 UTC); Elán, ~02:57 CST (08:57:05 UTC); Elán, ~02:59 CST (08:59:37 UTC). Asistente, 2026-11-07 06:02 UTC (~00:02 CST): "En Salud faltan el hub y la sombra."
+- Notas del 7 nov 2026 (premisa tiendita vs Oxxo, micelial, invariancia, tela, procedencia) y del 9 nov 2026 (luz 0 ocurrencias en repo; definición de luz de Elán; ASI→luz).
+- `taxonomia-por-dominio.md` (193 líneas, 2026-11-06).
+- `taxonomia-721-casos.md` (377 líneas, 2026-11-07 ~03:00).
+- `TEORIA_ATRAS_ADELANTE.md` (330 líneas; adendas 2026-11-09 ~12:02–12:21).
+- `INVENTARIO-DOMINIOS-PARAGUAY-2026-11-10.md` (405 líneas, §5: C-01–C-18, D-01–D-08).
+- `AUDITORIA_TAXONOMIA_CHECKLIST_2026-11-10.md` (92 líneas; definiciones §1, reglas §2, criterios §3–§4).
+- `estado-snt.md` (hubs medidos, "hub ausente" MEF :162-167, "cero personas" :8, puente-funcionario :28) y `finanzas-mundo-snt.md` (hubs N0–N3, luz/hub/puente :26/:28/:49).
