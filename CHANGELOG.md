@@ -28,8 +28,9 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 ### 2026-12-04 — Taxonomías por dominio y corrección de la auditoría (taxonomía y glosario)
 
 - Los informes de trabajo de investigadores paralelos (`HALLAZGOS_A/B/C`) no
-  entran al repo: duplican el glosario y cargaban 354 IDs de Drive. La rama
-  se reescribió para que nunca los contenga.
+  entran al repo: duplican el glosario y cargaban 354 IDs de Drive. Se
+  retiran del árbol; siguen en el historial de la rama (commit `100cd90`)
+  porque el repositorio rechaza reescribir el historial.
 - `docs/taxonomia-llenada.md` y `docs/taxonomia-por-dominio.md`: las etiquetas
   «vigente» y «ley» sobre luz / hub / puente pasan a «propuesta del autor (B)»;
   los nombres reales de medios (ABC, Nación, canal de WhatsApp) se sustituyen
