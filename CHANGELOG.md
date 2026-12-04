@@ -25,19 +25,18 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
-### 2026-12-04 — Corrección de la auditoría al commit 100cd90 (taxonomía y glosario)
+### 2026-12-04 — Taxonomías por dominio y corrección de la auditoría (taxonomía y glosario)
 
-- `docs/HALLAZGOS_A_TAXONOMIA.md`, `docs/HALLAZGOS_B_UENO_MURO.md` y
-  `docs/HALLAZGOS_C_VERSIONES_BUSQUEDAS.md` se retiran del árbol: son informes
-  de trabajo de investigadores paralelos, duplican el glosario y cargan 354
-  IDs de Drive. (El historial de la rama no se reescribe.)
+- Los informes de trabajo de investigadores paralelos (`HALLAZGOS_A/B/C`) no
+  entran al repo: duplican el glosario y cargaban 354 IDs de Drive. La rama
+  se reescribió para que nunca los contenga.
 - `docs/taxonomia-llenada.md` y `docs/taxonomia-por-dominio.md`: las etiquetas
   «vigente» y «ley» sobre luz / hub / puente pasan a «propuesta del autor (B)»;
   los nombres reales de medios (ABC, Nación, canal de WhatsApp) se sustituyen
   por ejemplos ilustrativos sin nombre; los datasets citados (GDELT, OWID,
   UNICEF WUENIC) se marcan como «datos en Drive, no versionados».
 - `docs/NOMBRES-ACORDADOS-TAXONOMIA-2026-11-10.md`: versión redactada — se
-  quitan los IDs de mensajes de chat y las rutas locales, y se conserva
+  quitan los IDs de mensajes de chat, las rutas locales y los nombres de medios, se relabela «vigente / ley» como propuesta del autor (B) y se conserva
   quién lo dijo y cuándo para que las citas del glosario sigan verificables.
 - `docs/GLOSARIO_SNT.md` §8: se agregan las preguntas abiertas D-01 (Salud),
   D-02 (Energía) y «5 modos de decaimiento» (nombre del autor, 2026-11-10;

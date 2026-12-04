@@ -1,7 +1,7 @@
 # Taxonomía por dominio — LLENADA (2026-11-10)
 
 **Fecha:** 2026-11-10
-**Alcance:** llenado de la taxonomía por dominio (C-01) en archivos locales de `~/workspace/snt-taxonomia/`. Nada al repo ni al espacio.
+**Alcance:** llenado de la taxonomía por dominio (C-01) en archivos locales de trabajo (no versionados). Nada al repo ni al espacio.
 **Bases:** `NOMBRES-ACORDADOS-TAXONOMIA-2026-11-10.md` (nombres acordados con Elán, con fuente) + definiciones de Elán del 9 nov 2026 (propuesta del autor (B), `TEORIA_ATRAS_ADELANTE.md` 330 líneas, leída completa) + `INVENTARIO-DOMINIOS-PARAGUAY-2026-11-10.md` (§5, C-01) + checklist del Auditor (`AUDITORIA_TAXONOMIA_CHECKLIST_2026-11-10.md`).
 **Regla de lectura:** cada elemento lleva su estado. **ACORDADO** = Elán lo dijo y no ha sido redefinido. **REDEFINIDO 9 NOV** = la propuesta del autor (B) es la del 9 nov; lo del 6 nov queda como coste o ejemplo, no como definición. **EJEMPLO NOMBRADO** = Elán nombró el caso; el llenado verifica si cumple la propuesta del autor (B). **PENDIENTE** = Elán no lo definió; no se inventa. **GAP** = el corpus o los datos no lo miden. **RETIRADO** = fórmula que Elán dejó sin efecto.
 
@@ -14,7 +14,7 @@
 - **Puente:** el puente nombrado en Finanzas-mundo (corresponsalía, offshore, remesas: conectan hub con sombra y cobran por traducir), en Estado (el funcionario) y en el prototipo (wallet, casa de bolsa) **NO es mismo nivel + de inicio + efímero**. El puente propuesto por el autor (B) (Elán, WhatsApp 2026-11-09 ~12:04, aclarado ~12:08) es la **conexión/comunicación DE INICIO entre dos nodos del MISMO nivel; el link es efímero**; se crea en la conjunción, se rompe en la ruptura, no se reconstruye. Los puentes nombrados el 6 nov quedan como ejemplos a verificar contra la propuesta del autor (B), no como definiciones. Su medición es **D-04, decisión de Elán pendiente**.
 - **Sombra:** la fórmula de plantilla "mueve el mismo flujo sin pagar la luz" está **RETIRADA** (no sobrevive a la nueva definición de luz: TEORIA §(c)). Los casos nombrados como sombra quedan como candidatos a instancia; la definición se reescribe sin esa fórmula.
 
-**Advertencia (Elán, 2026-11-10 ~20:19, ley para el llenado):** no mezclar la taxonomía. (1) Los 5 modos de decaimiento del ACO-A (§4: Decaimiento Orbital Regulado, Decaimiento Craquelado, Caída-a-piso, Acantilado Catastrófico, Barrido logístico), gobernados por fricción × trigger × piso/techo, son CÓMO procede el decaimiento — no son la ruptura. (2) La ruptura de Elán es cruzar el Muro de los 5 Eventos (positivo o negativo), tercer sentido, distinto de Ruptura Cinética (destruye los enlaces de comunicación) y Ruptura asintótica (exclusiva del Nodo Atómico); la ruptura-muro CONSERVA la comunicación. (3) La fractura es la forma VISIBLE del decaimiento dentro de la taxonomía ACO-A (las grietas son el camino de mínima fricción), no un desenlace aparte. (4) No mezclar los 5 modos de colapso con las 4 trayectorias del Muro (0→5 absorción, 0→4+leapfrog, 0→3 estancamiento, 0→2 reversión) — modos no son eventos. El colapso es bifurcación: decaer (absorción terminal, Δ) o brincar (leapfrog).
+**Advertencia (Elán, 2026-11-10 ~20:19, advertencia del autor para el llenado):** no mezclar la taxonomía. (1) Los 5 modos de decaimiento del ACO-A (§4: Decaimiento Orbital Regulado, Decaimiento Craquelado, Caída-a-piso, Acantilado Catastrófico, Barrido logístico), gobernados por fricción × trigger × piso/techo, son CÓMO procede el decaimiento — no son la ruptura. (2) La ruptura de Elán es cruzar el Muro de los 5 Eventos (positivo o negativo), tercer sentido, distinto de Ruptura Cinética (destruye los enlaces de comunicación) y Ruptura asintótica (exclusiva del Nodo Atómico); la ruptura-muro CONSERVA la comunicación. (3) La fractura es la forma VISIBLE del decaimiento dentro de la taxonomía ACO-A (las grietas son el camino de mínima fricción), no un desenlace aparte. (4) No mezclar los 5 modos de colapso con las 4 trayectorias del Muro (0→5 absorción, 0→4+leapfrog, 0→3 estancamiento, 0→2 reversión) — modos no son eventos. El colapso es bifurcación: decaer (absorción terminal, Δ) o brincar (leapfrog).
 
 **Definiciones nodales propuestas por el autor (B) (resumen, fuentes en la lista de nombres §4):** luz = energía cinética liberada (ASI la crea); hub = distribuye activamente entre TODOS sus nodos; puente = mismo nivel + de inicio + efímero; fractura = forma visible del decaimiento; breach/ruptura = cruzar el Muro de los 5 Eventos; semáforo: fractura entre verde y amarillo, puente = amarillo, ruptura = rojo, switchover = cambio de fase. Regla del hub (§(c)2): ningún nodo puede ser mayor que el hub central ni superarlo; si lo hace, entra en estado de disonancia.
 
@@ -26,15 +26,15 @@
 
 | Elemento | Llenado | Estado | Fuente |
 |---|---|---|---|
-| Flujo | Dinero y crédito; en Ueno, fondos públicos (MEF) | ACORDADO | Elán, 2026-11-06 ~19:23 CST, msg `7054b77f` |
+| Flujo | Dinero y crédito; en Ueno, fondos públicos (MEF) | ACORDADO | Elán, 2026-11-06 ~19:23 CST, mensaje del 6 nov |
 | Luz (propuesta del autor (B)) | Energía cinética liberada por el nodo en movimiento; ASI la crea | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~11:11; TEORIA §(c) |
-| Luz (operacionalización medida) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas | COSTE, no luz (C-01) | Elán, msg `7054b77f` (lista del 6 nov); nota C-01 §0 |
+| Luz (operacionalización medida) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas | COSTE, no luz (C-01) | Elán, mensaje del 6 nov (lista del 6 nov); nota C-01 §0 |
 | Hub (propuesta del autor (B)) | Distribuye activamente entre TODOS sus nodos | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~12:19 |
-| Hub (instancias) | Continental, Itaú, Ueno. **Ueno es híbrido: cara formal, cuerpo sombra.** | EJEMPLO NOMBRADO — por verificar contra la propuesta del autor (B) | Elán, msg `7054b77f` |
+| Hub (instancias) | Continental, Itaú, Ueno. **Ueno es híbrido: cara formal, cuerpo sombra.** | EJEMPLO NOMBRADO — por verificar contra la propuesta del autor (B) | Elán, mensaje del 6 nov |
 | Sombra (fórmula) | "Sin pagar la luz" | RETIRADA | TEORIA §(c) |
-| Sombra (casos) | Empresa salvadora; cooperativa fuera de FGD; financiera que presta a su grupo | EJEMPLO NOMBRADO — definición por reescribir | Elán, msg `7054b77f` |
+| Sombra (casos) | Empresa salvadora; cooperativa fuera de FGD; financiera que presta a su grupo | EJEMPLO NOMBRADO — definición por reescribir | Elán, mensaje del 6 nov |
 | Puente (propuesta del autor (B)) | Mismo nivel + de inicio + efímero | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~12:04/12:08 |
-| Puente (casos) | Wallet (fintech); casa de bolsa que coloca CDA | EJEMPLO NOMBRADO — por verificar contra la propuesta del autor (B) (D-04) | Elán, msg `7054b77f` |
+| Puente (casos) | Wallet (fintech); casa de bolsa que coloca CDA | EJEMPLO NOMBRADO — por verificar contra la propuesta del autor (B) (D-04) | Elán, mensaje del 6 nov |
 | Caso ancla | Master en Brasil (rol aclarado 2026-11-06: Banco de Brasília comprando carteras originadas por el privado, R$12,200 M, 29.8% del fondo de garantía de R$41,000 M; liquidación 18 nov 2025) | ACORDADO | Elán (informe global subido por él); `taxonomia-por-dominio.md:§Finanzas` |
 
 ## 2. Finanzas — mundo
@@ -64,20 +64,20 @@
 | Luz (propuesta del autor (B)) | Energía cinética liberada; ASI la crea | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~11:11 |
 | Luz (operacionalización medida) | Licitar, rendir cuentas, dejar trazabilidad. De nuevo un coste de cumplir la regla, no energía liberada. Sin medición de ASI creando luz (ASI no computable: `estado-snt.md:299`) | COSTE, no luz (C-01) | `estado-snt.md:55`; nota C-01 §0 |
 | Hub (propuesta del autor (B)) | Distribuye activamente entre TODOS sus nodos | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~12:19 |
-| Hub (instancias nombradas por Elán) | IPS, MEF, Itaipú | EJEMPLO NOMBRADO — por verificar contra la propuesta del autor (B) | Elán, msg `7054b77f` |
+| Hub (instancias nombradas por Elán) | IPS, MEF, Itaipú | EJEMPLO NOMBRADO — por verificar contra la propuesta del autor (B) | Elán, mensaje del 6 nov |
 | Hub (instancias medidas) | Entidades que concentran el valor licitado: N0 MSPBS 27.71%, MOPC 16.52%, IPS 15.08% (top 3 = 59.31%); N1 3–10%; N2 1–3%; N3 <1% | MEDIDO COMO CONCENTRADOR (C-01) — por verificar contra la propuesta del autor (B) | `estado-snt.md:26,69-77` |
 | Hub ausente | MEF (Tesoro): mueve dinero sin licitar; "la ausencia del MEF en DNCP no es sombra, es función". Itaipú/Yacyretá: fuera de DNCP y del PGN, sin cifras afirmadas ("los invisibles") | ACORDADO (medido) | `estado-snt.md:162-173` |
 | Sombra (fórmula) | "Sin pagar la luz" | RETIRADA | TEORIA §(c) |
 | Sombra (casos) | La entidad que mueve flujo sin licitar como tal, licita con un solo oferente, ejecuta poco de su presupuesto, o no aparece en el registro teniendo presupuesto grande. **Las 5 señales, enumeradas (C-08):** (1) no-competitiva >50% del valor en ventana; (2) oferente único >50% en ventana; (3) b ≥ 1; (4) ejecución PGN <70%; (5) cruce de banda. 2 entidades con 3 señales (de 242 ajustadas); 58 con 2; 108 con 1; 74 con 0. | CASO MEDIDO — definición por reescribir sin la fórmula retirada | `estado-snt.md:86` + C-08 |
 | Puente (propuesta del autor (B)) | Mismo nivel + de inicio + efímero | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~12:04/12:08 |
-| Puente (casos nombrados por Elán) | **El funcionario** que mueve fondos de un lado a otro y cobra por saber dónde están; **el fideicomiso** (nombrado como puente en Estado en el mismo mensaje del 6 nov) | EJEMPLO NOMBRADO — **TENSIÓN ABIERTA (D-04, ver abajo)**. Rol definido, NO medido (`estado-snt.md:304`) | Elán, msg `7054b77f` |
+| Puente (casos nombrados por Elán) | **El funcionario** que mueve fondos de un lado a otro y cobra por saber dónde están; **el fideicomiso** (nombrado como puente en Estado en el mismo mensaje del 6 nov) | EJEMPLO NOMBRADO — **TENSIÓN ABIERTA (D-04, ver abajo)**. Rol definido, NO medido (`estado-snt.md:304`) | Elán, mensaje del 6 nov |
 | Hallazgo central | El centro acumula y el municipio se diluye: 262 municipalidades con serie suman 5.35% del licitado 2025 (red municipal micelial). | ACORDADO (medido) | `estado-snt.md` |
 
 ### 3.1 La tensión del puente en Estado (D-04) — resuelta como marco, no como decisión
 
 El llenado registra la tensión y deja la decisión a Elán; no la decide:
 
-- **Lo que Elán dijo (6 nov, msg `7054b77f`, texto literal):** "Puente es el funcionario que mueve fondos de un lado a otro y cobra por saber dónde están" — y en el mismo mensaje, como puente en Estado, también nombró al fideicomiso ("en Estado un fideicomiso").
+- **Lo que Elán dijo (6 nov, mensaje del 6 nov, texto literal):** "Puente es el funcionario que mueve fondos de un lado a otro y cobra por saber dónde están" — y en el mismo mensaje, como puente en Estado, también nombró al fideicomiso ("en Estado un fideicomiso").
 - **Lo que Elán definió (9 nov, propuesta del autor (B)):** puente = conexión entre dos nodos del MISMO nivel, comunicación DE INICIO, link efímero. Ni "cobra por traducir" ni hub–sombra ni persona caben en esa definición.
 - **La tensión con el propio documento:** `estado-snt.md:8` dice "Entidades y agregados ÚNICAMENTE, cero personas" — y el puente-funcionario es una persona. La etiqueta "(definición de Elán)" en `estado-snt.md:28` es engañosa: Elán SÍ nombró al funcionario como ejemplo (6 nov, bajo la plantilla vieja), pero su DEFINICIÓN de puente es la del 9 nov.
 - **Lecturas candidatas (para que Elán elija, D-04):** (a) el puente en Estado es la CONEXIÓN que el funcionario crea entre dos entidades del mismo nivel — el funcionario es el operador, no el puente; (b) el puente en Estado es el fideicomiso como vehículo de conexión entre entidades del mismo nivel (entidad, no persona — compatible con "cero personas"); (c) el puente en Estado queda sin nombre hasta que Elán lo defina. **El llenado no elige.** La medición del puente (qué proxy, entre qué entidades del mismo nivel) también espera D-04.
@@ -88,14 +88,14 @@ El llenado registra la tensión y deja la decisión a Elán; no la decide:
 
 | Elemento | Llenado | Estado | Fuente |
 |---|---|---|---|
-| Flujo | Atención y legitimidad | ACORDADO | Elán, msg `7054b77f` |
+| Flujo | Atención y legitimidad | ACORDADO | Elán, mensaje del 6 nov |
 | Luz (propuesta del autor (B)) | Energía cinética liberada; ASI la crea | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~11:11 |
-| Luz (operacionalización nombrada) | Dar la cara, firmar, asumir responsabilidad editorial, exponerte a demanda | COSTE, no luz (C-01) | Elán, msg `7054b77f` |
+| Luz (operacionalización nombrada) | Dar la cara, firmar, asumir responsabilidad editorial, exponerte a demanda | COSTE, no luz (C-01) | Elán, mensaje del 6 nov |
 | Hub (propuesta del autor (B)) | Distribuye activamente entre TODOS sus nodos | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~12:19 |
-| Hub (instancias) | Un diario de referencia nacional, un canal de televisión grande | EJEMPLO NOMBRADO — sin medición | Elán, msg `7054b77f` |
-| Sombra (casos) | Cuenta anónima; canal de mensajería privada; página que replica sin firmar | EJEMPLO NOMBRADO — sin dataset ni medición | Elán, msg `7054b77f` |
+| Hub (instancias) | Un diario de referencia nacional, un canal de televisión grande | EJEMPLO NOMBRADO — sin medición | Elán, mensaje del 6 nov |
+| Sombra (casos) | Cuenta anónima; canal de mensajería privada; página que replica sin firmar | EJEMPLO NOMBRADO — sin dataset ni medición | Elán, mensaje del 6 nov |
 | Puente (propuesta del autor (B)) | Mismo nivel + de inicio + efímero | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~12:04/12:08 |
-| Puente (casos) | Influencer que traduce lo del hub a su comunidad y cobra por eso | EJEMPLO NOMBRADO — sin medición (D-06: depende de Media Cloud, cuenta de Elán) | Elán, msg `7054b77f` |
+| Puente (casos) | Influencer que traduce lo del hub a su comunidad y cobra por eso | EJEMPLO NOMBRADO — sin medición (D-06: depende de Media Cloud, cuenta de Elán) | Elán, mensaje del 6 nov |
 
 ## 5. Salud
 
@@ -103,13 +103,13 @@ El llenado registra la tensión y deja la decisión a Elán; no la decide:
 
 | Elemento | Llenado | Estado | Fuente |
 |---|---|---|---|
-| Flujo | Pacientes, medicamentos, recursos (en el mensaje del 6 nov: pacientes, recetas, datos) | ACORDADO | Elán, msg `7054b77f` |
+| Flujo | Pacientes, medicamentos, recursos (en el mensaje del 6 nov: pacientes, recetas, datos) | ACORDADO | Elán, mensaje del 6 nov |
 | Luz (propuesta del autor (B)) | Energía cinética liberada; ASI la crea | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~11:11 |
-| Luz (operacionalización nombrada) | Protocolo, registro sanitario, trazabilidad del medicamento | COSTE, no luz (C-01) | Elán, msg `7054b77f` |
+| Luz (operacionalización nombrada) | Protocolo, registro sanitario, trazabilidad del medicamento | COSTE, no luz (C-01) | Elán, mensaje del 6 nov |
 | Hub | — | **PENDIENTE (D-01).** Elán no lo definió. Opciones sin elegir: hospital de referencia / aseguradora / ministerio. | Inventario §3.6; lista de nombres §3.4 |
 | Sombra | — | **PENDIENTE (D-01).** Elán no la definió. Opción sin elegir: clínica informal / farmacia sin registro. | Inventario §3.6; lista de nombres §3.4 |
 | Puente (propuesta del autor (B)) | Mismo nivel + de inicio + efímero | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~12:04/12:08 |
-| Puente (casos) | Farmacia | EJEMPLO NOMBRADO — sin medición | Elán, msg `7054b77f` |
+| Puente (casos) | Farmacia | EJEMPLO NOMBRADO — sin medición | Elán, mensaje del 6 nov |
 
 ## 6. Energía
 
@@ -119,7 +119,7 @@ El llenado registra la tensión y deja la decisión a Elán; no la decide:
 |---|---|---|---|
 | Flujo | — | **PENDIENTE (D-02).** Elán no lo definió explícitamente. La inferencia "energía y capacidad de despacho" está marcada como inferencia, NO como dato de Elán. | `taxonomia-por-dominio.md:§Energía`; lista de nombres §3.5 |
 | Luz (propuesta del autor (B)) | Energía cinética liberada; ASI la crea | PROPUESTA DEL AUTOR (B) (9 nov) | Elán, 2026-11-09 ~11:11 |
-| Luz (operacionalización nombrada) | Concesión, tarifa regulada, despacho | COSTE, no luz (C-01). Es lo único definido en Energía. | Elán, msg `7054b77f` |
+| Luz (operacionalización nombrada) | Concesión, tarifa regulada, despacho | COSTE, no luz (C-01). Es lo único definido en Energía. | Elán, mensaje del 6 nov |
 | Hub | — | **PENDIENTE (D-02).** | Inventario §3.7 |
 | Sombra | — | **PENDIENTE (D-02).** | Inventario §3.7 |
 | Puente | — | **PENDIENTE (D-02).** | Inventario §3.7 |

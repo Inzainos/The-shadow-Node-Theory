@@ -10,7 +10,7 @@
 ## Cómo leer los estados
 
 - **ACORDADO** — Elán lo dijo con esas palabras (cita textual o casi textual) y no ha sido redefinido después.
-- **REDEFINIDO 9 NOV** — Elán lo dijo en una fecha y el 9 nov 2026 lo redefinió. Vale la definición del 9 nov (ley); el nombre viejo queda como antecedente, no como definición vigente.
+- **REDEFINIDO 9 NOV** — Elán lo dijo en una fecha y el 9 nov 2026 lo redefinió. Se toma como referencia la definición del 9 nov (propuesta del autor, estatus B en el glosario); el nombre viejo queda como antecedente, no como la definición actual.
 - **EJEMPLO NOMBRADO** — Elán nombró el caso concreto, pero la definición del rol cambió después (9 nov). El ejemplo queda como candidato a instancia; el llenado debe verificar si cumple la definición vigente.
 - **PENDIENTE** — Elán no lo definió nunca. No se inventa (D-01/D-02 del inventario). Se marca y se espera su palabra.
 - **RETIRADO** — fórmula que Elán mismo dejó sin efecto al redefinir (la sombra de plantilla "sin pagar la luz").
@@ -30,7 +30,7 @@
 | R7 | **Invariante de escala Y universal — principio, sin matices.** "Y a huevo, que es invariante de escala. Porque se aplica para todos... sí es invariante de escala, y sí es universal." Lo que cambia es lo que se calcula (dato y métrica por dominio), no la estructura; la aritmética es la misma. | Elán, 2026-11-07 ~02:57 CST (08:57:05 UTC) |
 | R8 | **Evidencia de la invariancia: la tela de incertidumbre.** "La mayoría siguen los mismos patrones... cada una dibuja la misma figura solamente que en distintos grados." Mismo patrón, distinto grado. | Elán, 2026-11-07 ~02:59 CST (08:59:37 UTC) |
 | R9 | **El trabajo de taxonomía es VERIFICACIÓN, no desde cero.** "La taxonomía fue lo que falló." Investigar los 721 casos, ver cómo están definidos sus dominios, completar solo lo que falte. Practicar PRIMERO con los dominios ya en mano. | Elán, 2026-11-07 ~02:52 CST |
-| R10 | **Las definiciones son de un proyecto de meses, ya son ley; una vez leídas, no se vuelven a preguntar.** Leer TODO completo, no solo lo primero. Principio (Elán, 2026-11-09 ~11:05): "Al nombrar las cosas las vamos entendiendo mejor. El humano tiende a nombrar las cosas para perderles el miedo." Decisión (11:04): los términos nuevos (luz, puente ER=EPR, breach, disonancia, decaimiento, fractura, switchover) se integran como taxonomía, con definiciones de Elán. | Elán, 2026-11-09 ~12:02 (adenda TEORIA); reiterado 2026-11-10 ~20:17: "léanse la teoría de atrás para adelante, por favor... todo, en serio. No nada más supongan" |
+| R10 | **Las definiciones son de un proyecto de meses, el autor las trata como establecidas (estatus B en el glosario); una vez leídas, no se vuelven a preguntar.** Leer TODO completo, no solo lo primero. Principio (Elán, 2026-11-09 ~11:05): "Al nombrar las cosas las vamos entendiendo mejor. El humano tiende a nombrar las cosas para perderles el miedo." Decisión (11:04): los términos nuevos (luz, puente ER=EPR, breach, disonancia, decaimiento, fractura, switchover) se integran como taxonomía, con definiciones de Elán. | Elán, 2026-11-09 ~12:02 (adenda TEORIA); reiterado 2026-11-10 ~20:17: "léanse la teoría de atrás para adelante, por favor... todo, en serio. No nada más supongan" |
 | R11 | **NO mezclar la taxonomía.** Una cosa es la ruptura y otra las formas de decaimiento del ACO-A (ver §4.5). | Elán, 2026-11-10 ~20:19 |
 | R12 | **Los 721 casos son datos reales públicos, nada inventado.** Procedencia en repo `data/FUENTES.md` (origen, URL, fecha, columnas, cobertura, licencia, SHA-256). | Elán, 2026-11-07 ~03:03 CST |
 
@@ -72,7 +72,7 @@ Elán, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del historial (se cita
 >
 > **Estado / fondos públicos: Hub es IPS, MEF, Itaipú. Sombra es fideicomiso, fondo, empresa pública que no licita como tal, consultora que ejecuta. Puente es el funcionario que mueve fondos de un lado a otro y cobra por saber dónde están.**
 >
-> **Medios: Hub es ABC, Nación, canal grande. Sombra es cuenta anónima, canal de WhatsApp, página que replica sin firmar. Puente es influencer que traduce lo del hub a su comunidad y cobra por eso.**
+> **Medios: Hub es un diario de referencia nacional, un canal de televisión grande. Sombra es cuenta anónima, canal de mensajería privada, página que replica sin firmar** *(nombres reales omitidos en esta versión)***. Puente es influencer que traduce lo del hub a su comunidad y cobra por eso.**
 >
 > Mismo rol, forma totalmente distinta, regulación totalmente distinta. Por eso no puedes usar la misma lista de nombres para todos.
 >
@@ -104,10 +104,10 @@ Elán, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del historial (se cita
 | Elemento | Nombre acordado | Fuente | Estado |
 |---|---|---|---|
 | Flujo | Dinero y crédito | Elán, 2026-11-06 ~19:23 CST | ACORDADO |
-| Luz (sentido 6 nov) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — era "qué cuesta estar visible"; la luz vigente es energía cinética liberada (ver §4). La lista queda como el COSTE de estar visible, no como la luz. Decisión C-01/D-03. |
+| Luz (sentido 6 nov) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — era "qué cuesta estar visible"; la luz propuesta por el autor (B) es energía cinética liberada (ver §4). La lista queda como el COSTE de estar visible, no como la luz. Decisión C-01/D-03. |
 | Hub (sentido 6 nov) | Continental, Itaú, Ueno. **Ueno es híbrido: cara formal, cuerpo sombra.** | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — el rol hub se redefinió el 9 nov (distribuye activamente). El llenado verifica si cada uno cumple la definición vigente. |
 | Sombra | Empresa salvadora; cooperativa fuera de FGD; financiera que presta a su grupo | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — la fórmula "sin pagar la luz" está RETIRADA (ver §4). Los casos quedan como candidatos a instancia; la definición se reescribe. |
-| Puente (sentido 6 nov) | Wallet (fintech); casa de bolsa que coloca CDA | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — el puente vigente es mismo nivel + de inicio + efímero, no hub–sombra ni "cobra por traducir". El llenado verifica si wallet/casa de bolsa cumplen la definición vigente o se reemplazan. |
+| Puente (sentido 6 nov) | Wallet (fintech); casa de bolsa que coloca CDA | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — el puente propuesto por el autor (B) es mismo nivel + de inicio + efímero, no hub–sombra ni "cobra por traducir". El llenado verifica si wallet/casa de bolsa cumplen la definición vigente o se reemplazan. |
 | Caso ancla | Ueno Bank como prototipo/molde; Master en Brasil (rol aclarado 2026-11-06 por informe global subido por Elán: dirección inversa a Ueno — un banco público, Banco de Brasília, comprando carteras originadas por el privado: R$12,200 millones en carteras presuntamente fraguadas, 29.8% del desembolso récord del fondo de garantía de R$41,000 millones; liquidación 18 nov 2025) | Elán, 2026-11-06 ~19:23 CST + `taxonomia-por-dominio.md:§Finanzas` | ACORDADO |
 
 ### 3.2 Estado / fondos públicos — Paraguay
@@ -116,9 +116,9 @@ Elán, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del historial (se cita
 |---|---|---|---|
 | Flujo | Fondos públicos y decisiones | Elán, 2026-11-06 ~19:23 CST | ACORDADO |
 | Luz (sentido 6 nov) | Licitar, rendir cuentas, dejar trazabilidad | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — queda como coste de estar visible, no como la luz (C-01/D-03). |
-| Hub (sentido 6 nov) | IPS, MEF, Itaipú | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — verificar contra la definición vigente (distribuye activamente). Tensión registrada: en el flujo medido de DNCP el MEF NO aparece ("hub ausente": mueve dinero sin licitar; "la ausencia del MEF en DNCP no es sombra, es función", `estado-snt.md:162-167`); los hubs medidos por cuota de licitado 2025 son MSPBS, MOPC, IPS (`estado-snt.md:69-77`). El llenado reconcilia nombrados vs medidos. |
+| Hub (sentido 6 nov) | IPS, MEF, Itaipú | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — verificar contra la definición de referencia del 9 nov (B) (distribuye activamente). Tensión registrada: en el flujo medido de DNCP el MEF NO aparece ("hub ausente": mueve dinero sin licitar; "la ausencia del MEF en DNCP no es sombra, es función", `estado-snt.md:162-167`); los hubs medidos por cuota de licitado 2025 son MSPBS, MOPC, IPS (`estado-snt.md:69-77`). El llenado reconcilia nombrados vs medidos. |
 | Sombra | Fideicomiso; fondo; empresa pública que no licita como tal; consultora que ejecuta | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — fórmula "sin pagar la luz" RETIRADA; casos como candidatos, definición por reescribir. Nota del propio archivo: "el fideicomiso aparece en Elán como sombra Y como puente en Estado. No es contradicción: la ficha es por nodo y por momento" (`taxonomia-por-dominio.md:§Estado`). |
-| Puente (sentido 6 nov) | **El funcionario que mueve fondos de un lado a otro y cobra por saber dónde están** | Elán, 2026-11-06 ~19:23 CST (texto literal) | **REDEFINIDO 9 NOV + TENSIÓN ABIERTA** — la definición vigente de puente (mismo nivel + de inicio + efímero) no admite "cobra por traducir" ni hub–sombra. Además choca con la regla del propio `estado-snt.md:8` ("Entidades y agregados ÚNICAMENTE, cero personas"). La etiqueta "(definición de Elán)" en `estado-snt.md:28` es engañosa: Elán SÍ nombró al funcionario como ejemplo de puente en Estado (6 nov, bajo la plantilla vieja), pero su DEFINICIÓN de puente es la del 9 nov. Resolver en el llenado (D-04): ¿puede una persona ser puente bajo la ley vigente, o el puente en Estado es otro nombre? No lo resuelve esta lista. |
+| Puente (sentido 6 nov) | **El funcionario que mueve fondos de un lado a otro y cobra por saber dónde están** | Elán, 2026-11-06 ~19:23 CST (texto literal) | **REDEFINIDO 9 NOV + TENSIÓN ABIERTA** — la definición propuesta de puente (B) (mismo nivel + de inicio + efímero) no admite "cobra por traducir" ni hub–sombra. Además choca con la regla del propio `estado-snt.md:8` ("Entidades y agregados ÚNICAMENTE, cero personas"). La etiqueta "(definición de Elán)" en `estado-snt.md:28` es engañosa: Elán SÍ nombró al funcionario como ejemplo de puente en Estado (6 nov, bajo la plantilla vieja), pero su DEFINICIÓN de puente es la del 9 nov. Resolver en el llenado (D-04): ¿puede una persona ser puente bajo la definición propuesta (B), o el puente en Estado es otro nombre? No lo resuelve esta lista. |
 
 ### 3.3 Medios
 
@@ -126,8 +126,8 @@ Elán, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del historial (se cita
 |---|---|---|---|
 | Flujo | Atención y legitimidad | Elán, 2026-11-06 ~19:23 CST | ACORDADO |
 | Luz (sentido 6 nov) | Dar la cara, firmar, asumir responsabilidad editorial, exponerte a demanda | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). |
-| Hub | ABC, Nación, canal grande | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — verificar contra la definición vigente. |
-| Sombra | Cuenta anónima; canal de WhatsApp; página que replica sin firmar | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — fórmula retirada; casos como candidatos. **Sin medición** (inventario §3.5): falta dataset de sombra (WhatsApp, cuentas anónimas) y muestra de Paraguay (0 filas en el slot GDELT medido). |
+| Hub | Un diario de referencia nacional, un canal de televisión grande | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — verificar contra la definición de referencia del 9 nov (B). |
+| Sombra | Cuenta anónima; canal de mensajería privada; página que replica sin firmar | Elán, 2026-11-06 ~19:23 CST | **EJEMPLO NOMBRADO** — fórmula retirada; casos como candidatos. **Sin medición** (inventario §3.5): falta dataset de sombra (mensajería privada, cuentas anónimas) y muestra de Paraguay (0 filas en el slot GDELT medido). |
 | Puente (sentido 6 nov) | Influencer que traduce lo del hub a su comunidad y cobra por eso | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — verificar si cumple mismo nivel + de inicio + efímero. **Sin medición** (D-06: depende de Media Cloud, cuenta de Elán). |
 
 ### 3.4 Salud
@@ -138,7 +138,7 @@ Elán, 2026-11-07 01:23:39 UTC. Texto íntegro recuperado del historial (se cita
 | Luz (sentido 6 nov) | Protocolo, registro sanitario, trazabilidad del medicamento | Elán, 2026-11-06 ~19:23 CST | **REDEFINIDO 9 NOV** — queda como coste de estar visible (C-01/D-03). |
 | Hub | — | — | **PENDIENTE (D-01).** Elán no lo definió. Opciones sobre la mesa sin elegir: hospital de referencia / aseguradora / ministerio. Confirmado el 2026-11-07 ~00:02 CST: "En Salud faltan el hub y la sombra. El flujo, la luz y el puente, la farmacia, ya están." |
 | Sombra | — | — | **PENDIENTE (D-01).** Elán no la definió. Opción sin elegir: clínica informal / farmacia sin registro. |
-| Puente | Farmacia | Elán, 2026-11-06 ~19:23 CST ("en salud una farmacia") + `taxonomia-por-dominio.md:§Salud` | **EJEMPLO NOMBRADO** — verificar contra la definición vigente del 9 nov. Sin medición. |
+| Puente | Farmacia | Elán, 2026-11-06 ~19:23 CST ("en salud una farmacia") + `taxonomia-por-dominio.md:§Salud` | **EJEMPLO NOMBRADO** — verificar contra la definición de referencia del 9 nov (B). Sin medición. |
 
 ### 3.5 Energía
 
@@ -157,7 +157,7 @@ Fuente: repo, no palabras de Elán en chat. Se anota como está en el repo para 
 | Elemento | Nombre | Fuente | Estado |
 |---|---|---|---|
 | Flujo | Capitalización de mercado; proximidad crítica definida por solape de liquidez | Repo v27.5.1 (`taxonomia-por-dominio.md:§Cripto`) | ACORDADO (repo) |
-| Hub | Bitcoin como Macro-Hub (Nivel 0) | Repo | **EJEMPLO NOMBRADO** — verificar contra la definición vigente del 9 nov. |
+| Hub | Bitcoin como Macro-Hub (Nivel 0) | Repo | **EJEMPLO NOMBRADO** — verificar contra la definición de referencia del 9 nov (B). |
 | Sombra | Altcoins como Nodos Sombra; jerarquía de niveles 0-1-2-3-E sobre capitalización | Repo | **EJEMPLO NOMBRADO** — fórmula por reescribir. |
 | Puente | — | — | **GAP** (Binance como inferencia, no definición; inventario §3.8). |
 | Luz | — | — | No definida en el paper (inventario §3.1: luz GAP en el corpus). |
@@ -194,7 +194,7 @@ Fuente: repo, no palabras de Elán en chat. Se anota como está en el repo para 
 
 Fuentes: `TEORIA_ATRAS_ADELANTE.md:302-316` (adendas 2026-11-09 ~12:02–12:21, WhatsApp) + `REPORTE_ESTADO_SNT_2026-11-09.md:189-196` + checklist de auditoría §1. El repo NO contiene estas definiciones (el marco v34 no contiene el verbo "redistribuir" aplicado al hub; la única redistribución del repo es pasiva por saturación K_max, `marco_teorico_v30.md:723`).
 
-| Término | Definición vigente (Elán) | Qué supersede | Fuente |
+| Término | Propuesta del autor, estatus B (Elán) | Qué supersede | Fuente |
 |---|---|---|---|
 | **Luz** | Energía cinética que libera un sistema complejo / nodo en movimiento que no está en decaimiento ni entró en ACO-A. Refinamiento: es la energía que libera cada nodo individualmente. Precisión del documento (§(c)): la "o" es significativa — decaimiento es UNA rama del colapso (ACO-A §3); entrar al ACO-A ≠ decaer (el brinco está en ACO-A sin decaer). Lectura por confirmar: la luz se apaga con la absorción terminal (decaimiento), no con la entrada al ACO-A. Lectura NO afirmada por Elán (por confirmar o descartar): si φ es fricción y la luz es energía cinética liberada, φ se opone a la luz (la fricción disipa energía cinética); el Principio de Mínima Fricción sería el camino que preserva más luz. Ojo: F está sobrecargada (en ASI, F = caos interno; en ACO-A, F = fricción). | Las listas del 6 nov (§3) eran "qué cuesta estar visible" (coste). Ya no son la luz; son el coste de estar visible. | Elán, 2026-11-09 ~11:11, reafirmado ~12:05; TEORIA §(c) |
 | **ASI crea luz** | **ASI CREA la luz, nunca al revés.** "El ASI es lo que te da luz, lo que te hace brillar; la luz es parte del ASI, no va primero." | Cualquier derivación luz→ASI (el título de la pregunta §(d) 3 trae la dirección opuesta). | Elán, 2026-11-09 ~11:11, reafirmado ~12:05 |
