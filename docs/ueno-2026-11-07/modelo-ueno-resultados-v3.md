@@ -202,7 +202,7 @@ La solvencia reportada se mantuvo **por encima del mínimo (Roche-S > 1) hasta s
 
 ## 6. φ — captura normativa en 5 pasos (mecanismo)
 
-**Corrección de la atribución (C-16) y precisión de fechas (C-17/C-18).** El paso 1 es 65 → 60 el 9 nov 2023 **en v1 y en v2**: la "corrección" que v2 se atribuía no existe, y el encabezado de este §6 en v2 ("Sin cambio respecto a v1") contradecía su propio paréntesis. En v3 el encabezado es: pasos 1, 2 y montos sin cambio respecto a v1; **fechas de los pasos 3–5 estrechadas respecto a v1 (se listan, no se esconden)**; periodo del incremento de intangibles del paso 4 por confirmar. φ no es una métrica con unidad; es la **trazabilidad normativa** del desplazamiento: qué actos retiraron luz, cuándo, con qué observable.
+**Corrección de la atribución (C-16) y precisión de fechas (C-17/C-18).** El paso 1 es 65 → 60 el 9 nov 2023 **en v1 y en v2**: la "corrección" que v2 se atribuía no existe, y el encabezado de este §6 en v2 ("Sin cambio respecto a v1") contradecía su propio paréntesis. En v3 el encabezado es: pasos 1, 2 y montos sin cambio respecto a v1; **fechas de los pasos 3–5 estrechadas respecto a v1 (se listan, no se esconden)**; periodo del incremento de intangibles del paso 4 por confirmar. φ no es una métrica con unidad; es la **trazabilidad normativa** del desplazamiento: qué actos produjeron el desplazamiento, cuándo, con qué observable.
 
 | # | Paso (φ) | Fecha | Observable (fuente) |
 |---|---|---|---|
@@ -216,7 +216,7 @@ La solvencia reportada se mantuvo **por encima del mínimo (Roche-S > 1) hasta s
 
 **Nota C-18 (paso 4):** el incremento es +Gs 654,799M y el total es Gs 761,444M en ambas versiones; lo que cambia es el periodo al que se atribuye el incremento ("solo en 2025" en v1, "2024–2025" en v2). No se elige un periodo en v3: se marca POR CONFIRMAR hasta verificarlo contra los EEFF. El comparador "triplica la suma de intangibles de nueve bancos (Gs 269,233M)" que aparece en parteaguas-notas es aritméticamente incorrecto (654,799/269,233 = 2.43×, no 3×) y no está en v2: no se usa aquí (auditoría §3.5, C-29).
 
-Las φ son **causas formales**: cada paso retiró luz. Ninguna es causa mecánica por sí sola, ni una variable continua en una ecuación. **φ no fue cuantificado como campo continuo** (el estado actual del marco lo postula por dominio, no lo mide).
+Las φ son **causas formales**. Ninguna es causa mecánica por sí sola, ni una variable continua en una ecuación. **φ no fue cuantificado como campo continuo** (el estado actual del marco lo postula por dominio, no lo mide).
 
 **φ contable (v2, sin cambio):** Gs 2.5 billones de gastos de fideicomiso + Gs 2.6 billones de cartera morosa mal clasificada como vigente. Sin cambio respecto a v1.
 

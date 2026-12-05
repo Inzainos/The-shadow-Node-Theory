@@ -26,6 +26,6 @@ El audio y el video de ese guion **ya se produjeron** (según el Drive del autor
 2. Decir en voz alta que la definición de sombra de este dominio está en revisión.
 3. Actualizar esta nota con la fecha de la nueva versión.
 
-## Pendiente de decisión del autor
+## Resuelto el 2026-12-05
 
-`docs/ueno-2026-11-07/modelo-ueno-resultados-v2.md` (líneas 167 y 177) y `modelo-ueno-resultados-v3.md` (línea 219) dicen que cada paso de la secuencia de captura «retiró luz». No está claro si «luz» ahí significa el costo de visibilidad (el paso retiró una exigencia) o la visibilidad misma. Se dejó sin tocar hasta que el autor decida.
+El autor decidió retirar «luz» de `modelo-ueno-resultados-v2.md` (líneas 167 y 177) y `modelo-ueno-resultados-v3.md` (líneas 205 y 219). Se quitó la frase «cada paso retiró luz» y se reescribió «qué actos retiraron luz» como «qué actos produjeron el desplazamiento». No queda ocurrencia de «luz» en esos dos archivos. El autor añadió que el término no le gusta.

@@ -164,7 +164,7 @@ La solvencia reportada se mantuvo **por encima del mínimo (Roche-S > 1) hasta s
 
 ## 6. φ — captura normativa en 5 pasos (mecanismo)
 
-Sin cambio respecto a v1. φ no es una métrica con unidad; es la **trazabilidad normativa** del desplazamiento: qué actos retiraron luz, cuándo, con qué observable.
+Sin cambio respecto a v1. φ no es una métrica con unidad; es la **trazabilidad normativa** del desplazamiento: qué actos produjeron el desplazamiento, cuándo, con qué observable.
 
 | # | Paso (φ) | Fecha | Observable (fuente) |
 |---|---|---|---|
@@ -174,7 +174,7 @@ Sin cambio respecto a v1. φ no es una métrica con unidad; es la **trazabilidad
 | 4 | **No-desagregación del software** tolerada: activos intangibles +Gs 654,799M (2024–2025) | 2025 | EEFF 2025 (Asoban); parteaguas v2 §3.4 [18]. |
 | 5 | **Reserva supervisora mantenida** (solicitud de constituir previsiones no ejecutada) | Jun – oct 2026 | Supervisión (8 jun 2026) [20]; acta BCP (19 jun 2026) [19]; Rivarola (10 jul 2026) [22]. |
 
-Las φ son **causas formales**: cada paso retiró luz. Ninguna es causa mecánica por sí sola, ni una variable continua en una ecuación. **φ no fue cuantificado como campo continuo** (el estado actual del marco lo postula por dominio, no lo mide).
+Las φ son **causas formales**. Ninguna es causa mecánica por sí sola, ni una variable continua en una ecuación. **φ no fue cuantificado como campo continuo** (el estado actual del marco lo postula por dominio, no lo mide).
 
 **φ contable (v2):** Gs 2.5 billones de gastos de fideicomiso + Gs 2.6 billones de cartera morosa mal clasificada como vigente. Sin cambio respecto a v1.
 
