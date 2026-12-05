@@ -29,6 +29,7 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 - `reconstruction_real/code/estado_h3_prueba.py`: implementa H3 tal como fijan el preregistro y las adendas 1 y 2 (verifica el SHA-256 de los b congelados, población primaria n ≥ 8 y sensibilidad, líneas base (i) y (ii), bootstrap sobre entidades, nulo AR(1) con la especificación de los nulos ACO). Solo probado con datos sintéticos: no se corre sobre 2026 hasta que exista el release completo.
 - `reconstruction_real/code/estado_exploratorio_h1_h2.py`: H1 (τ de Kendall, top-3) y H2 (porción municipal) como exploratorios, sin valor de contraste.
+- `docs/ESTADO_EXPLORATORIO_H1_H2_2026-12-05.md`: resultados exploratorios de H1 y H2 sobre las tablas de Muse (2012–2025, sin 2026): top-3 estable desde 2017, τ entre 0.34 y 0.56, porción municipal entre 0.06 % y 18 %.
 - `reconstruction_real/tests/test_estado_h3_prueba.py`: 8 pruebas; pytest 52 pasan.
 - `docs/ueno-2026-11-07/modelo-ueno-resultados-v2.md` y `v3.md`: se retira «luz» por decisión del autor (sin cambio de cifras); nota y glosario actualizados.
 
