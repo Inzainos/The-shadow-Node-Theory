@@ -25,6 +25,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-05 — Preregistro del dominio Estado
+
+- `reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_2026-12-05.md`: H3 (el signo de b, congelado con 2012–2025, predice la dirección de R en 2026) como única hipótesis confirmatoria, con líneas base de clase mayoritaria, persistencia y nulo AR(1); H1 y H2 exploratorias. `docs/estado-snt.md` (de Muse) documenta los datos ya vistos. `docs/estado-snt-valores.csv` y `ADENDA1_ESTADO_CONGELAMIENTO_B_2026-12-05.md` fijan los b congelados (SHA-256 `cdb17b39…`); `ADENDA2_ESTADO_POBLACION_H3_2026-12-05.md` precisa la población de H3 (232 entidades con n ≥ 8, base mayoritaria 84.1 %) y el manejo de ausentes.
+
 ### 2026-12-04 (5) — Manifiesto SHA-256 de los datasets de los dominios nuevos
 
 - `docs/DATASETS_DOMINIOS_NUEVOS_SHA256.md`: 316 archivos (3.14 GB) de energía, estado, finanzas, medios y salud, con bytes y SHA-256. Los datos no se suben al repo: copia en Drive restringido (7 contenedores, 1.63 GB) con sus SHA-256. Revisión de licencias por fuente (12): 4 permitidas, 7 con condiciones, 1 no redistribuir (OLADE); carpeta restringida.
