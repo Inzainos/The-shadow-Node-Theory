@@ -25,6 +25,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-04 (5) — Manifiesto SHA-256 de los datasets de los dominios nuevos
+
+- `docs/DATASETS_DOMINIOS_NUEVOS_SHA256.md`: 316 archivos (3.14 GB) de energía, estado, finanzas, medios y salud, con bytes y SHA-256. Los datos no se suben al repo: copia en Drive restringido (7 contenedores, 1.63 GB) con sus SHA-256. Revisión de licencias por fuente (12): 4 permitidas, 7 con condiciones, 1 no redistribuir (OLADE); carpeta restringida.
+
 ### 2026-12-04 (4) — SHA-256 completos de las fuentes de Drive
 
 - `docs/FUENTES_DRIVE_SHA256.md`: 8 hashes nuevos de originales bajados de Drive (incl. TEORIA_ATRAS_ADELANTE) y taxonomia-llenada confirmada. Falta solo la fila de manuscritos.
