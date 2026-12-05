@@ -27,7 +27,7 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ### 2026-12-04 (5) — Manifiesto SHA-256 de los datasets de los dominios nuevos
 
-- `docs/DATASETS_DOMINIOS_NUEVOS_SHA256.md`: 316 archivos (3.14 GB) de energía, estado, finanzas, medios y salud, con bytes y SHA-256. Los datos no se suben al repo; dónde guardarlos sigue sin decidirse. Licencias por revisar.
+- `docs/DATASETS_DOMINIOS_NUEVOS_SHA256.md`: 316 archivos (3.14 GB) de energía, estado, finanzas, medios y salud, con bytes y SHA-256. Los datos no se suben al repo: copia en Drive restringido (7 contenedores, 1.63 GB) con sus SHA-256. Licencias por revisar.
 
 ### 2026-12-04 (4) — SHA-256 completos de las fuentes de Drive
 

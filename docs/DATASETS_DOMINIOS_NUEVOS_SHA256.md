@@ -4,10 +4,25 @@ Generado el 2026-12-04 por Muse a partir de la copia local; revisado y publicado
 
 ## Estado
 
-- Los archivos no se han subido a ningún lado (ni Drive ni git). La decisión sobre dónde guardarlos sigue abierta; ver `CHANGELOG.md`.
-- No se suben a git: GitHub rechaza archivos de más de 100 MB y este repo no permite reescribir historia.
-- Procedencia, licencia y fecha de descarga de cada fuente están en los `PROCEDENCIA-*.md` listados abajo; **la licencia de cada una no está revisada** y no debe publicarse nada antes de revisarla.
-- Los SHA-256 los calculó Muse en local; no se recalcularon desde esta sesión (aquí no están los archivos).
+- **Copia en Drive (restringida), subida el 2026-12-04/05.** Carpeta `datasets-dominios-nuevos-2026-12-04`, ID `1b5pisrGP9Zv6xBEDNtdrfhxrlMVySPsk`, dentro de la carpeta SNT. Permisos verificados: un solo permiso (propietario); sin acceso por enlace. Los nombres y tamaños de los 8 archivos coinciden con la tabla de abajo (comprobado en Drive; los SHA-256 de los zip los calculó Muse en local antes de subir).
+- No están en git: GitHub rechaza archivos de más de 100 MB y este repo no permite reescribir historia.
+- Procedencia, licencia y fecha de descarga de cada fuente están en los `PROCEDENCIA-*.md` listados abajo; **la licencia de cada una no está revisada** y no debe compartirse ni publicarse la carpeta antes de revisarla.
+- Los SHA-256 de los 316 archivos individuales los calculó Muse en local; no se recalcularon desde esta sesión.
+
+### Contenedores en Drive
+
+| Archivo en Drive | Bytes | SHA-256 |
+|---|---|---|
+| `snt-datasets-energia-2026-12-04.zip` | 3225911 | `6a4908b9e9ac0a56749f765dd7ed1d2fa2a79b2a33d43e4e99bbb1dcc1bb7082` |
+| `snt-datasets-estado-2026-12-04.zip.part-00` | 419430400 | `0a2f8b85445f24dbb12bd832d998c107e55cf659439bf5bfe1bf262210461097` |
+| `snt-datasets-estado-2026-12-04.zip.part-01` | 419430400 | `b04f070c70076d89f8e40af14c963cbb17720a8775f9a159174db4d8e7f514f5` |
+| `snt-datasets-estado-2026-12-04.zip.part-02` | 308889346 | `908f6ff25f6f8f33316465d4ed94fd78257e3e96898c5af6ca40d06f60ea2655` |
+| `snt-datasets-finanzas-2026-12-04.zip` | 470303254 | `4e340cfe6816b47e89c4f1a7a9926373a3b70b995a0bd34487f1340255fca839` |
+| `snt-datasets-medios-2026-12-04.zip` | 4862596 | `f44da4542d95f6d69d626f04a0a26f208fb43a71f3ef1dc4f18f08791881acc2` |
+| `snt-datasets-salud-2026-12-04.zip` | 4049850 | `8905225b2c7069a9e5358e749b467efe944bd3f4ee6269e9290d606e17c3406e` |
+| `LEEME_DATASETS_DOMINIOS_NUEVOS.md` | 2503 | (sin SHA) |
+
+Total de datos comprimidos: 1 630 191 757 bytes (1.63 GB). El zip de `estado` (1 147 750 146 B) se subió en 3 partes porque la subida de un solo archivo falló 4 veces (HTTP 500). Para reconstruirlo: `cat snt-datasets-estado-2026-12-04.zip.part-00 …part-01 …part-02 > snt-datasets-estado-2026-12-04.zip`; su SHA-256 debe ser `4639718044ee5def48e844206f0b00fe5f7b74fdd803ec3d6d5e7f0b1b004cce` (calculado por Muse sobre el zip completo antes de partirlo).
 
 ## Resumen por dominio
 
