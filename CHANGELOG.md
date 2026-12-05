@@ -25,9 +25,9 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
-### 2026-12-05 — Borrador de preregistro del dominio Estado
+### 2026-12-05 — Preregistro del dominio Estado
 
-- `reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_BORRADOR_2026-12-05.md`: borrador, no sellado. Tres hipótesis (estabilidad del núcleo, dilución municipal, signo de b contra línea base y nulo AR(1)); pendiente que el autor declare qué datos ya se vieron y confirme los umbrales.
+- `reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_2026-12-05.md`: H3 (el signo de b, congelado con 2012–2025, predice la dirección de R en 2026) como única hipótesis confirmatoria, con líneas base de clase mayoritaria, persistencia y nulo AR(1); H1 y H2 exploratorias. `docs/estado-snt.md` (de Muse) documenta los datos ya vistos. Pendiente: adenda 1 con el SHA-256 de `estado-snt-valores.csv` antes de bajar 2026 completo.
 
 ### 2026-12-04 (5) — Manifiesto SHA-256 de los datasets de los dominios nuevos
 
