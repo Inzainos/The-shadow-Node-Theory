@@ -27,7 +27,7 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ### 2026-12-05 — Preregistro del dominio Estado
 
-- `reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_2026-12-05.md`: H3 (el signo de b, congelado con 2012–2025, predice la dirección de R en 2026) como única hipótesis confirmatoria, con líneas base de clase mayoritaria, persistencia y nulo AR(1); H1 y H2 exploratorias. `docs/estado-snt.md` (de Muse) documenta los datos ya vistos. Pendiente: adenda 1 con el SHA-256 de `estado-snt-valores.csv` antes de bajar 2026 completo.
+- `reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_2026-12-05.md`: H3 (el signo de b, congelado con 2012–2025, predice la dirección de R en 2026) como única hipótesis confirmatoria, con líneas base de clase mayoritaria, persistencia y nulo AR(1); H1 y H2 exploratorias. `docs/estado-snt.md` (de Muse) documenta los datos ya vistos. `docs/estado-snt-valores.csv` y `ADENDA1_ESTADO_CONGELAMIENTO_B_2026-12-05.md` fijan los b congelados (SHA-256 `cdb17b39…`) y la población de H3.
 
 ### 2026-12-04 (5) — Manifiesto SHA-256 de los datasets de los dominios nuevos
 
