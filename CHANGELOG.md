@@ -25,6 +25,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-05 — Borrador de preregistro del dominio Estado
+
+- `reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_BORRADOR_2026-12-05.md`: borrador, no sellado. Tres hipótesis (estabilidad del núcleo, dilución municipal, signo de b contra línea base y nulo AR(1)); pendiente que el autor declare qué datos ya se vieron y confirme los umbrales.
+
 ### 2026-12-04 (5) — Manifiesto SHA-256 de los datasets de los dominios nuevos
 
 - `docs/DATASETS_DOMINIOS_NUEVOS_SHA256.md`: 316 archivos (3.14 GB) de energía, estado, finanzas, medios y salud, con bytes y SHA-256. Los datos no se suben al repo: copia en Drive restringido (7 contenedores, 1.63 GB) con sus SHA-256. Revisión de licencias por fuente (12): 4 permitidas, 7 con condiciones, 1 no redistribuir (OLADE); carpeta restringida.
