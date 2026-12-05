@@ -43,6 +43,8 @@ Resumen de trabajo de una revisión de las 12 fuentes (hecha fuera de este repo;
 | 11 | DIGIES (MSPBS) / INE Paraguay | Licencia de Uso de la Información Pública (Decreto 4064/2015) | Permitida, con atribución y fecha de última actualización |
 | 12 | HubEnergía (BID) | Términos propios, sin CC; solo no comercial | Con condiciones: sus datos vienen en gran parte de OLADE, así que la restricción de OLADE manda |
 
+Uso actual: equipo de una persona (el autor) y sus asistentes de IA, con los datos en una carpeta privada. En ese uso no hay redistribución, así que ninguna licencia bloquea el trabajo; las reglas de abajo aplican desde que se comparta o publique algo.
+
 Reglas que se derivan, mientras no se resuelva lo demás:
 - La carpeta de Drive **se queda restringida**. No se comparte ni se publica nada de lo de energía (OLADE, HubEnergía y las series de energía de OWID) sin permiso escrito o revisión de cada serie.
 - Cualquier compartición con colaboradores es solo para uso no comercial y con la atribución de cada fuente.
