@@ -90,7 +90,7 @@ Son los términos contra los que se definen los B. Sin ellos, los B quedan colga
 
 | Término | Uso | Salvedad |
 |---|---|---|
-| **Luz de costo → «costo de visibilidad»** | Lo que cuesta estar en regla en un dominio (en finanzas: capital, provisión, auditoría, cuota al fondo de garantía, límite a partes relacionadas). | Ya vive en el repo (`docs/ueno-2026-11-07/finanzas-mundo-snt.md`, 13 apariciones, y otros 6 archivos). Es una operacionalización por dominio, no la luz del marco. **Propuesta de renombre a «costo de visibilidad»**; la migración va en PR aparte. |
+| **Luz de costo → «costo de visibilidad»** | Lo que cuesta estar en regla en un dominio (en finanzas: capital, provisión, auditoría, cuota al fondo de garantía, límite a partes relacionadas). | Es una operacionalización por dominio, no la luz del marco. **Renombrada a «costo de visibilidad» (2026-12-04)** en `docs/ueno-2026-11-07/finanzas-mundo-snt.md` y en el esqueleto `docs/taxonomia-por-dominio.md`. Quedan con el nombre anterior, sin tocar: los guiones de video y podcast (audio ya producido, ver `docs/ueno-2026-11-07/NOTA_GUION_FORMULA_SOMBRA.md`), los documentos de auditoría (registro histórico) y dos líneas de `modelo-ueno-resultados-v2/v3.md` cuyo sentido debe decidir el autor. |
 
 ### Muro de 5 Eventos (A, con su medición)
 
@@ -159,7 +159,7 @@ Son los términos contra los que se definen los B. Sin ellos, los B quedan colga
 
 ## 9. Pendientes de este glosario
 
-- Subir a `docs/` (con SHA-256) las fuentes marcadas **(Drive)** que sostengan términos B/C, o mantener la marca «no versionada».
-- PR aparte: renombre de «luz de costo» en `docs/ueno-2026-11-07/` y retiro de la fórmula de sombra (ver `CHANGELOG.md`, entrada del 2026-12-03, para lo ya anotado).
+- Fuentes marcadas **(Drive)**: registradas con tamaño en `docs/FUENTES_DRIVE_SHA256.md`; los SHA-256 pendientes se calculan con `reconstruction_real/code/sha256_fuentes_drive.py` sobre las copias originales.
+- Hecho el 2026-12-04: renombre de «luz de costo» en `finanzas-mundo-snt.md` y retiro de la fórmula de sombra en ese documento y en el esqueleto; nota para los guiones. Pendiente: decisión del autor sobre `modelo-ueno-resultados-v2/v3.md`.
 - Verificar contra los manuscritos originales las fases de ASI y el ROC-AUC 0.715.
-- El guion de video (`docs/ueno-2026-11-07/video-largo-ueno/guion-video-largo.txt:28`) repite la fórmula de sombra retirada; no se tocó; hay que revisar si el audio ya se produjo antes de cambiarlo.
+- El guion de video (`docs/ueno-2026-11-07/video-largo-ueno/guion-video-largo.txt`) y el podcast repiten la fórmula retirada. El audio y el video ya se produjeron; ver `docs/ueno-2026-11-07/NOTA_GUION_FORMULA_SOMBRA.md`.
