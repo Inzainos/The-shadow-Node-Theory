@@ -6,7 +6,7 @@ Generado el 2026-12-04 por Muse a partir de la copia local; revisado y publicado
 
 - **Copia en Drive (restringida), subida el 2026-12-04/05.** Carpeta `datasets-dominios-nuevos-2026-12-04`, ID `1b5pisrGP9Zv6xBEDNtdrfhxrlMVySPsk`, dentro de la carpeta SNT. Permisos verificados: un solo permiso (propietario); sin acceso por enlace. Los nombres y tamaños de los 8 archivos coinciden con la tabla de abajo (comprobado en Drive; los SHA-256 de los zip los calculó Muse en local antes de subir).
 - No están en git: GitHub rechaza archivos de más de 100 MB y este repo no permite reescribir historia.
-- Procedencia, licencia y fecha de descarga de cada fuente están en los `PROCEDENCIA-*.md` listados abajo; **la licencia de cada una no está revisada** y no debe compartirse ni publicarse la carpeta antes de revisarla.
+- Procedencia, licencia y fecha de descarga de cada fuente están en los `PROCEDENCIA-*.md` listados abajo; la revisión de licencias está en la sección siguiente: hay conflictos sin resolver y una fuente (OLADE) que no se debe redistribuir.
 - Los SHA-256 de los 316 archivos individuales los calculó Muse en local; no se recalcularon desde esta sesión.
 
 ### Contenedores en Drive
@@ -23,6 +23,31 @@ Generado el 2026-12-04 por Muse a partir de la copia local; revisado y publicado
 | `LEEME_DATASETS_DOMINIOS_NUEVOS.md` | 2503 | (sin SHA) |
 
 Total de datos comprimidos: 1 630 191 757 bytes (1.63 GB). El zip de `estado` (1 147 750 146 B) se subió en 3 partes porque la subida de un solo archivo falló 4 veces (HTTP 500). Para reconstruirlo: `cat snt-datasets-estado-2026-12-04.zip.part-00 …part-01 …part-02 > snt-datasets-estado-2026-12-04.zip`; su SHA-256 debe ser `4639718044ee5def48e844206f0b00fe5f7b74fdd803ec3d6d5e7f0b1b004cce` (calculado por Muse sobre el zip completo antes de partirlo).
+
+## Licencias (revisión del 2026-12-05)
+
+Resumen de trabajo de una revisión de las 12 fuentes (hecha fuera de este repo; **no asesoría legal**; yo no verifiqué las páginas citadas, solo resumo el informe). El veredicto es por fuente y se refiere a **redistribuir los datos descargados** (compartir la carpeta o un zip, o publicarlos), no a usarlos en un análisis. No certifica los 316 archivos uno por uno.
+
+| # | Fuente | Licencia encontrada | Redistribuir |
+|---|---|---|---|
+| 1 | Our World in Data | CC BY solo para lo producido por OWID; los datos de terceros siguen la licencia de su proveedor | Con condiciones: revisar indicador por indicador |
+| 2 | Banco Mundial (WDI / GFDD) | CC BY 4.0 (salvo indicadores de terceros) | Permitida, con atribución y traslado del reconocimiento |
+| 3 | BIS (CBS / LBS) | Términos propios, sin CC | Con condiciones: no comercial o sin cargo adicional; citar al BIS |
+| 4 | OMS (GHO) | Términos propios (salud pública); `data.who.int` dice CC BY 4.0: **conflicto** | Con condiciones: confirmar con la OMS por indicador |
+| 5 | UNICEF (inmunización) | CC BY-NC 3.0 IGO según el pie del sitio; la página legal general exige permiso: **conflicto** | Con condiciones: solo no comercial |
+| 6 | OPS / PAHO | CC BY-NC 3.0 IGO (datos); CC BY-NC-SA 3.0 IGO (publicaciones) | Con condiciones: solo no comercial |
+| 7 | GDELT | Términos abiertos propios, sin CC | Permitida, citando y enlazando a gdeltproject.org |
+| 8 | DNCP Paraguay | CC BY 4.0 (Res. Adm. 3549/2015) | Permitida, con atribución |
+| 9 | MEF Paraguay | Licencia de Uso de la Información Pública (Decreto 4064/2015); el Aviso Legal del portal es más estricto: **conflicto** | Con condiciones: verificar a nivel de dataset |
+| 10 | OLADE (SieLAC) | Sin licencia de dataset; los términos de la app prohíben duplicar | **No claro: no redistribuir** |
+| 11 | DIGIES (MSPBS) / INE Paraguay | Licencia de Uso de la Información Pública (Decreto 4064/2015) | Permitida, con atribución y fecha de última actualización |
+| 12 | HubEnergía (BID) | Términos propios, sin CC; solo no comercial | Con condiciones: sus datos vienen en gran parte de OLADE, así que la restricción de OLADE manda |
+
+Reglas que se derivan, mientras no se resuelva lo demás:
+- La carpeta de Drive **se queda restringida**. No se comparte ni se publica nada de lo de energía (OLADE, HubEnergía y las series de energía de OWID) sin permiso escrito o revisión de cada serie.
+- Cualquier compartición con colaboradores es solo para uso no comercial y con la atribución de cada fuente.
+- Pendiente antes de publicar: resolver los conflictos de OMS, UNICEF y MEF, y revisar los metadatos de cada indicador de Banco Mundial, OWID, OMS, OPS y UNICEF.
+- Lo que el informe no pudo confirmar: la API V3 de DNCP (se abrió solo la página de datos abiertos), la licencia del dataset de OLADE (hay ausencia de licencia, no prueba de prohibición) y la declaración de UNICEF (se apoya en metadatos de terceros).
 
 ## Resumen por dominio
 
