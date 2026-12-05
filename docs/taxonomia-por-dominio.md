@@ -11,9 +11,9 @@ normalizar dentro de cada uno (no se compara una bacteria con un banco).
 
 ## Esqueleto común (no cambia por dominio)
 
-Por dominio, 4 definiciones: flujo, luz (qué cuesta estar visible), hub
+Por dominio, 4 definiciones: flujo, costo de visibilidad (qué cuesta estar visible), hub
 (concentra el flujo, tiene licencia o legitimidad, punto único de falla),
-sombra (mueve el mismo flujo sin pagar la luz, pegada al hub). Puente: conecta
+sombra (fórmula de plantilla retirada; ver glosario). Puente: conecta
 hub con sombra y cobra por traducir.
 
 Por nodo, ficha corta: origen (nació formal y se fue a sombra / nació en

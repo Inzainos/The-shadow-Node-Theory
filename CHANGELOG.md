@@ -25,6 +25,24 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-04 (2) — Renombre de «luz de costo», fórmula de sombra y manifiesto de fuentes
+
+- `docs/ueno-2026-11-07/finanzas-mundo-snt.md` y `docs/taxonomia-por-dominio.md`:
+  «luz» (lo que cuesta estar en regla) pasa a **«costo de visibilidad»** para no
+  chocar con la luz del marco ni con la propuesta del autor. La fórmula de sombra
+  «mueve el mismo flujo sin pagar la luz» se retira de ambos; la sombra del
+  dominio queda «en revisión» y se conserva lo observado en los datos.
+- Nuevo `docs/ueno-2026-11-07/NOTA_GUION_FORMULA_SOMBRA.md`: el guion de video y
+  el podcast siguen usando el lenguaje anterior; el audio y el video ya se
+  produjeron, así que no se reescriben. La nota lista las líneas y qué regrabar.
+  Dos líneas de `modelo-ueno-resultados-v2/v3.md` («retiró luz») quedan sin
+  tocar hasta que el autor decida su sentido.
+- Nuevo `docs/FUENTES_DRIVE_SHA256.md` y `reconstruction_real/code/sha256_fuentes_drive.py`
+  (con test): manifiesto de las fuentes de Drive que sostienen términos B/C, con
+  tamaño y SHA-256. Solo hay un SHA calculado; el resto se completa sobre las
+  copias originales.
+- `docs/GLOSARIO_SNT.md`: se actualizan las entradas de luz de costo y de pendientes.
+
 ### 2026-12-04 — Taxonomías por dominio y corrección de la auditoría (taxonomía y glosario)
 
 - Los informes de trabajo de investigadores paralelos (`HALLAZGOS_A/B/C`) no

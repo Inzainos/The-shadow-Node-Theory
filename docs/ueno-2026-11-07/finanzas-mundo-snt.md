@@ -17,9 +17,11 @@
 
 ## 0. Qué es esto y qué no es
 
-Este documento somete Finanzas-mundo a la SNT con la plantilla por dominio (flujo, luz, hub, sombra, puente) y la ficha por nodo (origen, posición, naturaleza, patrón), usando como molde el caso Ueno (`modelo-ueno-resultados-v2.md`, `rastro-del-dinero-ueno.md`). Es la primera vez que un dominio nuevo se somete completo a la SNT después de Ueno.
+Este documento somete Finanzas-mundo a la SNT con la plantilla por dominio (flujo, costo de visibilidad, hub, sombra, puente) y la ficha por nodo (origen, posición, naturaleza, patrón), usando como molde el caso Ueno (`modelo-ueno-resultados-v2.md`, `rastro-del-dinero-ueno.md`). Es la primera vez que un dominio nuevo se somete completo a la SNT después de Ueno.
 
-**Lo que SÍ hace:** define el flujo, la luz, el hub y la sombra del sistema bancario mundial con los indicadores del Banco Mundial; construye el análogo de R(t) por país; define bandas tipo Roche desde la serie propia de cada país; identifica los nodos sombra por observables; lee la red mundial como red micelial con competencia entre países.
+> **Nota (2026-12-04).** En este documento «costo de visibilidad» es lo que antes se llamaba «luz» (lo que cuesta estar en regla en el dominio). Se renombró para no chocar con la «luz» del marco ni con la propuesta del autor; ver `docs/GLOSARIO_SNT.md` §4 y §6.
+
+**Lo que SÍ hace:** define el flujo, el costo de visibilidad, el hub y la sombra del sistema bancario mundial con los indicadores del Banco Mundial; construye el análogo de R(t) por país; define bandas tipo Roche desde la serie propia de cada país; identifica los nodos sombra por observables; lee la red mundial como red micelial con competencia entre países.
 
 **Lo que NO hace:** no prueba mecanismos (la deriva describe, no explica); no predice fechas de falla (los tiempos son ESTIMADOS por extrapolación lineal, con la condición de que la tendencia siga); no ve el hub a nivel de entidad (el Banco Mundial agrega por país — ver §9, gap 1); no mide ASI (sin datos de eventos conductuales) ni u (NULL en todos los dominios).
 
@@ -30,9 +32,9 @@ Este documento somete Finanzas-mundo a la SNT con la plantilla por dominio (fluj
 | Elemento | Finanzas-mundo (este documento) | Ueno (molde) |
 |---|---|---|
 | **Flujo** | Dinero y crédito entre países y dentro de cada sistema bancario: crédito al sector privado (% PIB), crédito/depósitos, morosidad (la parte dañada del flujo), reservas totales (el stock acumulado) | Dinero y crédito; fondos públicos en Ueno |
-| **Luz** | Capital regulatorio (Basilea 8%), capital/activos, provisiones/morosidad, Z-score (distancia a la insolvencia) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas |
+| **Costo de visibilidad** | Capital regulatorio (Basilea 8%), capital/activos, provisiones/morosidad, Z-score (distancia a la insolvencia) | Capital, provisión, auditoría, cuota al FGD, límite a partes relacionadas |
 | **Hub** | Los acumuladores de reservas (Nivel 0: China 23.25% del mundo; Nivel 1: Japón, Suiza, EE. UU., India, Rusia, Arabia Saudita) | Continental, Itaú, Ueno (híbrido) |
-| **Sombra** | Los sistemas bancarios con señales de decaimiento (92 países con ≥1 señal; 19 con ≥3): mueven el mismo flujo sin pagar la luz (no provisionan, no capitalizan) [fórmula retirada por el autor, ver [glosario](../GLOSARIO_SNT.md)] | Empresa salvadora, cooperativa fuera de FGD, financiera que presta a su grupo |
+| **Sombra** | Los sistemas bancarios con señales de decaimiento (92 países con ≥1 señal; 19 con ≥3): candidatos a nodo sombra; la definición de sombra para este dominio está en revisión y la fórmula anterior se retiró (ver [glosario](../GLOSARIO_SNT.md)). Lo observado: no provisionan, no capitalizan | Empresa salvadora, cooperativa fuera de FGD, financiera que presta a su grupo |
 | **Puente** | Corresponsalía bancaria, centros offshore, corredores de remesas: conectan hub con sombra y cobran por traducir — **rol definido, NO medido con estos datos** (gap, §9) | Fintech wallet, casa de bolsa que coloca CDA |
 
 ## 2. FLUJO: qué se mide y por qué
@@ -52,20 +54,20 @@ Las dos series de morosidad (WDI y GFDD) son la misma serie en dos vintages: cor
 
 **La morosidad es el flujo dañado, no el flujo.** La R-análogo (§6) se construye sobre ella porque es el único indicador con serie corriente hasta 2024 en 154 países y con el que se puede fechar un cruce.
 
-## 3. LUZ: qué cuesta estar en regla, y quién la paga
+## 3. COSTO DE VISIBILIDAD: qué cuesta estar en regla, y quién lo paga
 
-La luz en Finanzas-mundo es el capital, las provisiones y la distancia a la insolvencia. Lo que cuesta, por indicador (umbrales de trabajo del análisis de decaimiento; Basilea donde se indica):
+El costo de visibilidad en Finanzas-mundo es el capital, las provisiones y la distancia a la insolvencia. Lo que cuesta, por indicador (umbrales de trabajo del análisis de decaimiento; Basilea donde se indica):
 
-| Luz | Umbral alerta | Umbral crisis | Quién NO la paga (último dato) |
+| Costo de visibilidad | Umbral alerta | Umbral crisis | Quién NO lo paga (último dato) |
 |---|---|---|---|
 | Capital regulatorio / activos ponderados (GFDD.SI.05) | 8% (Basilea) | 6% | **1 país:** Chad 5.97% (2020) — el único bajo el mínimo de Basilea |
 | Capital / activos (GFDD.SI.03) | 5% | 3% (Basilea, apalancamiento) | **4 países:** Bangladesh 4.77%, Canadá 4.95%, Japón 4.86%, Macao 4.49% (todos 2020) |
 | Provisiones / morosidad (GFDD.SI.07) | 40% | 25% | **22 países** bajo 40%; **5** bajo 25%: Australia 18.1% (2020), Azerbaiyán 0.9% (2015), Etiopía 20.3% (2020), Israel 24.3% (2020), Vanuatu 22.1% (2018) |
 | Z-score bancario (GFDD.SI.01) | 5 | 3 | **6 países** bajo 5: Azerbaiyán 4.74, Colombia 4.32, Islandia 1.28, Kazajistán 2.95, Santa Lucía 4.90, Eslovenia 4.49; **2** bajo 3: Islandia, Kazajistán (2021) |
 
-**Lectura:** el capital es la luz que casi todos pagan — solo Chad está bajo el mínimo de Basilea, y ningún país está bajo el 3% de capital/activos. **La luz que se deja de pagar es la provisión:** 22 países provisionan menos del 40% de su morosidad, y 5 menos del 25% (Azerbaiyán provisiona 0.9%: casi nada). No provisionar es moverse en sombra dentro del sistema formal: el flujo sigue, pero sin el colchón que la regla exige. Islandia (Z-score 1.28 en 2021) y Kazajistán (2.95) son los sistemas más cerca de la insolvencia por distancia estadística — con la advertencia de que el Z-score es GFDD y termina en 2021.
+**Lectura:** el capital es el costo de visibilidad que casi todos pagan — solo Chad está bajo el mínimo de Basilea, y ningún país está bajo el 3% de capital/activos. **El costo de visibilidad que se deja de pagar es la provisión:** 22 países provisionan menos del 40% de su morosidad, y 5 menos del 25% (Azerbaiyán provisiona 0.9%: casi nada). No provisionar es moverse en sombra dentro del sistema formal: el flujo sigue, pero sin el colchón que la regla exige. Islandia (Z-score 1.28 en 2021) y Kazajistán (2.95) son los sistemas más cerca de la insolvencia por distancia estadística — con la advertencia de que el Z-score es GFDD y termina en 2021.
 
-**Caveat de fecha (importante):** todo el panel de luz es GFDD y termina en 2020/2021. La luz post-COVID no se ve en estos datos. La morosidad WDI (hasta 2024) es la única serie bancaria corriente — por eso el R-análogo (§6) se construye sobre morosidad, no sobre capital.
+**Caveat de fecha (importante):** todo el panel de costo de visibilidad es GFDD y termina en 2020/2021. El costo de visibilidad post-COVID no se ve en estos datos. La morosidad WDI (hasta 2024) es la única serie bancaria corriente — por eso el R-análogo (§6) se construye sobre morosidad, no sobre capital.
 
 ## 4. HUB: quiénes concentran el flujo
 
@@ -88,7 +90,7 @@ Los hubs del sistema-mundo son los acumuladores de reservas. Niveles por cuota d
 
 ## 5. SOMBRA: fichas por nodo
 
-La sombra en Finanzas-mundo es el sistema bancario que mueve el mismo flujo sin pagar la luz [fórmula retirada por el autor, ver [glosario](../GLOSARIO_SNT.md)]: no provisiona, no capitaliza, deja que la morosidad crezca. **92 países tienen ≥1 señal de decaimiento; 19 tienen ≥3.** Las fichas se hacen por observables (qué dice la serie), no por lo que el país dice de su banca. **Todos los nodos sombra con ≥3 señales son Nivel 3** (<1% de las reservas mundiales): la deriva se concentra en los nodos chicos; los hubs (N0–N2) tienen como máximo 1 señal cada uno (ver §8).
+Candidatos a sombra en Finanzas-mundo: sistemas bancarios con señales de decaimiento. La definición de sombra para este dominio está en revisión y la fórmula anterior se retiró (ver [glosario](../GLOSARIO_SNT.md)). Lo observado en los datos: no provisiona, no capitaliza, deja que la morosidad crezca. **92 países tienen ≥1 señal de decaimiento; 19 tienen ≥3.** Las fichas se hacen por observables (qué dice la serie), no por lo que el país dice de su banca. **Todos los nodos sombra con ≥3 señales son Nivel 3** (<1% de las reservas mundiales): la deriva se concentra en los nodos chicos; los hubs (N0–N2) tienen como máximo 1 señal cada uno (ver §8).
 
 ### Chad (TCD) — 6 señales, el más deteriorado
 
@@ -104,7 +106,7 @@ La sombra en Finanzas-mundo es el sistema bancario que mueve el mismo flujo sin 
 - **Posición:** Nivel 3 (0.01% de las reservas mundiales).
 - **Naturaleza:** extrae. **Patrón: acumula morosidad.**
 - **Números:** morosidad **0.96% (2010) → 15.2% (2023)**, pendiente +1.80 pp/año; GFDD 0.96% → 24.8% (2020); reservas líquidas 51.7% → 26.4% (2023); provisiones **105% → 42%** (pendiente −6.99 pp/año, R²=0.903); crédito/depósitos 35% → 84%. R_NPL 0.0097 → 0.180, **b_R = 1.597 (R²=0.808, n=14) — la deriva más rápida del mundo en el R-análogo**, banda descriptiva b ≥ 1, sin clasificar. Cruce de alerta **2017**, cruce de crisis **2018**. Tiempo restante: **YA EN UMBRAL**.
-- **Tensión registrada:** el capital SUBIÓ mientras el flujo se pudría — capital regulatorio 13.1% → 24.9%, capital/activos 8.2% → 17.0% (2020). La luz se pagó en capital y no en provisiones. El nodo capitaliza y no provisiona a la vez: la ficha es por momento, no por nombre.
+- **Tensión registrada:** el capital SUBIÓ mientras el flujo se pudría — capital regulatorio 13.1% → 24.9%, capital/activos 8.2% → 17.0% (2020). El costo de visibilidad se pagó en capital y no en provisiones. El nodo capitaliza y no provisiona a la vez: la ficha es por momento, no por nombre.
 
 ### Argelia (DZA) — 5 señales, el que hiberna
 
@@ -245,7 +247,7 @@ La sombra en Finanzas-mundo es el sistema bancario que mueve el mismo flujo sin 
 
 1. **Dato por banco.** El Banco Mundial agrega por país. La concentración del hub (qué banco concentra los depósitos públicos, qué banco presta a su grupo) se ve a nivel de entidad. Sin eso, el decaimiento es del sistema, no del nodo. El caso Paraguay lo prueba: Ueno cayó y el agregado del país apenas se movió. Fuentes candidatas: Bankscope/Orbis (pago), balances de bancos centrales por entidad, FSI del FMI por país (mismo nivel de agregación, no resuelve).
 2. **Flujos entre países.** Quién le presta a quién, dónde se coloca el dinero. El Banco Mundial no lo tiene por país-par; el BIS (estadísticas bancarias locacionales, por país acreedor/deudor) sí. Es el siguiente dataset.
-3. **GFDD termina 2020/2021.** No hay Z-score, capital ni liquidez GFDD post-COVID. La morosidad WDI llega a 2024 y es la única serie bancaria corriente. El panel de luz (§3) está congelado en 2020/2021.
+3. **GFDD termina 2020/2021.** No hay Z-score, capital ni liquidez GFDD post-COVID. La morosidad WDI llega a 2024 y es la única serie bancaria corriente. El panel de costo de visibilidad (§3) está congelado en 2020/2021.
 4. **Deuda del gobierno central solo 120 países; deuda externa solo 133.** Los acreedores grandes (EE. UU., Japón, Reino Unido, Suiza) no reportan deuda externa en esta serie.
 5. **Crédito del sector financiero solo 78 países.** Serie rala; no usarla como comparador global.
 6. **Reservas en meses de importaciones** (`FI.RES.TOTL.MO`) está descargada pero no se usó: es el siguiente indicador para la suficiencia de reservas.
@@ -258,7 +260,7 @@ La sombra en Finanzas-mundo es el sistema bancario que mueve el mismo flujo sin 
 
 - **b_deriva verificada por recomputación:** 42/42 coinciden exactos (23 de morosidad WDI + 19 de morosidad GFDD, a 3 decimales, mismo n), recomputadas desde la tabla limpia con la misma fórmula (log-log, t = año − 2009). Detalle en `finanzas-mundo-snt-verificacion.json`.
 - **Titulares re-verificados contra los CSV:** reservas mundiales USD 10.133 billones (2010) → 14.867 billones (2024); China 23.25% (USD 3.456 billones); top 6 = 52.18%; mediana de morosidad 3.16% (154 países); 26 países ≥10%, 5 ≥20%; 92 países con ≥1 señal, 19 con ≥3; 63 con tiempo estimado, 32 ya en umbral; 66 cruces de alerta y 25 de crisis en el R-análogo (143 países).
-- **Scripts:** `aplicar_snt_finanzas_mundo.py` (esta aplicación: verificación + R-análogo + luz + niveles), `banco-mundial/analizar_decaimiento.py` (métricas y b_deriva), `banco-mundial/limpiar_banco_mundial.py` (tabla limpia), `banco-mundial/descargar_banco_mundial.py` (descarga).
+- **Scripts:** `aplicar_snt_finanzas_mundo.py` (esta aplicación: verificación + R-análogo + costo de visibilidad + niveles), `banco-mundial/analizar_decaimiento.py` (métricas y b_deriva), `banco-mundial/limpiar_banco_mundial.py` (tabla limpia), `banco-mundial/descargar_banco_mundial.py` (descarga).
 - **Licencia de los datos:** CC BY 4.0 (Banco Mundial). Países y agregados únicamente, cero personas.
 
 ---
