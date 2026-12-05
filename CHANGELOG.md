@@ -25,6 +25,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-04 (3) — SHA-256 de fuentes de Drive
+
+- `docs/FUENTES_DRIVE_SHA256.md`: 3 hashes nuevos (NOMBRES original, taxonomia-por-dominio, taxonomia-llenada como «probable»). TEORIA_ATRAS_ADELANTE no se hashea (copia local +17 B). 8 pendientes.
+
 ### 2026-12-04 (2) — Renombre de «luz de costo», fórmula de sombra y manifiesto de fuentes
 
 - `docs/ueno-2026-11-07/finanzas-mundo-snt.md` y `docs/taxonomia-por-dominio.md`:
