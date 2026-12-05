@@ -160,6 +160,6 @@ Son los términos contra los que se definen los B. Sin ellos, los B quedan colga
 ## 9. Pendientes de este glosario
 
 - Fuentes marcadas **(Drive)**: registradas con tamaño en `docs/FUENTES_DRIVE_SHA256.md`; los SHA-256 pendientes se calculan con `reconstruction_real/code/sha256_fuentes_drive.py` sobre las copias originales.
-- Hecho el 2026-12-04: renombre de «luz de costo» en `finanzas-mundo-snt.md` y retiro de la fórmula de sombra en ese documento y en el esqueleto; nota para los guiones. Pendiente: decisión del autor sobre `modelo-ueno-resultados-v2/v3.md`.
+- Hecho el 2026-12-04: renombre de «luz de costo» en `finanzas-mundo-snt.md` y retiro de la fórmula de sombra en ese documento y en el esqueleto; nota para los guiones. El 2026-12-05 se retiró «luz» de `modelo-ueno-resultados-v2/v3.md` por decisión del autor.
 - Verificar contra los manuscritos originales las fases de ASI y el ROC-AUC 0.715.
 - El guion de video (`docs/ueno-2026-11-07/video-largo-ueno/guion-video-largo.txt`) y el podcast repiten la fórmula retirada. El audio y el video ya se produjeron; ver `docs/ueno-2026-11-07/NOTA_GUION_FORMULA_SOMBRA.md`.

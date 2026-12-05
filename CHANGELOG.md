@@ -25,6 +25,14 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-05 (2) — Scripts de H3 y exploratorios de Estado; retiro de «luz» en los modelos de Ueno
+
+- `reconstruction_real/code/estado_h3_prueba.py`: implementa H3 tal como fijan el preregistro y las adendas 1 y 2 (verifica el SHA-256 de los b congelados, población primaria n ≥ 8 y sensibilidad, líneas base (i) y (ii), bootstrap sobre entidades, nulo AR(1) con la especificación de los nulos ACO). Solo probado con datos sintéticos: no se corre sobre 2026 hasta que exista el release completo.
+- `reconstruction_real/code/estado_exploratorio_h1_h2.py`: H1 (τ de Kendall, top-3) y H2 (porción municipal) como exploratorios, sin valor de contraste.
+- `docs/ESTADO_EXPLORATORIO_H1_H2_2026-12-05.md`: resultados exploratorios de H1 y H2 sobre las tablas de Muse (2012–2025, sin 2026): top-3 estable desde 2017, τ entre 0.34 y 0.56, porción municipal entre 0.06 % y 18 %.
+- `reconstruction_real/tests/test_estado_h3_prueba.py`: 8 pruebas; pytest 52 pasan.
+- `docs/ueno-2026-11-07/modelo-ueno-resultados-v2.md` y `v3.md`: se retira «luz» por decisión del autor (sin cambio de cifras); nota y glosario actualizados.
+
 ### 2026-12-05 — Preregistro del dominio Estado
 
 - `reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_2026-12-05.md`: H3 (el signo de b, congelado con 2012–2025, predice la dirección de R en 2026) como única hipótesis confirmatoria, con líneas base de clase mayoritaria, persistencia y nulo AR(1); H1 y H2 exploratorias. `docs/estado-snt.md` (de Muse) documenta los datos ya vistos. `docs/estado-snt-valores.csv` y `ADENDA1_ESTADO_CONGELAMIENTO_B_2026-12-05.md` fijan los b congelados (SHA-256 `cdb17b39…`); `ADENDA2_ESTADO_POBLACION_H3_2026-12-05.md` precisa la población de H3 (232 entidades con n ≥ 8, base mayoritaria 84.1 %) y el manejo de ausentes.
