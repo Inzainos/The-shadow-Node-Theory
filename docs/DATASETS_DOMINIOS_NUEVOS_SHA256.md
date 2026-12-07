@@ -5,6 +5,7 @@ Generado el 2026-12-04 por Muse a partir de la copia local; revisado y publicado
 ## Estado
 
 - **Copia en Drive (restringida), subida el 2026-12-04/05.** Carpeta `datasets-dominios-nuevos-2026-12-04`, ID `1b5pisrGP9Zv6xBEDNtdrfhxrlMVySPsk`, dentro de la carpeta SNT. Permisos verificados: un solo permiso (propietario); sin acceso por enlace. Los nombres y tamaños de los 8 archivos coinciden con la tabla de abajo (comprobado en Drive; los SHA-256 de los zip los calculó Muse en local antes de subir).
+- **Re-descarga verificada el 2026-12-07** (Muse, desde Drive con `alt=media`): los 7 contenedores coinciden en bytes y SHA-256 con la tabla; la concatenación de las 3 partes de `estado` da `4639718044ee…b004cce` (1 147 750 146 B). No se resubió nada.
 - No están en git: GitHub rechaza archivos de más de 100 MB y este repo no permite reescribir historia.
 - Procedencia, licencia y fecha de descarga de cada fuente están en los `PROCEDENCIA-*.md` listados abajo; la revisión de licencias está en la sección siguiente: hay conflictos sin resolver y una fuente (OLADE) que no se debe redistribuir.
 - Los SHA-256 de los 316 archivos individuales los calculó Muse en local; no se recalcularon desde esta sesión.
