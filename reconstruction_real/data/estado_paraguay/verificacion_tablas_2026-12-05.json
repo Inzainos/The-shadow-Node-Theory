@@ -1,0 +1,163 @@
+{
+  "totales_anuales": {
+    "2012": {
+      "esperado_Gs_billones": 3.02,
+      "calculado_Gs_billones": 3.0164,
+      "n_procesos": 225,
+      "ok": true
+    },
+    "2013": {
+      "esperado_Gs_billones": 0.82,
+      "calculado_Gs_billones": 0.8169,
+      "n_procesos": 799,
+      "ok": true
+    },
+    "2014": {
+      "esperado_Gs_billones": 2.88,
+      "calculado_Gs_billones": 2.8768,
+      "n_procesos": 1219,
+      "ok": true
+    },
+    "2015": {
+      "esperado_Gs_billones": 2.54,
+      "calculado_Gs_billones": 2.5378,
+      "n_procesos": 1192,
+      "ok": true
+    },
+    "2016": {
+      "esperado_Gs_billones": 4.95,
+      "calculado_Gs_billones": 4.9543,
+      "n_procesos": 1316,
+      "ok": true
+    },
+    "2017": {
+      "esperado_Gs_billones": 5.46,
+      "calculado_Gs_billones": 5.4567,
+      "n_procesos": 1917,
+      "ok": true
+    },
+    "2018": {
+      "esperado_Gs_billones": 6.17,
+      "calculado_Gs_billones": 6.1688,
+      "n_procesos": 1508,
+      "ok": true
+    },
+    "2019": {
+      "esperado_Gs_billones": 14.35,
+      "calculado_Gs_billones": 14.3542,
+      "n_procesos": 2057,
+      "ok": true
+    },
+    "2020": {
+      "esperado_Gs_billones": 10.44,
+      "calculado_Gs_billones": 10.4416,
+      "n_procesos": 1894,
+      "ok": true
+    },
+    "2021": {
+      "esperado_Gs_billones": 11.57,
+      "calculado_Gs_billones": 11.5747,
+      "n_procesos": 2940,
+      "ok": true
+    },
+    "2022": {
+      "esperado_Gs_billones": 17.8,
+      "calculado_Gs_billones": 17.8033,
+      "n_procesos": 6332,
+      "ok": true
+    },
+    "2023": {
+      "esperado_Gs_billones": 10.74,
+      "calculado_Gs_billones": 10.7421,
+      "n_procesos": 1195,
+      "ok": true
+    },
+    "2024": {
+      "esperado_Gs_billones": 17.04,
+      "calculado_Gs_billones": 17.0436,
+      "n_procesos": 1719,
+      "ok": true
+    },
+    "2025": {
+      "esperado_Gs_billones": 24.98,
+      "calculado_Gs_billones": 24.9796,
+      "n_procesos": 8292,
+      "ok": true
+    },
+    "2026": {
+      "esperado_Gs_billones": 7.49,
+      "calculado_Gs_billones": 7.4865,
+      "n_procesos": 2858,
+      "ok": true
+    }
+  },
+  "totales_ok": true,
+  "total_ventana_2012_2025_Gs_billones": 132.7669,
+  "total_ventana_esperado": 132.77,
+  "ventana_ok": true,
+  "n_procesos_2025": 8292,
+  "n_procesos_2025_esperado": 8292,
+  "filas_leidas": 45865,
+  "buyers_2026_con_tender": 302,
+  "buyers_2026_R0_explicito": [],
+  "n_2026_R0": 0,
+  "n_frozen": 372,
+  "frozen_sin_serie": [],
+  "frozen_sin_serie_2012_2026": [],
+  "dif_Rultimo_mayor_5e4": [],
+  "dif_R2026_mayor_5e4": [],
+  "nombre_diferente": [],
+  "tipo_diferente": [],
+  "sin_R2025_pese_a_ultimo_2025": [],
+  "municipal_2025": {
+    "ajustadas_pct": 5.35,
+    "n_ajustadas": 191,
+    "con_serie_pct": 5.73,
+    "n_con_serie": 262,
+    "esperado_ajustadas_pct": 5.35,
+    "esperado_con_serie_pct": 5.72,
+    "esperado_n_ajustadas": 191,
+    "esperado_n_con_serie": 262
+  },
+  "top3_2025": [
+    [
+      "DNCP-SICP-CODE-306",
+      "Ministerio de Salud Pública y Bienestar Social (MSPBS)",
+      27.71
+    ],
+    [
+      "DNCP-SICP-CODE-20",
+      "Ministerio de Obras Públicas y Comunicaciones (MOPC)",
+      16.52
+    ],
+    [
+      "DNCP-SICP-CODE-157",
+      "Instituto de Previsión Social (IPS)",
+      15.08
+    ]
+  ],
+  "top3_2025_total_pct": 59.31,
+  "n_entidades_series": 372,
+  "n_filas_series": 3513,
+  "anios_series": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "n_entidades_licitado": 372,
+  "n_filas_licitado": 3513,
+  "buyer_vacio_total_Gs": 0,
+  "buyer_vacio_anios": []
+}
