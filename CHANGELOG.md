@@ -25,6 +25,11 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-07 — Scripts de origen del análisis de Estado
+
+- `reconstruction_real/code/origen_estado/`: `aplicar_snt_estado.py` (SHA-256 `5ec11841…`, verificado contra el que Muse reportó en noviembre) y `construir_tablas.py`, sin modificar, con LEEME (rutas absolutas de la máquina de Muse; vocabulario retirado en el docstring). `.flake8` excluye ese directorio para no tocar los archivos.
+- `reconstruction_real/data/estado_paraguay/verificacion_tablas_2026-12-05.json`: verificación de las tablas contra `estado-snt.md` y los valores congelados.
+
 ### 2026-12-05 (3) — Tablas derivadas de Estado en el repo
 
 - `reconstruction_real/data/estado_paraguay/`: `estado_series_R_2012_2026.csv` y `estado_licitado_por_entidad_anio.csv` (3513 filas cada una, 372 entidades, 2012–2026; 2026 parcial), con LEEME, atribución a DNCP (CC BY 4.0) y SHA-256. Son las entradas de los scripts de H3 y de los exploratorios.

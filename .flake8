@@ -2,13 +2,16 @@
 # Single source of truth for linting. CI runs `flake8 .` and picks this up.
 # We fail the build on real errors: syntax, undefined names, unused imports and
 # variables (F401/F841) and redefinitions (F811); archive/
-# and Legacy/ hold historical/superseded code that is intentionally not linted.
+# and Legacy/ hold historical/superseded code that is intentionally not linted;
+# reconstruction_real/code/origen_estado/ holds the author's scripts byte-identical
+# to the originals (their SHA-256 is part of the preregistration), so not edited to satisfy lint.
 select = E9,F63,F7,F82,F401,F811,F841
 exclude =
     .git,
     __pycache__,
     archive,
     Legacy,
+    reconstruction_real/code/origen_estado,
 show_source = True
 statistics = True
 count = True
