@@ -25,6 +25,14 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-08 — Script de la prueba H3-BIS (sin datos)
+
+- Nuevo `reconstruction_real/code/bis_h3_prueba.py` y `reconstruction_real/tests/test_bis_h3_prueba.py`
+  (11 pruebas con matriz sintética). Dos modos: `congelar` (solo lee hasta el año de
+  ajuste y escribe los b) y `probar` (exige el SHA-256 de los b registrado en la adenda).
+  Verifica el SHA-256 de la matriz y aborta si no coincide. No se ha corrido sobre
+  datos del BIS; su SHA-256 se registrará en la adenda 1 del preregistro.
+
 ### 2026-12-07 — Scripts de origen del análisis de Estado
 
 - `reconstruction_real/code/origen_estado/`: `aplicar_snt_estado.py` (SHA-256 `5ec11841…`, verificado contra el que Muse reportó en noviembre) y `construir_tablas.py`, sin modificar, con LEEME (rutas absolutas de la máquina de Muse; vocabulario retirado en el docstring). `.flake8` excluye ese directorio para no tocar los archivos.
