@@ -1,0 +1,3 @@
+
+# Congelados del BIS: los bytes registrados por SHA-256 no deben normalizarse (CRLF del script)
+reconstruction_real/data/bis_finanzas/*.csv -text

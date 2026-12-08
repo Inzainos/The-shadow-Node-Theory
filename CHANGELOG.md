@@ -25,6 +25,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   fórmula de sombra «mueve el mismo flujo sin pagar la luz». El renombre de la
   «luz de costo» y el guion de video quedan pendientes.
 
+### 2026-12-08 — Adenda 2 del BIS: b congelados (perfil retro)
+
+- `reconstruction_real/data/bis_finanzas/b_congelados_retro_2026-12-08.csv` (206 contrapartes, SHA-256 `76fe604d…397cd8`) y `ADENDA2_BIS_CONGELAMIENTO_B_2026-12-08.md`. `.gitattributes` protege sus saltos de línea. No se ha visto ningún valor de 2020–2025; falta correr `probar` una vez.
+
 ### 2026-12-08 — Script de la prueba H3-BIS (sin datos)
 
 - Nuevo `reconstruction_real/code/bis_h3_prueba.py` y `reconstruction_real/tests/test_bis_h3_prueba.py`
