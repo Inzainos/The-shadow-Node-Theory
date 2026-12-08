@@ -33,6 +33,14 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
   Verifica el SHA-256 de la matriz y aborta si no coincide. No se ha corrido sobre
   datos del BIS; su SHA-256 se registrará en la adenda 1 del preregistro.
 
+### 2026-12-07 — Preregistro del BIS (Finanzas, flujos entre países)
+
+- Nuevo `reconstruction_real/preregistro/PREREGISTRO_BIS_FINANZAS_2026-12-07.md`: H3-BIS
+  (el signo de b congelado con 2000–2019 predice el cambio de R 2019→2025, contra
+  mayoría, persistencia y nulo AR(1)) y réplica prospectiva con 2026-Q4. Declara lo
+  ya visto (solo agregados de `bis-resumen.md`). La adenda 1 fijará columnas y exclusiones
+  por estructura antes de calcular nada. Sin datos ni código de análisis todavía.
+
 ### 2026-12-07 — Scripts de origen del análisis de Estado
 
 - `reconstruction_real/code/origen_estado/`: `aplicar_snt_estado.py` (SHA-256 `5ec11841…`, verificado contra el que Muse reportó en noviembre) y `construir_tablas.py`, sin modificar, con LEEME (rutas absolutas de la máquina de Muse; vocabulario retirado en el docstring). `.flake8` excluye ese directorio para no tocar los archivos.
