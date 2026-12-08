@@ -1,0 +1,10 @@
+2026-12-08 03:08:26,154 | INFO    | modo=probar perfil=retro {'ajuste': 2019, 'base': 2019, 'prueba': 2025, 'previo': 2013}
+2026-12-08 03:08:26,404 | INFO    | matriz verificada: bd8b7206519bd78df51ef62bbfb6cf849b96a8c9c68718b8463a3587afc629e3 (max_anio=2025)
+2026-12-08 03:08:30,758 | INFO    | lectura: {'filas': 680583, 'no_claims': 371367, 'no_q4': 232580, 'fuera_anio': 0, 'agregado': 147, 'vacias': 0, 'autoref': 0, 'break': 4515, 'usadas': 76489}
+2026-12-08 03:08:31,016 | INFO    | matriz verificada: bd8b7206519bd78df51ef62bbfb6cf849b96a8c9c68718b8463a3587afc629e3 (max_anio=2025)
+2026-12-08 03:08:34,353 | INFO    | lectura: {'filas': 680583, 'no_claims': 371367, 'no_q4': 232580, 'fuera_anio': 0, 'agregado': 147, 'vacias': 0, 'autoref': 0, 'break': 4515, 'usadas': 71974}
+2026-12-08 03:08:35,769 | INFO    | primaria: n=206 acc_b=0.442 base_i=0.665 base_ii=0.515 IC95=(0.3737864077669903, 0.5097087378640777) p_AR1=0.015 -> no concluyente
+2026-12-08 03:08:36,787 | INFO    | sin_top5: n=201 acc_b=0.443 base_i=0.677 base_ii=0.517 IC95=(0.373134328358209, 0.5124378109452736) p_AR1=0.02 -> no concluyente
+2026-12-08 03:08:37,869 | INFO    | declarantes_constantes: n=205 acc_b=0.463 base_i=0.678 base_ii=0.546 IC95=(0.3951219512195122, 0.5317073170731708) p_AR1=0.0065 -> no concluyente
+2026-12-08 03:08:38,752 | INFO    | sin_filas_break: n=206 acc_b=0.442 base_i=0.694 base_ii=0.515 IC95=(0.3737864077669903, 0.5097087378640777) p_AR1=0.0075 -> no concluyente
+2026-12-08 03:08:38,756 | INFO    | veredicto de H3-BIS (población primaria): no concluyente
