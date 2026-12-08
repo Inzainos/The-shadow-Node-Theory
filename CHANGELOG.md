@@ -29,6 +29,11 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 - `reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md` y los seis archivos `resultado_retro_2026-12-08_*` (JSON, log, cuatro detalles) en `reconstruction_real/data/bis_finanzas/`, sin edición. `probar` corrido una vez: exactitud 0.442 (n = 206) contra mayoría 0.665 y persistencia 0.515; IC95 0.374–0.510; las tres sensibilidades igual. Falla registrada con sus números: por debajo de la mayoría en las cuatro poblaciones; el criterio da «no concluyente», no «falsa».
 
+### 2026-12-08 — Adenda 5 del BIS: b congelados de H3-BIS-P; SHA de `verificacion.json` de Finanzas-mundo
+
+- `b_congelados_prosp_2026-12-08.csv` (208 contrapartes, SHA-256 `ca182589…a9c81`), su log y `ADENDA5_BIS_CONGELAMIENTO_B_PROSP_2026-12-08.md`. Ningún valor de 2026 visto; falta el 2026-Q4.
+- `reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-verificacion.json` (24 996 B, SHA-256 `45fee9bc…12f97`) registrado en `docs/FINANZAS_MUNDO_ORIGEN_2026-12-07.md`; cierra el hueco del SHA. El documento original `finanzas-mundo-snt.md` sigue sin localizarse.
+
 ### 2026-12-08 — Adenda 4 del BIS: nota del retro y regla de muestra emparejada
 
 - `ADENDA4_BIS_NOTA_RETRO_Y_REGLA_PROSPECTIVA_2026-12-08.md` y anexo con la revisión de Muse: CUW explica n=205 vs 206 en `sin_filas_break` del retro (veredicto sin cambio, no se re-corre). `bis_h3_prueba.py`: en el perfil `prosp` la población excluye contrapartes con serie < 10 puntos en la variante (retro intacto); el log da n_pob y n_nulo. 2 pruebas nuevas.

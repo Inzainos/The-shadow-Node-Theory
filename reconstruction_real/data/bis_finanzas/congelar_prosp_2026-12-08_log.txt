@@ -1,0 +1,4 @@
+2026-12-08 13:30:22,014 | INFO    | modo=congelar perfil=prosp {'ajuste': 2025, 'base': 2025, 'prueba': 2026, 'previo': 2024, 'muestra_emparejada': True}
+2026-12-08 13:30:22,184 | INFO    | matriz verificada: bd8b7206519bd78df51ef62bbfb6cf849b96a8c9c68718b8463a3587afc629e3 (max_anio=2025)
+2026-12-08 13:30:24,406 | INFO    | lectura: {'filas': 680583, 'no_claims': 371367, 'no_q4': 232580, 'fuera_anio': 0, 'agregado': 147, 'vacias': 0, 'autoref': 0, 'break': 4515, 'usadas': 76489}
+2026-12-08 13:30:24,446 | INFO    | b congelados: 208 contrapartes -> /home/hatch/workspace/snt-taxonomia/bis-congelar/bis_prosp_b_congelados.csv sha256=ca182589924e5bdde321354e592b39d7b4bd3459a5e56914159a7f6d628a9c81

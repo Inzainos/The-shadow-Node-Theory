@@ -1,0 +1,1099 @@
+{
+  "b_deriva_recomputada_muestra": {
+    "n_verificados": 42,
+    "n_fallas": 0,
+    "fallas": [],
+    "ok_detalle": [
+      [
+        "AGO",
+        "morosidad_pct",
+        "b_csv=0.782 b_rec=0.782 R2_csv=0.674 R2_rec=0.674 n=14/14"
+      ],
+      [
+        "ARG",
+        "morosidad_gfdd_pct",
+        "b_csv=0.321 b_rec=0.321 R2_csv=0.315 R2_rec=0.315 n=11/11"
+      ],
+      [
+        "ARM",
+        "morosidad_gfdd_pct",
+        "b_csv=0.326 b_rec=0.326 R2_csv=0.588 R2_rec=0.588 n=11/11"
+      ],
+      [
+        "BDI",
+        "morosidad_gfdd_pct",
+        "b_csv=0.344 b_rec=0.344 R2_csv=0.49 R2_rec=0.49 n=9/9"
+      ],
+      [
+        "BGD",
+        "morosidad_pct",
+        "b_csv=0.639 b_rec=0.639 R2_csv=0.615 R2_rec=0.615 n=14/14"
+      ],
+      [
+        "BOL",
+        "morosidad_pct",
+        "b_csv=0.097 b_rec=0.097 R2_csv=0.099 R2_rec=0.099 n=15/15"
+      ],
+      [
+        "BTN",
+        "morosidad_gfdd_pct",
+        "b_csv=0.264 b_rec=0.264 R2_csv=0.679 R2_rec=0.679 n=10/10"
+      ],
+      [
+        "CMR",
+        "morosidad_gfdd_pct",
+        "b_csv=0.066 b_rec=0.066 R2_csv=0.183 R2_rec=0.183 n=11/11"
+      ],
+      [
+        "COG",
+        "morosidad_pct",
+        "b_csv=1.491 b_rec=1.491 R2_csv=0.819 R2_rec=0.819 n=14/14"
+      ],
+      [
+        "COG",
+        "morosidad_gfdd_pct",
+        "b_csv=1.516 b_rec=1.516 R2_csv=0.779 R2_rec=0.779 n=11/11"
+      ],
+      [
+        "COL",
+        "morosidad_gfdd_pct",
+        "b_csv=0.236 b_rec=0.236 R2_csv=0.577 R2_rec=0.577 n=11/11"
+      ],
+      [
+        "DZA",
+        "morosidad_pct",
+        "b_csv=0.116 b_rec=0.116 R2_csv=0.112 R2_rec=0.112 n=15/15"
+      ],
+      [
+        "GAB",
+        "morosidad_pct",
+        "b_csv=0.595 b_rec=0.595 R2_csv=0.583 R2_rec=0.583 n=14/14"
+      ],
+      [
+        "GAB",
+        "morosidad_gfdd_pct",
+        "b_csv=0.717 b_rec=0.717 R2_csv=0.655 R2_rec=0.655 n=11/11"
+      ],
+      [
+        "GIN",
+        "morosidad_gfdd_pct",
+        "b_csv=0.641 b_rec=0.641 R2_csv=0.682 R2_rec=0.682 n=8/8"
+      ],
+      [
+        "GNQ",
+        "morosidad_pct",
+        "b_csv=1.076 b_rec=1.076 R2_csv=0.871 R2_rec=0.871 n=14/14"
+      ],
+      [
+        "GNQ",
+        "morosidad_gfdd_pct",
+        "b_csv=1.089 b_rec=1.089 R2_csv=0.857 R2_rec=0.857 n=10/10"
+      ],
+      [
+        "GRC",
+        "morosidad_gfdd_pct",
+        "b_csv=0.583 b_rec=0.583 R2_csv=0.787 R2_rec=0.787 n=11/11"
+      ],
+      [
+        "IND",
+        "morosidad_gfdd_pct",
+        "b_csv=0.677 b_rec=0.677 R2_csv=0.868 R2_rec=0.868 n=11/11"
+      ],
+      [
+        "IRQ",
+        "morosidad_pct",
+        "b_csv=0.554 b_rec=0.554 R2_csv=0.495 R2_rec=0.495 n=10/10"
+      ],
+      [
+        "KEN",
+        "morosidad_pct",
+        "b_csv=0.462 b_rec=0.462 R2_csv=0.772 R2_rec=0.772 n=15/15"
+      ],
+      [
+        "KEN",
+        "morosidad_gfdd_pct",
+        "b_csv=0.439 b_rec=0.439 R2_csv=0.547 R2_rec=0.547 n=11/11"
+      ],
+      [
+        "LBN",
+        "morosidad_pct",
+        "b_csv=0.702 b_rec=0.702 R2_csv=0.568 R2_rec=0.568 n=9/9"
+      ],
+      [
+        "LBN",
+        "morosidad_gfdd_pct",
+        "b_csv=0.93 b_rec=0.93 R2_csv=0.603 R2_rec=0.603 n=10/10"
+      ],
+      [
+        "LKA",
+        "morosidad_pct",
+        "b_csv=0.482 b_rec=0.482 R2_csv=0.278 R2_rec=0.278 n=14/14"
+      ],
+      [
+        "LUX",
+        "morosidad_pct",
+        "b_csv=0.882 b_rec=0.882 R2_csv=0.732 R2_rec=0.732 n=13/13"
+      ],
+      [
+        "MAC",
+        "morosidad_pct",
+        "b_csv=0.734 b_rec=0.734 R2_csv=0.226 R2_rec=0.226 n=15/15"
+      ],
+      [
+        "MOZ",
+        "morosidad_pct",
+        "b_csv=0.994 b_rec=0.994 R2_csv=0.661 R2_rec=0.661 n=12/12"
+      ],
+      [
+        "NAM",
+        "morosidad_pct",
+        "b_csv=0.625 b_rec=0.625 R2_csv=0.563 R2_rec=0.563 n=15/15"
+      ],
+      [
+        "NAM",
+        "morosidad_gfdd_pct",
+        "b_csv=0.439 b_rec=0.439 R2_csv=0.351 R2_rec=0.351 n=11/11"
+      ],
+      [
+        "NPL",
+        "morosidad_pct",
+        "b_csv=1.12 b_rec=1.12 R2_csv=0.414 R2_rec=0.414 n=9/9"
+      ],
+      [
+        "PAN",
+        "morosidad_gfdd_pct",
+        "b_csv=0.348 b_rec=0.348 R2_csv=0.474 R2_rec=0.474 n=11/11"
+      ],
+      [
+        "PER",
+        "morosidad_pct",
+        "b_csv=0.352 b_rec=0.352 R2_csv=0.929 R2_rec=0.929 n=15/15"
+      ],
+      [
+        "PNG",
+        "morosidad_pct",
+        "b_csv=0.458 b_rec=0.458 R2_csv=0.689 R2_rec=0.689 n=14/14"
+      ],
+      [
+        "SLB",
+        "morosidad_pct",
+        "b_csv=0.212 b_rec=0.212 R2_csv=0.167 R2_rec=0.167 n=15/15"
+      ],
+      [
+        "TCD",
+        "morosidad_pct",
+        "b_csv=0.623 b_rec=0.623 R2_csv=0.765 R2_rec=0.765 n=14/14"
+      ],
+      [
+        "TCD",
+        "morosidad_gfdd_pct",
+        "b_csv=0.563 b_rec=0.563 R2_csv=0.688 R2_rec=0.688 n=11/11"
+      ],
+      [
+        "UKR",
+        "morosidad_pct",
+        "b_csv=0.454 b_rec=0.454 R2_csv=0.617 R2_rec=0.617 n=15/15"
+      ],
+      [
+        "UKR",
+        "morosidad_gfdd_pct",
+        "b_csv=0.611 b_rec=0.611 R2_csv=0.673 R2_rec=0.673 n=11/11"
+      ],
+      [
+        "UZB",
+        "morosidad_pct",
+        "b_csv=0.421 b_rec=0.421 R2_csv=0.278 R2_rec=0.278 n=15/15"
+      ],
+      [
+        "VUT",
+        "morosidad_pct",
+        "b_csv=0.486 b_rec=0.486 R2_csv=0.816 R2_rec=0.816 n=8/8"
+      ],
+      [
+        "VUT",
+        "morosidad_gfdd_pct",
+        "b_csv=0.499 b_rec=0.499 R2_csv=0.845 R2_rec=0.845 n=9/9"
+      ]
+    ]
+  },
+  "reservas_mundo_2010_usd": 10132956608391.16,
+  "reservas_mundo_2024_usd": 14866973530840.18,
+  "china_reservas_2024_usd": 3456024808739.12,
+  "china_cuota_2024_pct": 23.25,
+  "top6_reservas_2024": [
+    [
+      "CHN",
+      3456024808739.12
+    ],
+    [
+      "JPN",
+      1230666979042.45
+    ],
+    [
+      "USA",
+      910036546651.5
+    ],
+    [
+      "CHE",
+      909365744096.39
+    ],
+    [
+      "IND",
+      643042560625.54
+    ],
+    [
+      "RUS",
+      608360767884.9
+    ]
+  ],
+  "top6_cuota_2024_pct": 52.18,
+  "mediana_NPL_ultimo_pct": 3.16,
+  "n_paises_NPL_ultimo": 154,
+  "NPL_ge20": [
+    [
+      "TCD",
+      2023,
+      31.51
+    ],
+    [
+      "GNQ",
+      2023,
+      31.15
+    ],
+    [
+      "UKR",
+      2024,
+      30.29
+    ],
+    [
+      "GHA",
+      2024,
+      21.79
+    ],
+    [
+      "DZA",
+      2024,
+      20.68
+    ]
+  ],
+  "NPL_ge10_n": 26,
+  "senales_ge1": 92,
+  "senales_ge3": 19,
+  "tiempo_estimado_n": 63,
+  "tiempo_ya_en_umbral_n": 32,
+  "luz": {
+    "CAR_n": 145,
+    "CAR_bajo_8_alerta": 1,
+    "CAR_bajo_6_crisis": 1,
+    "CAR_min_pais": [
+      "TCD",
+      [
+        2020,
+        5.9700595
+      ]
+    ],
+    "CAP_n": 142,
+    "CAP_bajo_5_alerta": 4,
+    "CAP_bajo_3_crisis": 0,
+    "PROV_n": 143,
+    "PROV_bajo_40_alerta": 22,
+    "PROV_bajo_25_crisis": 5,
+    "Z_n": 172,
+    "Z_bajo_5_alerta": 6,
+    "Z_bajo_3_crisis": 2
+  },
+  "niveles_hub_reservas_2024": {
+    "N0_>=10pct": 1,
+    "N1_3a10pct": 6,
+    "N2_1a3pct": 14,
+    "N3_<1pct": 143
+  },
+  "niveles_hub_listas": {
+    "N0_>=10pct": [
+      "CHN"
+    ],
+    "N1_3a10pct": [
+      "CHE",
+      "IND",
+      "JPN",
+      "RUS",
+      "SAU",
+      "USA"
+    ],
+    "N2_1a3pct": [
+      "ARE",
+      "BRA",
+      "DEU",
+      "FRA",
+      "GBR",
+      "IDN",
+      "ISR",
+      "ITA",
+      "KOR",
+      "MEX",
+      "POL",
+      "SGP",
+      "THA",
+      "TUR"
+    ],
+    "N3_<1pct": [
+      "ABW",
+      "AGO",
+      "ALB",
+      "ARG",
+      "ARM",
+      "ATG",
+      "AUS",
+      "AUT",
+      "AZE",
+      "BEL",
+      "BGD",
+      "BGR",
+      "BHR",
+      "BHS",
+      "BIH",
+      "BLR",
+      "BLZ",
+      "BOL",
+      "BRB",
+      "BRN",
+      "BTN",
+      "BWA",
+      "CAF",
+      "CAN",
+      "CHL",
+      "CMR",
+      "COG",
+      "COL",
+      "COM",
+      "CPV",
+      "CRI",
+      "CYM",
+      "CYP",
+      "CZE",
+      "DJI",
+      "DMA",
+      "DNK",
+      "DOM",
+      "DZA",
+      "ECU",
+      "EGY",
+      "ESP",
+      "EST",
+      "ETH",
+      "FIN",
+      "FJI",
+      "GAB",
+      "GEO",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNQ",
+      "GRC",
+      "GRD",
+      "GTM",
+      "GUY",
+      "HND",
+      "HRV",
+      "HTI",
+      "HUN",
+      "IRL",
+      "IRQ",
+      "ISL",
+      "JAM",
+      "JOR",
+      "KAZ",
+      "KEN",
+      "KGZ",
+      "KHM",
+      "KNA",
+      "KWT",
+      "LAO",
+      "LBN",
+      "LBR",
+      "LBY",
+      "LCA",
+      "LKA",
+      "LSO",
+      "LTU",
+      "LUX",
+      "LVA",
+      "MAC",
+      "MAR",
+      "MDA",
+      "MDG",
+      "MDV",
+      "MKD",
+      "MLT",
+      "MNE",
+      "MNG",
+      "MOZ",
+      "MUS",
+      "MYS",
+      "NAM",
+      "NGA",
+      "NIC",
+      "NLD",
+      "NOR",
+      "NPL",
+      "NZL",
+      "OMN",
+      "PAK",
+      "PAN",
+      "PER",
+      "PHL",
+      "PNG",
+      "PRT",
+      "PRY",
+      "PSE",
+      "QAT",
+      "ROU",
+      "RWA",
+      "SLB",
+      "SLE",
+      "SLV",
+      "SMR",
+      "SRB",
+      "SSD",
+      "STP",
+      "SUR",
+      "SVK",
+      "SVN",
+      "SWE",
+      "SWZ",
+      "SYC",
+      "TCD",
+      "TJK",
+      "TLS",
+      "TON",
+      "TTO",
+      "TUN",
+      "UGA",
+      "UKR",
+      "URY",
+      "UZB",
+      "VCT",
+      "VNM",
+      "VUT",
+      "WSM",
+      "XKX",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ]
+  },
+  "R_analogo_n_paises": 143,
+  "R_analogo_clasificacion": {
+    "convergencia/leapfrog (b<0)": 81,
+    "deriva 0<=b<1": 58,
+    "banda descriptiva b>=1 (sin clasificar)": 4
+  },
+  "R_analogo_cruce_alerta_n": 66,
+  "R_analogo_cruce_crisis_n": 25,
+  "b_R_recomputado": {
+    "n_verificados": 143,
+    "n_fallas": 0,
+    "fallas": [],
+    "ok_detalle": [
+      [
+        "AFG",
+        "b_R=-0.513 b_rec=-0.513 R2=0.159 R2_rec=0.159 n=9/9"
+      ],
+      [
+        "AGO",
+        "b_R=0.853 b_rec=0.853 R2=0.655 R2_rec=0.655 n=14/14"
+      ],
+      [
+        "ALB",
+        "b_R=-0.636 b_rec=-0.636 R2=0.526 R2_rec=0.526 n=15/15"
+      ],
+      [
+        "ARE",
+        "b_R=-0.006 b_rec=-0.006 R2=0.001 R2_rec=0.001 n=15/15"
+      ],
+      [
+        "ARG",
+        "b_R=0.367 b_rec=0.367 R2=0.34 R2_rec=0.34 n=15/15"
+      ],
+      [
+        "ARM",
+        "b_R=-0.156 b_rec=-0.156 R2=0.043 R2_rec=0.043 n=15/15"
+      ],
+      [
+        "ATG",
+        "b_R=-0.63 b_rec=-0.63 R2=0.536 R2_rec=0.536 n=10/10"
+      ],
+      [
+        "AUS",
+        "b_R=-0.38 b_rec=-0.38 R2=0.801 R2_rec=0.801 n=15/15"
+      ],
+      [
+        "AUT",
+        "b_R=-0.085 b_rec=-0.085 R2=0.171 R2_rec=0.171 n=15/15"
+      ],
+      [
+        "BEL",
+        "b_R=-0.269 b_rec=-0.269 R2=0.41 R2_rec=0.41 n=15/15"
+      ],
+      [
+        "BGD",
+        "b_R=0.685 b_rec=0.685 R2=0.612 R2_rec=0.612 n=14/14"
+      ],
+      [
+        "BGR",
+        "b_R=-0.61 b_rec=-0.61 R2=0.557 R2_rec=0.557 n=15/15"
+      ],
+      [
+        "BIH",
+        "b_R=-0.511 b_rec=-0.511 R2=0.519 R2_rec=0.519 n=15/15"
+      ],
+      [
+        "BLR",
+        "b_R=0.084 b_rec=0.084 R2=0.023 R2_rec=0.023 n=15/15"
+      ],
+      [
+        "BLZ",
+        "b_R=-1.033 b_rec=-1.033 R2=0.655 R2_rec=0.655 n=8/8"
+      ],
+      [
+        "BOL",
+        "b_R=0.1 b_rec=0.1 R2=0.099 R2_rec=0.099 n=15/15"
+      ],
+      [
+        "BRA",
+        "b_R=-0.126 b_rec=-0.126 R2=0.315 R2_rec=0.315 n=15/15"
+      ],
+      [
+        "BRN",
+        "b_R=-0.315 b_rec=-0.315 R2=0.849 R2_rec=0.849 n=13/13"
+      ],
+      [
+        "BTN",
+        "b_R=-0.069 b_rec=-0.069 R2=0.011 R2_rec=0.011 n=15/15"
+      ],
+      [
+        "BWA",
+        "b_R=0.166 b_rec=0.166 R2=0.156 R2_rec=0.156 n=13/13"
+      ],
+      [
+        "CAF",
+        "b_R=0.129 b_rec=0.129 R2=0.048 R2_rec=0.048 n=14/14"
+      ],
+      [
+        "CAN",
+        "b_R=-0.342 b_rec=-0.342 R2=0.752 R2_rec=0.752 n=15/15"
+      ],
+      [
+        "CHE",
+        "b_R=-0.056 b_rec=-0.056 R2=0.254 R2_rec=0.254 n=15/15"
+      ],
+      [
+        "CHL",
+        "b_R=-0.131 b_rec=-0.131 R2=0.299 R2_rec=0.299 n=15/15"
+      ],
+      [
+        "CHN",
+        "b_R=0.253 b_rec=0.253 R2=0.602 R2_rec=0.602 n=15/15"
+      ],
+      [
+        "CMR",
+        "b_R=0.161 b_rec=0.161 R2=0.528 R2_rec=0.528 n=14/14"
+      ],
+      [
+        "COG",
+        "b_R=1.597 b_rec=1.597 R2=0.808 R2_rec=0.808 n=14/14"
+      ],
+      [
+        "COL",
+        "b_R=0.095 b_rec=0.095 R2=0.241 R2_rec=0.241 n=15/15"
+      ],
+      [
+        "COM",
+        "b_R=0.127 b_rec=0.127 R2=0.229 R2_rec=0.229 n=13/13"
+      ],
+      [
+        "CRI",
+        "b_R=0.096 b_rec=0.096 R2=0.263 R2_rec=0.263 n=15/15"
+      ],
+      [
+        "CYP",
+        "b_R=-0.135 b_rec=-0.135 R2=0.011 R2_rec=0.011 n=15/15"
+      ],
+      [
+        "CZE",
+        "b_R=-0.655 b_rec=-0.655 R2=0.648 R2_rec=0.648 n=15/15"
+      ],
+      [
+        "DJI",
+        "b_R=-0.862 b_rec=-0.862 R2=0.375 R2_rec=0.375 n=13/13"
+      ],
+      [
+        "DMA",
+        "b_R=-0.327 b_rec=-0.327 R2=0.322 R2_rec=0.322 n=10/10"
+      ],
+      [
+        "DNK",
+        "b_R=-0.239 b_rec=-0.239 R2=0.564 R2_rec=0.564 n=13/13"
+      ],
+      [
+        "DOM",
+        "b_R=-1.088 b_rec=-1.088 R2=0.54 R2_rec=0.54 n=8/8"
+      ],
+      [
+        "DZA",
+        "b_R=0.138 b_rec=0.138 R2=0.115 R2_rec=0.115 n=15/15"
+      ],
+      [
+        "ECU",
+        "b_R=0.055 b_rec=0.055 R2=0.058 R2_rec=0.058 n=15/15"
+      ],
+      [
+        "ESP",
+        "b_R=-0.637 b_rec=-0.637 R2=0.861 R2_rec=0.861 n=13/13"
+      ],
+      [
+        "EST",
+        "b_R=-0.569 b_rec=-0.569 R2=0.702 R2_rec=0.702 n=15/15"
+      ],
+      [
+        "FIN",
+        "b_R=0.528 b_rec=0.528 R2=0.754 R2_rec=0.754 n=15/15"
+      ],
+      [
+        "FJI",
+        "b_R=0.05 b_rec=0.05 R2=0.006 R2_rec=0.006 n=12/12"
+      ],
+      [
+        "FRA",
+        "b_R=-0.371 b_rec=-0.371 R2=0.808 R2_rec=0.808 n=15/15"
+      ],
+      [
+        "FSM",
+        "b_R=0.266 b_rec=0.266 R2=0.033 R2_rec=0.033 n=12/12"
+      ],
+      [
+        "GAB",
+        "b_R=0.63 b_rec=0.63 R2=0.575 R2_rec=0.575 n=14/14"
+      ],
+      [
+        "GBR",
+        "b_R=-0.684 b_rec=-0.684 R2=0.848 R2_rec=0.848 n=15/15"
+      ],
+      [
+        "GEO",
+        "b_R=-0.405 b_rec=-0.405 R2=0.788 R2_rec=0.788 n=15/15"
+      ],
+      [
+        "GHA",
+        "b_R=0.094 b_rec=0.094 R2=0.091 R2_rec=0.091 n=15/15"
+      ],
+      [
+        "GIN",
+        "b_R=0.291 b_rec=0.291 R2=0.243 R2_rec=0.243 n=12/12"
+      ],
+      [
+        "GMB",
+        "b_R=-0.58 b_rec=-0.58 R2=0.606 R2_rec=0.606 n=13/13"
+      ],
+      [
+        "GNQ",
+        "b_R=1.366 b_rec=1.366 R2=0.849 R2_rec=0.849 n=14/14"
+      ],
+      [
+        "GRC",
+        "b_R=0.134 b_rec=0.134 R2=0.01 R2_rec=0.01 n=15/15"
+      ],
+      [
+        "GRD",
+        "b_R=-1.226 b_rec=-1.226 R2=0.515 R2_rec=0.515 n=10/10"
+      ],
+      [
+        "GTM",
+        "b_R=0.066 b_rec=0.066 R2=0.042 R2_rec=0.042 n=15/15"
+      ],
+      [
+        "HKG",
+        "b_R=0.176 b_rec=0.176 R2=0.181 R2_rec=0.181 n=15/15"
+      ],
+      [
+        "HND",
+        "b_R=-0.17 b_rec=-0.17 R2=0.528 R2_rec=0.528 n=15/15"
+      ],
+      [
+        "HRV",
+        "b_R=-0.538 b_rec=-0.538 R2=0.414 R2_rec=0.414 n=15/15"
+      ],
+      [
+        "HUN",
+        "b_R=-0.811 b_rec=-0.811 R2=0.548 R2_rec=0.548 n=15/15"
+      ],
+      [
+        "IDN",
+        "b_R=0.055 b_rec=0.055 R2=0.069 R2_rec=0.069 n=15/15"
+      ],
+      [
+        "IND",
+        "b_R=0.265 b_rec=0.265 R2=0.097 R2_rec=0.097 n=14/14"
+      ],
+      [
+        "IRL",
+        "b_R=-1.121 b_rec=-1.121 R2=0.563 R2_rec=0.563 n=15/15"
+      ],
+      [
+        "IRQ",
+        "b_R=0.642 b_rec=0.642 R2=0.489 R2_rec=0.489 n=10/10"
+      ],
+      [
+        "ISL",
+        "b_R=-1.306 b_rec=-1.306 R2=0.811 R2_rec=0.811 n=10/10"
+      ],
+      [
+        "ISR",
+        "b_R=-0.935 b_rec=-0.935 R2=0.926 R2_rec=0.926 n=13/13"
+      ],
+      [
+        "ITA",
+        "b_R=-0.641 b_rec=-0.641 R2=0.38 R2_rec=0.38 n=15/15"
+      ],
+      [
+        "JOR",
+        "b_R=0.219 b_rec=0.219 R2=0.648 R2_rec=0.648 n=10/10"
+      ],
+      [
+        "JPN",
+        "b_R=-0.395 b_rec=-0.395 R2=0.837 R2_rec=0.837 n=13/13"
+      ],
+      [
+        "KAZ",
+        "b_R=-0.905 b_rec=-0.905 R2=0.803 R2_rec=0.803 n=15/15"
+      ],
+      [
+        "KEN",
+        "b_R=0.501 b_rec=0.501 R2=0.771 R2_rec=0.771 n=15/15"
+      ],
+      [
+        "KGZ",
+        "b_R=0.005 b_rec=0.005 R2=0.0 R2_rec=0.0 n=15/15"
+      ],
+      [
+        "KHM",
+        "b_R=0.079 b_rec=0.079 R2=0.021 R2_rec=0.021 n=15/15"
+      ],
+      [
+        "KNA",
+        "b_R=0.29 b_rec=0.29 R2=0.156 R2_rec=0.156 n=10/10"
+      ],
+      [
+        "KOR",
+        "b_R=-0.41 b_rec=-0.41 R2=0.709 R2_rec=0.709 n=14/14"
+      ],
+      [
+        "KWT",
+        "b_R=-0.783 b_rec=-0.783 R2=0.962 R2_rec=0.962 n=15/15"
+      ],
+      [
+        "LBN",
+        "b_R=0.757 b_rec=0.757 R2=0.559 R2_rec=0.559 n=9/9"
+      ],
+      [
+        "LCA",
+        "b_R=-0.231 b_rec=-0.231 R2=0.082 R2_rec=0.082 n=10/10"
+      ],
+      [
+        "LKA",
+        "b_R=0.52 b_rec=0.52 R2=0.281 R2_rec=0.281 n=14/14"
+      ],
+      [
+        "LSO",
+        "b_R=0.2 b_rec=0.2 R2=0.487 R2_rec=0.487 n=15/15"
+      ],
+      [
+        "LTU",
+        "b_R=-1.738 b_rec=-1.738 R2=0.857 R2_rec=0.857 n=15/15"
+      ],
+      [
+        "LUX",
+        "b_R=0.889 b_rec=0.889 R2=0.732 R2_rec=0.732 n=13/13"
+      ],
+      [
+        "LVA",
+        "b_R=-0.858 b_rec=-0.858 R2=0.84 R2_rec=0.84 n=14/14"
+      ],
+      [
+        "MAC",
+        "b_R=0.743 b_rec=0.743 R2=0.226 R2_rec=0.226 n=15/15"
+      ],
+      [
+        "MAR",
+        "b_R=0.252 b_rec=0.252 R2=0.883 R2_rec=0.883 n=14/14"
+      ],
+      [
+        "MCO",
+        "b_R=-0.264 b_rec=-0.264 R2=0.174 R2_rec=0.174 n=10/10"
+      ],
+      [
+        "MDA",
+        "b_R=-0.358 b_rec=-0.358 R2=0.349 R2_rec=0.349 n=15/15"
+      ],
+      [
+        "MDG",
+        "b_R=-0.184 b_rec=-0.184 R2=0.583 R2_rec=0.583 n=15/15"
+      ],
+      [
+        "MDV",
+        "b_R=-0.609 b_rec=-0.609 R2=0.578 R2_rec=0.578 n=13/13"
+      ],
+      [
+        "MEX",
+        "b_R=-0.093 b_rec=-0.093 R2=0.206 R2_rec=0.206 n=15/15"
+      ],
+      [
+        "MKD",
+        "b_R=-0.614 b_rec=-0.614 R2=0.645 R2_rec=0.645 n=15/15"
+      ],
+      [
+        "MLT",
+        "b_R=-0.433 b_rec=-0.433 R2=0.576 R2_rec=0.576 n=15/15"
+      ],
+      [
+        "MNE",
+        "b_R=-0.693 b_rec=-0.693 R2=0.746 R2_rec=0.746 n=15/15"
+      ],
+      [
+        "MNG",
+        "b_R=-0.479 b_rec=-0.479 R2=0.157 R2_rec=0.157 n=9/9"
+      ],
+      [
+        "MOZ",
+        "b_R=1.055 b_rec=1.055 R2=0.653 R2_rec=0.653 n=12/12"
+      ],
+      [
+        "MUS",
+        "b_R=0.277 b_rec=0.277 R2=0.397 R2_rec=0.397 n=15/15"
+      ],
+      [
+        "MWI",
+        "b_R=-0.792 b_rec=-0.792 R2=0.289 R2_rec=0.289 n=9/9"
+      ],
+      [
+        "MYS",
+        "b_R=-0.273 b_rec=-0.273 R2=0.797 R2_rec=0.797 n=15/15"
+      ],
+      [
+        "NAM",
+        "b_R=0.646 b_rec=0.646 R2=0.564 R2_rec=0.564 n=15/15"
+      ],
+      [
+        "NGA",
+        "b_R=-0.23 b_rec=-0.23 R2=0.08 R2_rec=0.08 n=15/15"
+      ],
+      [
+        "NIC",
+        "b_R=0.002 b_rec=0.002 R2=0.0 R2_rec=0.0 n=15/15"
+      ],
+      [
+        "NLD",
+        "b_R=-0.278 b_rec=-0.278 R2=0.653 R2_rec=0.653 n=15/15"
+      ],
+      [
+        "NOR",
+        "b_R=-0.585 b_rec=-0.585 R2=0.683 R2_rec=0.683 n=15/15"
+      ],
+      [
+        "NPL",
+        "b_R=1.152 b_rec=1.152 R2=0.416 R2_rec=0.416 n=9/9"
+      ],
+      [
+        "PAK",
+        "b_R=-0.629 b_rec=-0.629 R2=0.896 R2_rec=0.896 n=12/12"
+      ],
+      [
+        "PAN",
+        "b_R=0.032 b_rec=0.032 R2=0.023 R2_rec=0.023 n=15/15"
+      ],
+      [
+        "PER",
+        "b_R=0.362 b_rec=0.362 R2=0.928 R2_rec=0.928 n=15/15"
+      ],
+      [
+        "PHL",
+        "b_R=0.034 b_rec=0.034 R2=0.007 R2_rec=0.007 n=15/15"
+      ],
+      [
+        "PNG",
+        "b_R=0.473 b_rec=0.473 R2=0.687 R2_rec=0.687 n=14/14"
+      ],
+      [
+        "POL",
+        "b_R=-0.301 b_rec=-0.301 R2=0.556 R2_rec=0.556 n=15/15"
+      ],
+      [
+        "PRT",
+        "b_R=-0.197 b_rec=-0.197 R2=0.057 R2_rec=0.057 n=15/15"
+      ],
+      [
+        "PRY",
+        "b_R=0.217 b_rec=0.217 R2=0.653 R2_rec=0.653 n=15/15"
+      ],
+      [
+        "PSE",
+        "b_R=0.069 b_rec=0.069 R2=0.063 R2_rec=0.063 n=14/14"
+      ],
+      [
+        "ROU",
+        "b_R=-0.782 b_rec=-0.782 R2=0.594 R2_rec=0.594 n=15/15"
+      ],
+      [
+        "RUS",
+        "b_R=-0.034 b_rec=-0.034 R2=0.011 R2_rec=0.011 n=14/14"
+      ],
+      [
+        "RWA",
+        "b_R=-0.236 b_rec=-0.236 R2=0.542 R2_rec=0.542 n=15/15"
+      ],
+      [
+        "SAU",
+        "b_R=-0.135 b_rec=-0.135 R2=0.148 R2_rec=0.148 n=15/15"
+      ],
+      [
+        "SGP",
+        "b_R=0.013 b_rec=0.013 R2=0.002 R2_rec=0.002 n=10/10"
+      ],
+      [
+        "SLB",
+        "b_R=0.229 b_rec=0.229 R2=0.169 R2_rec=0.169 n=15/15"
+      ],
+      [
+        "SLV",
+        "b_R=-0.336 b_rec=-0.336 R2=0.937 R2_rec=0.937 n=15/15"
+      ],
+      [
+        "SMR",
+        "b_R=0.476 b_rec=0.476 R2=0.225 R2_rec=0.225 n=15/15"
+      ],
+      [
+        "SVK",
+        "b_R=-0.465 b_rec=-0.465 R2=0.717 R2_rec=0.717 n=15/15"
+      ],
+      [
+        "SVN",
+        "b_R=-0.884 b_rec=-0.884 R2=0.622 R2_rec=0.622 n=15/15"
+      ],
+      [
+        "SWE",
+        "b_R=-1.401 b_rec=-1.401 R2=0.681 R2_rec=0.681 n=9/9"
+      ],
+      [
+        "SWZ",
+        "b_R=0.08 b_rec=0.08 R2=0.044 R2_rec=0.044 n=15/15"
+      ],
+      [
+        "SYC",
+        "b_R=-0.183 b_rec=-0.183 R2=0.118 R2_rec=0.118 n=15/15"
+      ],
+      [
+        "TCD",
+        "b_R=0.751 b_rec=0.751 R2=0.766 R2_rec=0.766 n=14/14"
+      ],
+      [
+        "THA",
+        "b_R=-0.02 b_rec=-0.02 R2=0.012 R2_rec=0.012 n=15/15"
+      ],
+      [
+        "TJK",
+        "b_R=0.941 b_rec=0.941 R2=0.556 R2_rec=0.556 n=12/12"
+      ],
+      [
+        "TON",
+        "b_R=-0.39 b_rec=-0.39 R2=0.094 R2_rec=0.094 n=13/13"
+      ],
+      [
+        "TTO",
+        "b_R=-0.343 b_rec=-0.343 R2=0.881 R2_rec=0.881 n=15/15"
+      ],
+      [
+        "TUR",
+        "b_R=-0.104 b_rec=-0.104 R2=0.062 R2_rec=0.062 n=15/15"
+      ],
+      [
+        "TZA",
+        "b_R=-0.047 b_rec=-0.047 R2=0.008 R2_rec=0.008 n=15/15"
+      ],
+      [
+        "UGA",
+        "b_R=0.326 b_rec=0.326 R2=0.339 R2_rec=0.339 n=15/15"
+      ],
+      [
+        "UKR",
+        "b_R=0.629 b_rec=0.629 R2=0.555 R2_rec=0.555 n=15/15"
+      ],
+      [
+        "URY",
+        "b_R=-0.479 b_rec=-0.479 R2=0.237 R2_rec=0.237 n=10/10"
+      ],
+      [
+        "USA",
+        "b_R=-0.757 b_rec=-0.757 R2=0.925 R2_rec=0.925 n=15/15"
+      ],
+      [
+        "UZB",
+        "b_R=0.43 b_rec=0.43 R2=0.278 R2_rec=0.278 n=15/15"
+      ],
+      [
+        "VCT",
+        "b_R=-0.203 b_rec=-0.203 R2=0.103 R2_rec=0.103 n=10/10"
+      ],
+      [
+        "VNM",
+        "b_R=0.026 b_rec=0.026 R2=0.003 R2_rec=0.003 n=15/15"
+      ],
+      [
+        "VUT",
+        "b_R=0.533 b_rec=0.533 R2=0.81 R2_rec=0.81 n=8/8"
+      ],
+      [
+        "WSM",
+        "b_R=0.18 b_rec=0.18 R2=0.073 R2_rec=0.073 n=9/9"
+      ],
+      [
+        "XKX",
+        "b_R=-0.599 b_rec=-0.599 R2=0.61 R2_rec=0.61 n=15/15"
+      ],
+      [
+        "ZAF",
+        "b_R=-0.054 b_rec=-0.054 R2=0.036 R2_rec=0.036 n=15/15"
+      ],
+      [
+        "ZMB",
+        "b_R=-0.314 b_rec=-0.314 R2=0.327 R2_rec=0.327 n=15/15"
+      ]
+    ],
+    "nota": "Recomputación independiente 2026-11-10 (corrección C-02): b_R = ajuste log-log de R_NPL(t) = NPL%/(100-NPL%), ventana 2010-último, t = año-2009, desde la tabla limpia banco-mundial-finanzas-limpio.csv, comparada a 3 decimales con b_R_analogo de finanzas-mundo-snt-valores.csv. La verificación 42/42 de b_deriva_recomputada_muestra cubre el b sobre NPL crudo, NO los b_R publicados; este bloque es el artefacto de verificación de los b_R. Grupo b>=1 por b_R (4): COG 1.597, GNQ 1.366, NPL 1.152, MOZ 1.055. Con b_deriva (morosidad WDI) el grupo sería de 3: MOZ 0.994 < 1 (COG 1.491, GNQ 1.076, NPL 1.12). b>=1 sigue siendo banda descriptiva, sin clasificar; NUNCA prueba de superlinealidad."
+  },
+  "niveles_hub_criterio": {
+    "criterio": "Niveles por cuota de reservas con valor en 2024 en la tabla limpia banco-mundial-finanzas-limpio.csv. Solo entran los 164 países con valor 2024.",
+    "fuera_de_niveles_sin_valor_2024": [
+      "AFG",
+      "BDI",
+      "COD",
+      "CUB",
+      "ERI",
+      "FSM",
+      "HKG",
+      "IRN",
+      "MMR",
+      "MRT",
+      "MWI",
+      "SDN",
+      "SOM",
+      "SYR",
+      "TKM",
+      "TZA",
+      "VEN",
+      "YEM"
+    ],
+    "fuera_de_niveles_n": 18,
+    "nota_hong_kong": "HKG no entra en N1 porque no tiene valor de reservas en 2024 (ni en la tabla limpia ni en el CSV crudo FI.RES.TOTL.CD). Último valor 2023: USD 425.554 mil M, cuota 2,86% frente al total mundial 2024 (comparación de años mixtos, bajo el corte N1 del 3%). El valor USD 496,9 mil M / 3,34% es de 2021, no de 2024. Corrección C-02/C-03, 2026-11-10.",
+    "nota_conteo_183": "La tabla de cobertura (§2 de banco-mundial-decaimiento-paises.md) cuenta 183 países con dato de reservas FI.RES.TOTL.CD porque el CSV crudo incluye XC = Euro area, un agregado, no un país. Países con dato en la tabla limpia: 182. 182 - 164 = 18 fuera de niveles, no 19."
+  }
+}
