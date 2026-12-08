@@ -180,7 +180,7 @@ Las φ son **causas formales**. Ninguna es causa mecánica por sí sola, ni una 
 
 ## 7. ASI — Índice de Soberanía Atómica (evaluación documental)
 
-Definición (parteaguas v2 §3): ASI designa el Índice de Soberanía Atómica. **No es un seguro ni un mecanismo de absorción.** Mide cuánto control conserva la unidad atómica (depositante, jubilado, organismo) cuando el hub falla. Condiciones (alto ASI): puede elegir banco; puede retirar/transferir sin permiso del hub; tiene información veraz; puede recuperar a tiempo; puede diversificar.
+Definición (parteaguas v2 §3): ASI designa el Índice de Soberanía Atómica. Mide cuánto control conserva la unidad atómica (depositante, jubilado, organismo) cuando el hub falla. Condiciones (alto ASI): puede elegir banco; puede retirar/transferir sin permiso del hub; tiene información veraz; puede recuperar a tiempo; puede diversificar.
 
 Evaluación documental (sin cambio respecto a v1):
 

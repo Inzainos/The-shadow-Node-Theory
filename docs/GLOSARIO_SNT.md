@@ -63,7 +63,7 @@ Son los términos contra los que se definen los B. Sin ellos, los B quedan colga
 | **ASI — fórmula** | `ASI = (δH × α) / F`: δH entropía de Shannon de la distribución de tipos de evento; α = eventos autónomos / total; F = tanh(std/mean/2). | **no validado** (ver nota) | `README.md:49`; PLOS §4 **(Drive)** |
 | **φ (campo de fricción)** | Campo escalar `φ: 𝒞 × T → ℝ⁺` **postulado por dominio, no medido** como campo continuo. Tonos categóricos: `nula`, `alta`, `media`, `variable`, `fisica`. La relación general fricción → b **no está respaldada** (README «Qué se sostiene»). | no | `README.md` Capa 3 y tabla «Qué se sostiene»; `papers/CHANGELOG_marco.md:24-30` |
 
-**Nota ASI.** El README llama la separación en datos HackerEarth «perfecta»; esa cifra no está verificada de forma independiente y no se cita como resultado. En el reporte interno, el manuscrito PCSY R1 retira «precision = 1.0» y deja ROC-AUC = 0.715 **(Drive, no verificado desde el repo)**. El umbral no está resuelto: `README.md:49` dice «ASI > 1 define soberanía» y `docs/ueno-2026-11-07/finanzas-mundo-snt.md:253` cita «umbral 0.167». Las fases por umbral (<0.016, 0.016–0.167, 0.167–1.0, ≥1.0) se leen de los manuscritos **(Drive)** y quedan como pregunta abierta, no como definición. Otra colisión: en el parteaguas v1 de Ueno, «ASI» era un seguro sistémico de absorción; v2 lo redefine como Índice de Soberanía Atómica.
+**Nota ASI.** El README llama la separación en datos HackerEarth «perfecta»; esa cifra no está verificada de forma independiente y no se cita como resultado. En el reporte interno, el manuscrito PCSY R1 retira «precision = 1.0» y deja ROC-AUC = 0.715 **(Drive, no verificado desde el repo)**. El umbral no está resuelto: `README.md:49` dice «ASI > 1 define soberanía» y `docs/ueno-2026-11-07/finanzas-mundo-snt.md:253` cita «umbral 0.167». Las fases por umbral (<0.016, 0.016–0.167, 0.167–1.0, ≥1.0) se leen de los manuscritos **(Drive)** y quedan como pregunta abierta, no como definición. **Sentido único (decisión del autor, 2026-12-08):** ASI es el Índice de Soberanía Atómica, el que se maneja desde el inicio de la teoría. Ningún otro concepto usa esa sigla; los documentos de Ueno no definen un ASI distinto.
 
 ### A-caso — medido en un solo caso, no es término del marco
 
@@ -119,7 +119,6 @@ Son los términos contra los que se definen los B. Sin ellos, los B quedan colga
 | **decaimiento** | Ver §2 (tres sentidos) |
 | **sombra** | (1) extracción por el hub (v2); (2) proyección Π_θ(𝒞) (v34); (3) entidad/contrato/norma/ausencia de protocolo (Ueno). La fórmula «mueve el mismo flujo sin pagar la luz» está **retirada** (TEORIA §(c)3 **(Drive)**) |
 | **F** | caos interno tanh(std/mean/2) en ASI; fricción que gobierna b y Δ en ACO-A |
-| **ASI** | Índice de Soberanía Atómica (fórmula); seguro sistémico de absorción (parteaguas v1 de Ueno) |
 | **puente** | conexión efímera entre pares (autor); fideicomiso interno del hub (Ueno); corresponsalía/offshore/remesas (finanzas-mundo) |
 | **hub** | extractor (manuscritos, README); distribuidor activo (autor, 9 nov) |
 

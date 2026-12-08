@@ -29,6 +29,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 - `reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md` y los seis archivos `resultado_retro_2026-12-08_*` (JSON, log, cuatro detalles) en `reconstruction_real/data/bis_finanzas/`, sin edición. `probar` corrido una vez: exactitud 0.442 (n = 206) contra mayoría 0.665 y persistencia 0.515; IC95 0.374–0.510; las tres sensibilidades igual. Falla registrada con sus números: por debajo de la mayoría en las cuatro poblaciones; el criterio da «no concluyente», no «falsa».
 
+### 2026-12-08 — ASI con un solo sentido
+
+- Por decisión del autor, ASI es únicamente el Índice de Soberanía Atómica. Se retira el sentido «seguro sistémico de absorción» (parteaguas v1 de Ueno) y las frases que lo negaban, en `docs/GLOSARIO_SNT.md` (fila de colisión y nota) y en los documentos de `docs/ueno-2026-11-07/` (modelo v2/v3, parteaguas-notas v3, backcast-roche-notas v3, REVISION, AUDITORIA_MOLE_V3 y `podcast/script-v3.txt`). Las filas de auditoría que citaban esa definición quedan con una nota de retiro; solo se mueve texto, sin cambios de cifras ni de código.
+
 ### 2026-12-08 — Adenda 5 del BIS: b congelados de H3-BIS-P; SHA de `verificacion.json` de Finanzas-mundo
 
 - `b_congelados_prosp_2026-12-08.csv` (208 contrapartes, SHA-256 `ca182589…a9c81`), su log y `ADENDA5_BIS_CONGELAMIENTO_B_PROSP_2026-12-08.md`. Ningún valor de 2026 visto; falta el 2026-Q4.
