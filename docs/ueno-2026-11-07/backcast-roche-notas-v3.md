@@ -89,7 +89,7 @@ Lectura: las bandas Roche dicen CUÁNDO se rompió el sistema (Roche-C nov 2024,
 
 ADVERTENCIA HONESTA: el 5 se calibró en digital (HackerEarth, churn) y genómico (TCGA), NO en finanzas. Para usarlo en Ueno hay que definir qué cuenta como "tipo de evento" en finanzas. Candidatos: bancos distintos donde la unidad tiene fondos; instrumentos distintos (CDA, vista, bonos); contrapartes distintas. Sin esa definición, el muro es analogía, no medición. Pregunta abierta a Elán.
 
-BONUS: el ASI del repo también es "Soberanía Atómica" (espacio: "Soberanía atómica desde comportamiento (HackerEarth); umbral recalibrado de 0.5 a 0.167"). La definición de ASI de la v2 del parteaguas COINCIDE con la del repo — la bandera de colisión queda cerrada; la v1 ("seguro sistémico de absorción") era la definición errónea.
+BONUS: el ASI del repo también es "Soberanía Atómica" (espacio: "Soberanía atómica desde comportamiento (HackerEarth); umbral recalibrado de 0.5 a 0.167"). La definición de ASI de la v2 del parteaguas COINCIDE con la del repo — la bandera de colisión queda cerrada.
 
 ---
 
