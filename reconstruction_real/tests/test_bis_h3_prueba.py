@@ -146,3 +146,36 @@ def test_veredicto_reusa_criterio():
     bien = {"base_i": 0.6, "base_ii": 0.5, "ic95_acc_b": (0.7, 0.9), "nulo_ar1": {"p": 0.01}}
     assert bis.base.veredicto(bien) == "sostiene"
     assert np.isnan(bis.base.tasa(np.array([]), np.array([])))
+
+
+def _R_corta():
+    """LARGA tiene serie completa; CORTA solo 9 puntos de ajuste en prosp pero R en base y prueba."""
+    R, X = {}, {}
+    for cp, anios in (("LARGA", range(2000, 2027)), ("CORTA", list(range(2012, 2019)) + [2019, 2025, 2026])):
+        R[cp] = {a: 0.001 * (a - 1999) for a in anios}
+        X[cp] = {a: 1.0 for a in anios}
+    return R, X
+
+
+def test_muestra_emparejada_solo_en_prosp():
+    """Adenda 4: prosp excluye series cortas; retro las conserva (resultado ya registrado)."""
+    R, X = _R_corta()
+    b = {"LARGA": 1.0, "CORTA": -1.0}
+    retro = dict(bis.PERFILES["retro"])
+    f_r, ex_r = bis.poblacion(b, R, X, retro)
+    assert {f["cp_iso3"] for f in f_r} == {"LARGA", "CORTA"} and ex_r == []
+    prosp = dict(bis.PERFILES["prosp"], ajuste=2025)
+    R2 = {cp: dict(s) for cp, s in R.items()}
+    f_p, ex_p = bis.poblacion(b, R2, X, prosp)
+    assert {f["cp_iso3"] for f in f_p} == {"LARGA"}
+    assert [c for c, _ in ex_p] == ["CORTA"] and "serie <" in ex_p[0][1]
+
+
+def test_prosp_poblacion_igual_a_nulo():
+    """Con la regla, n_pob == n_nulo: nadie cae solo del nulo."""
+    R, X = _R_corta()
+    b = {"LARGA": 1.0, "CORTA": -1.0}
+    prosp = bis.PERFILES["prosp"]
+    filas, ex = bis.poblacion(b, R, X, prosp)
+    res = bis.analizar(filas, ex, prosp, "t", replicas_boot=200, replicas_nulo=50)
+    assert res["n"] == res["nulo_ar1"]["n"] == 1
