@@ -21,6 +21,11 @@ Dos modos (el congelamiento ocurre antes de ver nada del periodo de prueba):
 Perfiles (preregistro §3 y §4):
   retro  ajuste 2000-2019, base 2019, prueba 2025, persistencia = R2019 - R2013
   prosp  ajuste 2000-2025, base 2025, prueba 2026, persistencia = R2025 - R2024
+         Regla de muestra emparejada (adenda 4): en cada variante se excluye de
+         la población toda contraparte con menos de N_MIN puntos (R > 0) en su
+         serie de ajuste en esa variante, o con R_base <= 0; así la población y
+         el nulo AR(1) son la misma. El perfil retro NO la aplica (su resultado
+         ya está registrado con la adenda 3 y no se toca).
 
 Matriz de entrada: bis-lbs-transfronterizo.csv (SHA-256 verificado contra el
 manifiesto; si no coincide, ABORTA). Columnas: rep_iso3, cp_iso3, posicion
@@ -66,7 +71,7 @@ REPLICAS_NULO = 2000
 REPLICAS_BOOT = 10000
 PERFILES = {
     "retro": {"ajuste": 2019, "base": 2019, "prueba": 2025, "previo": 2013},
-    "prosp": {"ajuste": 2025, "base": 2025, "prueba": 2026, "previo": 2024},
+    "prosp": {"ajuste": 2025, "base": 2025, "prueba": 2026, "previo": 2024, "muestra_emparejada": True},
 }
 
 
@@ -204,6 +209,11 @@ def poblacion(b_cong, R, X, perfil, excluir=()):
         if perfil["base"] not in s or perfil["prueba"] not in s:
             excluidas.append((cp, "sin R en %d o %d" % (perfil["base"], perfil["prueba"])))
             continue
+        if perfil.get("muestra_emparejada"):
+            pts = [r for a, r in s.items() if a <= perfil["ajuste"] and r > 0]
+            if len(pts) < N_MIN or s[perfil["base"]] <= 0:
+                excluidas.append((cp, "serie < %d puntos o R_base <= 0 en la variante" % N_MIN))
+                continue
         obs = _signo(s[perfil["prueba"]] - s[perfil["base"]])
         if obs == 0:
             excluidas.append((cp, "sin dirección"))
@@ -325,8 +335,11 @@ def main(argv=None):
         filas, ex = poblacion(b_cong, R_, X_, perfil, excluir=excl)
         res = analizar(filas, ex, perfil, etiqueta)
         salida[etiqueta] = res
-        log.info("%s: n=%d acc_b=%.3f base_i=%.3f base_ii=%.3f IC95=%s p_AR1=%s -> %s",
-                 etiqueta, res["n"], res["acc_b"], res["base_i"], res["base_ii"],
+        if res["nulo_ar1"]["n"] != res["n"]:
+            log.warning("%s: n_pob=%d distinto de n_nulo=%d; la adenda debe explicar la contraparte",
+                        etiqueta, res["n"], res["nulo_ar1"]["n"])
+        log.info("%s: n_pob=%d n_nulo=%d acc_b=%.3f base_i=%.3f base_ii=%.3f IC95=%s p_AR1=%s -> %s",
+                 etiqueta, res["n"], res["nulo_ar1"]["n"], res["acc_b"], res["base_i"], res["base_ii"],
                  res["ic95_acc_b"], res["nulo_ar1"]["p"], res["veredicto"])
         escribir_detalle("%s_detalle_%s.csv" % (args.salida, etiqueta), filas, ex)
     salida["declarantes_constantes"]["declarantes"] = sorted(const)
