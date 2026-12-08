@@ -9,7 +9,7 @@
 | `aplicar_snt_finanzas_mundo.py` | 10527 | `d63c5ea52a81d5d862e86ac3a6f16995559b9bf441ead7c82fcd4665a46db417` | Byte a byte con Drive. En el repo: `reconstruction_real/code/origen_finanzas/` (sin modificar; rutas fijas a `/home/hatch/...`). |
 | `finanzas-mundo-snt-valores.csv` | 23409 | `7b8d843d0ba96b215b1f0e626cb81f66f9b516428bbb8fdf4eb26879f897e18b` | Byte a byte con Drive; **regenerado por el script, idéntico (`cmp`)**. En el repo: `reconstruction_real/data/finanzas_mundo/`. |
 | `banco-mundial-decaimiento-paises.md` | 25576 | `67844a086d14887ec1eca2f74751c6fb53085e2d507bdc8448f82ce8ca75210d` | Byte a byte con Drive. Solo se registra el hash (no se sube al repo). |
-| `finanzas-mundo-snt-verificacion.json` | 24996 (Drive) | **sin SHA** | Existe en Drive, pero el CLI lo devuelve re-serializado (17571 B), así que no se puede hashear el original. Contenido verificado: b_deriva 42/42, `b_R_recomputado` 143/143. Falta bajarlo desde la interfaz de Drive o por otra vía. |
+| `finanzas-mundo-snt-verificacion.json` | 24996 | `45fee9bc89e498560fe280f42184ee10e7b573493ac0268f79c4bcf009512f97` | Copia recibida el 2026-12-08 (24 996 B, el tamaño que daba Drive); SHA-256 recalculado aquí y coincide con el que Muse reportó. Copiada sin edición a `reconstruction_real/data/finanzas_mundo/`. Declara b_deriva 42/42 y `b_R_recomputado` 143/143; este registro no re-corrió esa recomputación, solo fija los bytes. Usa vocabulario retirado (luz, hub): es un artefacto de verificación, no evidencia con esas lecturas. |
 
 Entradas de la corrida (coinciden con `docs/DATASETS_DOMINIOS_NUEVOS_SHA256.md`): `banco-mundial-finanzas-limpio.csv` (2800477 B, `6d7e350c…dd6720`) y `banco-mundial-decaimiento-metricas.csv` (101133 B, `cb870ebf…3feb9`).
 
