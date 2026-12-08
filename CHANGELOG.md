@@ -29,6 +29,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 - `reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md` y los seis archivos `resultado_retro_2026-12-08_*` (JSON, log, cuatro detalles) en `reconstruction_real/data/bis_finanzas/`, sin edición. `probar` corrido una vez: exactitud 0.442 (n = 206) contra mayoría 0.665 y persistencia 0.515; IC95 0.374–0.510; las tres sensibilidades igual. Falla registrada con sus números: por debajo de la mayoría en las cuatro poblaciones; el criterio da «no concluyente», no «falsa».
 
+### 2026-12-08 — Auditoría de la teoría con la evidencia nueva
+
+- `docs/AUDITORIA_TEORIA_2026-12-08.md`: 28 afirmaciones con evidencia y acción propuesta (mantener, corregir, retirar, verificar). Es una propuesta para decisión del autor: no cambia README, marco ni `claims.yaml`.
+
 ### 2026-12-08 — ASI con un solo sentido
 
 - Por decisión del autor, ASI es únicamente el Índice de Soberanía Atómica. Se retira el sentido «seguro sistémico de absorción» (parteaguas v1 de Ueno) y las frases que lo negaban, en `docs/GLOSARIO_SNT.md` (fila de colisión y nota) y en los documentos de `docs/ueno-2026-11-07/` (modelo v2/v3, parteaguas-notas v3, backcast-roche-notas v3, REVISION, AUDITORIA_MOLE_V3 y `podcast/script-v3.txt`). Las filas de auditoría que citaban esa definición quedan con una nota de retiro; solo se mueve texto, sin cambios de cifras ni de código.
