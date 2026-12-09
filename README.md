@@ -30,7 +30,7 @@ los CSV versionados con [`reconstruction_real/claims.yaml`](reconstruction_real/
 **Capa 2 — Colapso orbital acoplado ACO-A**
 `A(τ) = c·τ^Δ`
 
-**Capa 3 — Campo de fricción φ**
+**Capa 3 — Campo de fricción φ** (postulado por dominio, no medido como campo continuo)
 `φ: 𝒞 × T → ℝ⁺` , flujo `-∇_γ φ`
 
 ![Campo φ](figures/campo_phi.png)
@@ -232,6 +232,14 @@ auditorías correspondientes — vive en
   réplicas; una forma en la tela tampoco demuestra un mecanismo causal.
 - La asociación descriptiva entre variables, la clasificación exploratoria y
   la convergencia de ACO no establecen capacidad predictiva ni universalidad.
+- **El signo de `b` no está confirmado como predictor de la dirección futura.**
+  H3-BIS (perfil retro, preregistrado y corrido una vez, 2026-12-08): con `b`
+  congelado sobre 2000–2019, el signo acertó la dirección de ΔR 2019→2025 en
+  44.2 % de 206 contrapartes, frente a
+  66.5 % de la clase mayoritaria y
+  51.5 % de la persistencia (veredicto de la regla: no concluyente). Las pruebas
+  prospectivas (H3 de Estado y H3-BIS-P) siguen pendientes
+  ([adenda 3](reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md)).
 
 ## Fuentes, datos y auditorías
 
@@ -299,11 +307,18 @@ fuente, receta reproducible y límites de inferencia; registra los cambios en
 
 | b | Lectura descriptiva |
 |---|---|
-| b < 0 | Convergencia / leapfrog |
-| -0.1 < b ≤ 0.05 | Estado estacionario |
-| 0.05 < b ≤ 0.3 | Satelización gradual |
-| 0.3 < b < 1 | Satelización activa |
+| b < 0 | La razón disminuye en la ventana |
+| -0.1 < b ≤ 0.05 | Aproximadamente estable |
+| 0.05 < b ≤ 0.3 | Crece despacio |
+| 0.3 < b < 1 | Crece de forma sublineal |
 | b ≥ 1 | Banda descriptiva no clasificada como superlineal |
+
+Los cortes son convenciones de lectura, no regímenes probados: el signo de `b`
+no predice la dirección futura mejor que las líneas base (ver «Lo que no se
+presenta como hallazgo establecido»). Cuando `R` es la cuota de una entidad
+frente al resto del sistema (Estado, BIS, Finanzas-mundo), `b < 0` aparece por
+construcción si el total se ensancha o unas pocas entidades crecen; en esos
+casos no se lee como convergencia ni como leapfrog.
 
 Figura: `figures/trayectorias_Rt.png`
 
@@ -337,11 +352,11 @@ RQ recursos cuantitativos extractables, RL cualitativos inherentes.
 | α | eventos_autónomos / total | Autonomía de decisión |
 | F | tanh(std/mean/2) | Caos interno |
 
-Umbral ASI>1 define soberanía.
+Umbral ASI>1 define soberanía (definición, no resultado validado; otros documentos citan 0.167, sin resolver; ver la sección de ASI arriba).
 Figura: `figures/campo_phi.png`
 
 **Muro de 5 eventos**
-5-Event Wall: pico de churn en ~5 eventos. Survival-Style Chart define umbral de activación en primera sesión.
+5-Event Wall: afirmación de trabajo, no umbral demostrado. La medición con la población honesta de HackerEarth muestra un gradiente suave, sin acantilado en 5 (ver la salvedad en «Hallazgos integrados»).
 
 **Dataset EFIPEM 1989-2025**
 Ratio Nacional/Estado para Ingresos y Egresos.
@@ -386,7 +401,7 @@ Capa de proyección θ=(B,V,ρ,W,λ). Tono φ.
 | Series reales | 699 |
 | Sombras | 41 |
 | LOO dominio | 50.7% (base mayoritaria 60.5%) |
-| LOO tono φ | 66.2% |
+| LOO tono φ | 66.2% (base mayoritaria 63.8%; en LODO, exactitud balanceada 36.4% contra 33.3% de azar) |
 
 Figuras: `figures/tela_incertidumbre.png`, `figures/tela_simática.png`
 

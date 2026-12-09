@@ -37,6 +37,11 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 - Por decisión del autor, ASI es únicamente el Índice de Soberanía Atómica. Se retira el sentido «seguro sistémico de absorción» (parteaguas v1 de Ueno) y las frases que lo negaban, en `docs/GLOSARIO_SNT.md` (fila de colisión y nota) y en los documentos de `docs/ueno-2026-11-07/` (modelo v2/v3, parteaguas-notas v3, backcast-roche-notas v3, REVISION, AUDITORIA_MOLE_V3 y `podcast/script-v3.txt`). Las filas de auditoría que citaban esa definición quedan con una nota de retiro; solo se mueve texto, sin cambios de cifras ni de código.
 
+### 2026-12-08 — README: correcciones de la auditoría (filas 2, 3, 6, 9, 13, 15, 23)
+
+- `README.md`: la tabla de lectura de `b` del Módulo 0 pasa a etiquetas descriptivas (sin «satelización gradual/activa» ni «estado estacionario») y gana la nota de que, en R-análogo (cuotas), `b < 0` aparece por construcción; φ se rotula «postulado»; el umbral de ASI del Módulo 0 repite su salvedad; el Muro de 5 eventos del Módulo 0 deja de decir «pico de churn en ~5 eventos»; el LOO de tono φ lleva su base; y «Lo que no se presenta» registra el resultado de H3-BIS retro.
+- `reconstruction_real/claims.yaml`: 4 claims nuevos (n, exactitud de `b`, mayoría y persistencia de H3-BIS retro) desde el detalle versionado. Verificador: 43/43 OK. No cambia ninguna cifra previa ni el marco v34.
+
 ### 2026-12-08 — Adenda 5 del BIS: b congelados de H3-BIS-P; SHA de `verificacion.json` de Finanzas-mundo
 
 - `b_congelados_prosp_2026-12-08.csv` (208 contrapartes, SHA-256 `ca182589…a9c81`), su log y `ADENDA5_BIS_CONGELAMIENTO_B_PROSP_2026-12-08.md`. Ningún valor de 2026 visto; falta el 2026-Q4.

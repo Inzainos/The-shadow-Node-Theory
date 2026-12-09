@@ -309,3 +309,34 @@ claims:
     esperado: 45.9
     escala: 1
     decimales: 1
+
+  # --- H3-BIS retro (preregistro BIS, adenda 3): el signo de b frente a las bases ---
+  - id: bis_retro_n
+    readme: "206 contrapartes"
+    archivo: reconstruction_real/data/bis_finanzas/resultado_retro_2026-12-08_detalle_primaria.csv
+    expr: "len(df)"
+    esperado: 206
+
+  - id: bis_retro_acc_b
+    readme: "44.2 % de 206"
+    archivo: reconstruction_real/data/bis_finanzas/resultado_retro_2026-12-08_detalle_primaria.csv
+    expr: "(np.where(df.b > 0, 1, -1) == df.obs).mean()"
+    esperado: 44.2
+    escala: 100
+    decimales: 1
+
+  - id: bis_retro_mayoria
+    readme: "66.5 % de la clase mayoritaria"
+    archivo: reconstruction_real/data/bis_finanzas/resultado_retro_2026-12-08_detalle_primaria.csv
+    expr: "np.maximum((df.obs == 1).mean(), (df.obs == -1).mean())"
+    esperado: 66.5
+    escala: 100
+    decimales: 1
+
+  - id: bis_retro_persistencia
+    readme: "51.5 % de la persistencia"
+    archivo: reconstruction_real/data/bis_finanzas/resultado_retro_2026-12-08_detalle_primaria.csv
+    expr: "(np.sign(df.R_base - df.R_previo) == df.obs).mean()"
+    esperado: 51.5
+    escala: 100
+    decimales: 1
