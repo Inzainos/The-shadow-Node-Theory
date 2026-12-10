@@ -196,7 +196,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 |---|---|---|
 | Estado (Paraguay; DNCP + MEF) | entidad compradora | H1 y H2 exploratorias (años ya vistos, sin veredicto). H3 confirmatoria preregistrada y congelada; se prueba con el release completo de 2026 posterior al 2027-01-31 |
 | Finanzas — BIS (flujos entre países) | país o jurisdicción contraparte | H3-BIS retro corrida una vez: no concluyente (resultado arriba). H3-BIS-P pendiente de la publicación del BIS 2026-Q4 |
-| Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro. Las cifras se reproducen desde el script y los CSV; el texto original del documento no es verificable. Usa vocabulario anterior a la depuración del glosario |
+| Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro. Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
 | Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
 | Energía, Medios, Salud | — | Sin análisis SNT ni preregistro: faltan datos (serie por nodo, ventana mínima, CSV originales) |
 
