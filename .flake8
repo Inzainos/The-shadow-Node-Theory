@@ -6,6 +6,8 @@
 # reconstruction_real/code/origen_estado/ holds the author's scripts byte-identical
 # to the originals (their SHA-256 is part of the preregistration), so not edited to satisfy lint;
 # reconstruction_real/code/origen_finanzas/ is the same case (original script of Finanzas-mundo).
+# docs/cierre-huecos-2026-12-10/ holds gap-closure evidence (recovered byte-identical
+# scripts and the run scripts that produced the downloads); not edited to satisfy lint.
 select = E9,F63,F7,F82,F401,F811,F841
 exclude =
     .git,
@@ -14,6 +16,7 @@ exclude =
     Legacy,
     reconstruction_real/code/origen_estado,
     reconstruction_real/code/origen_finanzas,
+    docs/cierre-huecos-2026-12-10,
 show_source = True
 statistics = True
 count = True
