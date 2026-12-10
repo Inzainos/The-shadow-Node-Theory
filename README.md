@@ -188,6 +188,18 @@ auditorías correspondientes — vive en
 | G — geoquímico | 1 | Sin b publicado que verificar |
 | ACO — colapsos | 18 | Serie cruda versionada; convergencia descriptiva, ligada a ventanas de evento (nulos AR(1) p=0,013) |
 
+### Dominios nuevos (fuera del corpus de 721 casos y de la tela)
+
+Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 740 trayectorias de la tela, y ninguno tiene hoy un resultado confirmatorio.** El detalle, con preregistros y adendas, está en [`docs/DOMINIOS.md`](docs/DOMINIOS.md#dominios-nuevos-fuera-del-corpus-de-721-casos).
+
+| Dominio | Unidad | Estado en una frase |
+|---|---|---|
+| Estado (Paraguay; DNCP + MEF) | entidad compradora | H1 y H2 exploratorias (años ya vistos, sin veredicto). H3 confirmatoria preregistrada y congelada; se prueba con el release completo de 2026 posterior al 2027-01-31 |
+| Finanzas — BIS (flujos entre países) | país o jurisdicción contraparte | H3-BIS retro corrida una vez: no concluyente (resultado arriba). H3-BIS-P pendiente de la publicación del BIS 2026-Q4 |
+| Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro. Las cifras se reproducen desde el script y los CSV; el texto original del documento no es verificable. Usa vocabulario anterior a la depuración del glosario |
+| Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
+| Energía, Medios, Salud | — | Sin análisis SNT ni preregistro: faltan datos (serie por nodo, ventana mínima, CSV originales) |
+
 ## Zenodo y SSRN
 
 - **Release v2.7.5.1:** [DOI 10.5281/zenodo.23958082](https://doi.org/10.5281/zenodo.23958082) — manifiesto `zenodo_manifest_v2.7.5.1.md`, eje u con integración macro, catálogo crypto 60 pares.

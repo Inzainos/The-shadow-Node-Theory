@@ -31,9 +31,9 @@ efecto. La
 fuente solo incluye aglomeraciones de al menos 300.000 habitantes, lo que deja
 un sesgo de selección/supervivencia y excluye ciudades pequeñas.
 
-**Informes:** [RC1 en dominios restantes](reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md) ·
-[prueba pre-registrada de disparadores urbanos](reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) ·
-[bloqueo de la fuente WUP para ciudades menores](reconstruction_real/audits/RESULTADOS_DESBLOQUEOS_2026-10-18.md).
+**Informes:** [RC1 en dominios restantes](../reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md) ·
+[prueba pre-registrada de disparadores urbanos](../reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) ·
+[bloqueo de la fuente WUP para ciudades menores](../reconstruction_real/audits/RESULTADOS_DESBLOQUEOS_2026-10-18.md).
 
 ### B — Países y trayectoria hub–nodo
 
@@ -59,9 +59,9 @@ dirección al cierre se asocian débilmente (`ρ = +0,224`, `p = 1,7×10⁻⁶`)
 la autocorrelación, la selección de pares y la dependencia por dominio impiden
 leerlo como predicción validada.
 
-**Informes:** [recalibración B](reconstruction_real/audits/RESULTADOS_RECALIBRACION_DOMINIO_B_2026-10-03.md) ·
-[hub comercial](reconstruction_real/audits/RECONSTRUCCION_DOMINIO_B_HUB_COMERCIO.md) ·
-[dirección temprana en tela v2](reconstruction_real/audits/TELA_EXOGENA_2026-10-21.md).
+**Informes:** [recalibración B](../reconstruction_real/audits/RESULTADOS_RECALIBRACION_DOMINIO_B_2026-10-03.md) ·
+[hub comercial](../reconstruction_real/audits/RECONSTRUCCION_DOMINIO_B_HUB_COMERCIO.md) ·
+[dirección temprana en tela v2](../reconstruction_real/audits/TELA_EXOGENA_2026-10-21.md).
 
 ### C — Regiones y curva rango–tamaño
 
@@ -81,9 +81,9 @@ réplica internacional encontró lognormal en cinco de seis niveles y potencia
 en municipios de Brasil; la prueba de Clauset no alcanzó poder suficiente en
 ninguno.
 
-**Informes:** [RC1 y autocorrelación de C](reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md) ·
-[comparación lognormal en México](reconstruction_real/audits/RESULTADOS_LOGNORMAL_2026-10-02.md) ·
-[réplica internacional de rango–tamaño](reconstruction_real/audits/RESULTADOS_RANGO_TAMANO_2026-10-02.md).
+**Informes:** [RC1 y autocorrelación de C](../reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md) ·
+[comparación lognormal en México](../reconstruction_real/audits/RESULTADOS_LOGNORMAL_2026-10-02.md) ·
+[réplica internacional de rango–tamaño](../reconstruction_real/audits/RESULTADOS_RANGO_TAMANO_2026-10-02.md).
 
 ### D — Digital / HackerEarth
 
@@ -100,7 +100,7 @@ de al menos siete días (`n = 137`). Es una medición de una cohorte y un corte,
 con censura a la derecha; informa sobre esa evaluación de HackerEarth, no
 reproduce ni valida los tres casos D del corpus SNT.
 
-**Informe:** [auditoría y evaluación temporal de HackerEarth](reconstruction_real/audits/REVISION_REPORTE_HACKEREARTH_2026-10-18.md).
+**Informe:** [auditoría y evaluación temporal de HackerEarth](../reconstruction_real/audits/REVISION_REPORTE_HACKEREARTH_2026-10-18.md).
 
 ### E1 — Expansión territorial
 
@@ -111,8 +111,8 @@ hay series verificables; esas curvas son proyecciones del ajuste, no
 observaciones territoriales. E1 queda fuera de las conclusiones de
 reproducibilidad.
 
-**Informes:** [RC1 en dominios restantes](reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md) ·
-[prueba pre-registrada de series COVID y E1](reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md).
+**Informes:** [RC1 en dominios restantes](../reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md) ·
+[prueba pre-registrada de series COVID y E1](../reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md).
 
 ### E2 — Depredador–presa
 
@@ -122,7 +122,7 @@ solo a E2_01: la tasa de error AIC en la banda contrafactual `b ≥ 1` fue 94%.
 Al ser un solo caso reproducible, no es una calibración representativa del
 dominio ni autoriza generalización biológica.
 
-**Informe:** [RC1 en dominios restantes](reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md).
+**Informe:** [RC1 en dominios restantes](../reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md).
 
 ### E3 — Expansión epidemiológica
 
@@ -141,10 +141,10 @@ son series reales; la pendiente temprana y el destino se asocian fuertemente
 asociación sea descriptiva, no una prueba prospectiva de predicción ni una
 regla para otras epidemias.
 
-**Informes:** [reconstrucción y corrección por autocorrelación](reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) ·
-[RC1 por dominio](reconstruction_real/audits/RESULTADOS_RC1_SUPERLINEAL_2026-10-02.md) ·
-[series reales de la tela](reconstruction_real/audits/TELA_EXOGENA_2026-10-21.md) ·
-[r² crudo actualizado](reconstruction_real/audits/RESULTADOS_DESBLOQUEOS_2026-10-18.md).
+**Informes:** [reconstrucción y corrección por autocorrelación](../reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) ·
+[RC1 por dominio](../reconstruction_real/audits/RESULTADOS_RC1_SUPERLINEAL_2026-10-02.md) ·
+[series reales de la tela](../reconstruction_real/audits/TELA_EXOGENA_2026-10-21.md) ·
+[r² crudo actualizado](../reconstruction_real/audits/RESULTADOS_DESBLOQUEOS_2026-10-18.md).
 
 ### F — Sistemas físicos
 
@@ -154,7 +154,7 @@ diferencia de objeto no se calibran en RC1 como series temporales. En la tela,
 sus trayectorias son sombras del modelo y no series físicas observadas; no se
 extraen conclusiones de dominio a partir de su forma.
 
-**Referencia:** [RC1 en dominios restantes](reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md).
+**Referencia:** [RC1 en dominios restantes](../reconstruction_real/audits/RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md).
 
 ### G — Geoquímica de Bennu
 
@@ -163,7 +163,7 @@ trayectoria exploratoria, insuficiente para estimar variabilidad del dominio,
 validar una ley de escala o generalizar a otros cuerpos menores. La tela la
 incluye como una serie real de un solo caso, no como réplica de una población.
 
-**Referencia:** [capa exógena de la tela v2](reconstruction_real/audits/TELA_EXOGENA_2026-10-21.md).
+**Referencia:** [capa exógena de la tela v2](../reconstruction_real/audits/TELA_EXOGENA_2026-10-21.md).
 
 ### ACO-A — Colapso y absorción
 
@@ -180,9 +180,9 @@ el criterio de equivalencia de esa prueba. El hazard observado decrece con
 edad (`ρ = −0,716`, `p = 0,013`, dos colas), con advertencias por censura y
 mezcla edad-periodo-cohorte. No se generaliza desde npm a todos los sistemas.
 
-**Informes:** [ACO-A en npm](reconstruction_real/audits/RESULTADOS_NPM_2026-10-02.md) ·
-[cohorte original y hazard](reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) ·
-[tela integrada](reconstruction_real/audits/TELA_V2_INTEGRADA_2026-10-21.md).
+**Informes:** [ACO-A en npm](../reconstruction_real/audits/RESULTADOS_NPM_2026-10-02.md) ·
+[cohorte original y hazard](../reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) ·
+[tela integrada](../reconstruction_real/audits/TELA_V2_INTEGRADA_2026-10-21.md).
 
 ### Comparación visual de las trayectorias
 
@@ -193,19 +193,54 @@ dominio ni fricción. La figura de tonos es una descripción espectral; `φ`
 sigue siendo categórica/postulada, no una variable física medida.
 
 <p align="center">
-  <img src="figures/fig_tela_cimatica_chladni.png" alt="Densidad y trayectorias medianas por dominio en la tela integrada" width="100%">
+  <img src="../figures/fig_tela_cimatica_chladni.png" alt="Densidad y trayectorias medianas por dominio en la tela integrada" width="100%">
   <br>
-  <img src="figures/fig_tela_cimatica_tonos.png" alt="Espectros medianos por dominio en la tela integrada" width="85%">
+  <img src="../figures/fig_tela_cimatica_tonos.png" alt="Espectros medianos por dominio en la tela integrada" width="85%">
 </p>
 
 En la prueba leave-one-out por centroide, la tela integrada obtiene 50,7% de
-clasificación por dominio y 66,2% por tono nominal. Es una evaluación
-exploratoria sin calibración de clasificador. El origen único en `m=1` de la
+clasificación por dominio y 66,2% por tono nominal. La línea base
+mayoritaria es 60,5% (dominio) y 63,8% (tono): en dominio la tela queda por
+debajo de la base. Es una evaluación exploratoria sin calibración de
+clasificador. El origen único en `m=1` de la
 primera versión se retiró: era consecuencia de las sombras, que se construían
 con ese punto inicial. En v2 las 699 series reales nacen en escalas distintas;
 las 41 sombras mantienen su etiqueta de modelo.
 
-**Informes de las figuras y resultados:** [integración v2](reconstruction_real/audits/TELA_V2_INTEGRADA_2026-10-21.md) ·
-[capa cimática](reconstruction_real/audits/TELA_CIMATICA_2026-10-21.md) ·
-[proyección y datos](reconstruction_real/audits/TELA_DE_INCERTIDUMBRE_2026-10-21.md).
+**Informes de las figuras y resultados:** [integración v2](../reconstruction_real/audits/TELA_V2_INTEGRADA_2026-10-21.md) ·
+[capa cimática](../reconstruction_real/audits/TELA_CIMATICA_2026-10-21.md) ·
+[proyección y datos](../reconstruction_real/audits/TELA_DE_INCERTIDUMBRE_2026-10-21.md).
 
+
+## Dominios nuevos (fuera del corpus de 721 casos)
+
+Estos dominios se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 740 trayectorias de la tela** (699 series reales y 41 sombras) y no forman parte de las comparaciones de la sección anterior. Ninguno tiene hoy un resultado confirmatorio. Cada uno lleva su preregistro, con los datos «ya vistos» declarados antes de la prueba.
+
+### Estado (Paraguay)
+
+- **Datos:** DNCP (OCDS) y MEF API v1; el nodo es la entidad compradora. Documento base: [`estado-snt.md`](estado-snt.md); valores congelados: [`estado-snt-valores.csv`](estado-snt-valores.csv).
+- **Preregistro:** [`PREREGISTRO_ESTADO_PARAGUAY_2026-12-05.md`](../reconstruction_real/preregistro/PREREGISTRO_ESTADO_PARAGUAY_2026-12-05.md), con las adendas [1](../reconstruction_real/preregistro/ADENDA1_ESTADO_CONGELAMIENTO_B_2026-12-05.md) (congelamiento de `b`) y [2](../reconstruction_real/preregistro/ADENDA2_ESTADO_POBLACION_H3_2026-12-05.md) (población de H3).
+- **H1 y H2:** exploratorias, sobre años ya vistos (2012–2025); no tienen valor de contraste ni veredicto. Resultados y su estatus en [`ESTADO_EXPLORATORIO_H1_H2_2026-12-05.md`](ESTADO_EXPLORATORIO_H1_H2_2026-12-05.md). Si alguna pasa a confirmatoria, el criterio se fija por adenda antes de mirar 2026.
+- **H3 (única confirmatoria):** el signo de `b` congelado con 2012–2025 contra la dirección del cambio en 2026. Pendiente: se corre con el release completo de 2026 posterior al 2027-01-31, con las tres líneas base y los fallos reportados con la misma prominencia que los aciertos.
+
+### Finanzas — BIS (flujos entre países)
+
+- **Datos:** estadísticas bancarias del BIS (claims transfronterizos), unidad país o jurisdicción contraparte; licencia pendiente de revisión por indicador (uso interno, sin redistribución de datos crudos).
+- **Preregistro:** [`PREREGISTRO_BIS_FINANZAS_2026-12-07.md`](../reconstruction_real/preregistro/PREREGISTRO_BIS_FINANZAS_2026-12-07.md) y adendas [1](../reconstruction_real/preregistro/ADENDA1_BIS_MAPEO_Y_SCRIPT_2026-12-08.md) a [5](../reconstruction_real/preregistro/ADENDA5_BIS_CONGELAMIENTO_B_PROSP_2026-12-08.md).
+- **H3-BIS, perfil retro (corrido una vez, 2026-12-08): no concluyente.** Con `b` congelado sobre 2000–2019, el signo acertó la dirección de ΔR 2019→2025 en 44.2 % de 206 contrapartes, frente a 66.5 % de la clase mayoritaria y 51.5 % de la persistencia. Las cuatro variantes dan «no concluyente». Resultado en la [adenda 3](../reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md); la regla de muestra emparejada del perfil prospectivo, en la [adenda 4](../reconstruction_real/preregistro/ADENDA4_BIS_NOTA_RETRO_Y_REGLA_PROSPECTIVA_2026-12-08.md).
+- **H3-BIS-P (prospectivo):** `b` congelados en la adenda 5; pendiente de la publicación del BIS 2026-Q4.
+- **Lectura de `b`:** en R-análogo (cuota de una contraparte frente al resto del sistema), `b < 0` aparece por construcción cuando el total se ensancha o pocas contrapartes crecen; no se lee como «el nodo gana terreno».
+
+### Finanzas-mundo (Banco Mundial)
+
+- **Qué es:** aplicación descriptiva del R-análogo sobre indicadores bancarios del Banco Mundial (1960–2024). Sin preregistro: todo se declara «ya visto» en los preregistros posteriores y este dominio no se usa como contraste.
+- **Reproducibilidad:** el script y los CSV de origen se recuperaron y verificaron ([`FINANZAS_MUNDO_ORIGEN_2026-12-07.md`](FINANZAS_MUNDO_ORIGEN_2026-12-07.md)): el CSV de valores se regenera byte a byte. **No es verificable qué texto escribió el autor el 2026-11-07**: las tres versiones de `finanzas-mundo-snt.md` difieren y el original declarado no se encontró.
+- **Vocabulario:** el documento usa «luz», «sombra», «puente» y «hub» con definiciones anteriores a la depuración del glosario; los números no cambian, pero esas lecturas no entran como evidencia ([glosario](GLOSARIO_SNT.md)).
+
+### Ueno (caso, Paraguay)
+
+- Un solo caso del sistema financiero paraguayo, con bandas de Roche. Documentos en [`ueno-2026-11-07/`](ueno-2026-11-07/). Es descriptivo, n = 1, y no generaliza. El umbral de Roche-R se lee de la propia tabla, por lo que es circular (glosario, §3).
+
+### Energía, Medios y Salud
+
+- **Sin análisis SNT ni preregistro.** Solo existe el inventario de archivos y de lo «visto» y «sin ver» ([`DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md`](DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md)), con la condición que falta para preregistrar cada uno: serie por nodo y base OLADE (Energía), una ventana mayor que un solo slot de 15 minutos (Medios), y los CSV originales de SICIAP y un universo de establecimientos sin discrepancias (Salud).
