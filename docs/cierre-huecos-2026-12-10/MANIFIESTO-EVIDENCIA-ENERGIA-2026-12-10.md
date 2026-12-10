@@ -26,3 +26,6 @@ Notas:
 - El archivo `sielac-api-root.html` de esta carpeta trae redactado el token de ejemplo truncado que publica la
   página de ayuda de la API de sieLAC (era un ejemplo de la documentación pública, no una credencial; se redactó
   por la regla de no subir secretos al repo).
+- **Este archivo ya no es byte-idéntico a la descarga original**, porque se le redactó esa línea. SHA-256 de la copia
+  redactada que vive en el repo: `77c4e89ae43782ef8bbb263303b948818307ceab4bf136ff28ac3877c43c328d`. El SHA-256 de la
+  descarga sin redactar no se registró antes de editarla; no se reconstruye aquí.
