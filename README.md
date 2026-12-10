@@ -40,11 +40,6 @@ Tela integrada de 740 trayectorias con 699 series reales versionadas y 41 sombra
 
 ![Tela incertidumbre](figures/tela_incertidumbre.png)
 
-**Capa 5 — Tela simática**
-Representación cimática de patrones de resonancia entre dominios, basada en correlaciones de forma y tono.
-
-![Tela simática](figures/tela_simática.png)
-
 **Índice de Soberanía Atómica ASI**
 `ASI = δH · α / F`. Computable desde datos de comportamiento. Umbral ASI >1 define soberanía (definición, no resultado validado; otros documentos citan 0.167, sin resolver). La «separación perfecta» en datos HackerEarth no está verificada de forma independiente y no se cita como resultado. Operacionalización pendiente de validación independiente. Ver [glosario](docs/GLOSARIO_SNT.md).
 
@@ -193,6 +188,18 @@ auditorías correspondientes — vive en
 | G — geoquímico | 1 | Sin b publicado que verificar |
 | ACO — colapsos | 18 | Serie cruda versionada; convergencia descriptiva, ligada a ventanas de evento (nulos AR(1) p=0,013) |
 
+### Dominios nuevos (fuera del corpus de 721 casos y de la tela)
+
+Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 740 trayectorias de la tela, y ninguno tiene hoy un resultado confirmatorio.** El detalle, con preregistros y adendas, está en [`docs/DOMINIOS.md`](docs/DOMINIOS.md#dominios-nuevos-fuera-del-corpus-de-721-casos).
+
+| Dominio | Unidad | Estado en una frase |
+|---|---|---|
+| Estado (Paraguay; DNCP + MEF) | entidad compradora | H1 y H2 exploratorias (años ya vistos, sin veredicto). H3 confirmatoria preregistrada y congelada; se prueba con el release completo de 2026 posterior al 2027-01-31 |
+| Finanzas — BIS (flujos entre países) | país o jurisdicción contraparte | H3-BIS retro corrida una vez: no concluyente (resultado arriba). H3-BIS-P pendiente de la publicación del BIS 2026-Q4 |
+| Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro. Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
+| Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
+| Energía, Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Energía tiene un borrador de preregistro sin sellar; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
+
 ## Zenodo y SSRN
 
 - **Release v2.7.5.1:** [DOI 10.5281/zenodo.23958082](https://doi.org/10.5281/zenodo.23958082) — manifiesto `zenodo_manifest_v2.7.5.1.md`, eje u con integración macro, catálogo crypto 60 pares.
@@ -247,7 +254,7 @@ auditorías correspondientes — vive en
 - [Corpus consolidado v6](reconstruction_real/data/snt_corpus_REAL_v6.csv)
 - [Tela integrada v2](reconstruction_real/audits/TELA_V2_INTEGRADA_2026-10-21.md)
 - [Implementación de la capa de incertidumbre](reconstruction_real/audits/TELA_DE_INCERTIDUMBRE_2026-10-21.md)
-- [Resultados de la capa cimática](reconstruction_real/audits/TELA_CIMATICA_2026-10-21.md)
+- [Clasificación de la tela por forma y tono](reconstruction_real/audits/TELA_CIMATICA_2026-10-21.md) (el archivo conserva el nombre histórico «capa cimática»; es una analogía de forma, no una capa de la teoría)
 - [Marco teórico v34](papers/marco_teorico.md)
 - [Fuentes, ediciones y checksums](data/FUENTES.md)
 - [Auditorías y preregistros](reconstruction_real/audits/README.md) ·
@@ -329,15 +336,7 @@ Nodo Hub: absorbe energía productiva residual y aumenta masa gravitacional.
 Nodo Sombra: producción extraída sistemáticamente, divergencia progresiva.
 Proximidad Crítica: umbral de extracción > regeneración.
 
-**Taxonomía cinco niveles**
-
-| Nivel | Función |
-|---|---|
-| 0 Macro-Hub Central | Absorción unidireccional, limitante K_max, respuesta inmunológica |
-| 1 Atractores Secundarios | Preferential attachment propio, drenado por Nivel 0 |
-| 2 Bypass Logístico | Intercepta desbordamiento del Nivel 0, crecimiento parasitario |
-| 3 Nodos Sombra Profundo | Extracción unidireccional, flujo compuesto w(N3→N1)+w(N3→N0) |
-| E Exógeno | Inyecciones externas, exogeneidad dimensional |
+**Taxonomía de cinco niveles (N0–N3 y E).** Propuesta del autor, estatus B: no está operacionalizada ni medida (hub y sombra no tienen observable por dominio). La tabla de niveles y sus salvedades están en el [glosario](docs/GLOSARIO_SNT.md), §4.
 
 Figura: distribución de ley de potencia `figures/trayectorias_Rt.png`
 
@@ -403,7 +402,6 @@ Capa de proyección θ=(B,V,ρ,W,λ). Tono φ.
 | LOO dominio | 50.7% (base mayoritaria 60.5%) |
 | LOO tono φ | 66.2% (base mayoritaria 63.8%; en LODO, exactitud balanceada 36.4% contra 33.3% de azar) |
 
-Figuras: `figures/tela_incertidumbre.png`, `figures/tela_simática.png`
+Figura: `figures/tela_incertidumbre.png`
 
-Cimática del colapso: familias morfológicas de colapso sin atribuir causalidad vibratoria.
 Cubo ontológico especulativo fuera del cuerpo axiomático.

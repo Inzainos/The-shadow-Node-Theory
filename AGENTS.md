@@ -91,8 +91,9 @@ Subject in English, typed prefix: `feat:` `fix:` `docs:` `data:` `refactor:`
   `audits/` holds the v32 integral audit and the Domain B discriminant test,
   `tests/` the regression test (`pytest reconstruction_real/tests`).
 - `papers/` — academic documents and preprints. Active conceptual framework:
-  **marco teórico v34** (`papers/marco_teorico.md`; lineage in
-  `papers/CHANGELOG_marco.md`). Framework and corpus are numbered independently.
+  **marco teórico v34** (`papers/marco_teorico.md`; its CONCEPTUAL axioms live in
+  `papers/marco_axiomas_conceptuales.md`; lineage in `papers/CHANGELOG_marco.md`).
+  Framework and corpus are numbered independently.
 - `genomic_agent` — **MOVED 2026-10-20** to `/home/deamon/genomic_agent` (standalone
   project, own git repo with preserved history; Docker services :8081/:8501 loopback
   run from the new location). It remains the empirical genomic application of SNT

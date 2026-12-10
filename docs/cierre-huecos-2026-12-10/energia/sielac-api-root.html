@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>SIE - API</title>
+    <link href="/Content/css?v=ZG1emp4jjerqXHAZLLfWgQRAF4tNcz1R85BEIbhDeHY1" rel="stylesheet"/>
+
+    <script src="/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
+
+</head>
+<body>
+    <nav id="header" class="navbar navbar-expand-sm navbar-toggleable-sm">
+        <div class="container-fluid">
+            <a href="https://sielac.olade.org" target="_blank">
+                <img src="/Content/Images/logo.png" style="height: 40px;" />
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between ms-3">
+                <ul class="navbar-nav flex-grow-1">
+                    <li><a class="nav-link" href="/">API</a></li>
+                    <li><a class="nav-link" href="/Help">Docs</a></li>
+                    <li><a class="nav-link" href="/Home/TermsOfUse">Terms of use</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="body-content">
+        <div class="container" style="min-height: 600px;">
+            
+<main class="py-3">
+    <div>
+        <h1>sieLAC API</h1>
+        <p style="font-size: 1.3em;">Access the statistical information on Latin America and the Caribbean, and incorporate it into your workflow.</p>
+    </div>
+    <div class="my-5">
+        <h3>Get start</h3>
+        <hr />
+        Send an email to <a href="mailto:sielac@olacde.org">sielac@olacde.org</a> with the following information:
+        <ul>
+            <li>Full name</li>
+            <li>Organization</li>
+            <li>A brief description of the intended use for the API</li>
+        </ul>
+        <p>Our team will review your request and will respond as soon as possible.</p>
+        <p>You will receive an email with the credentials (username, password) to authenticate on the API.</p>
+    </div>
+    <div>
+        <h3>How it works</h3>
+        <hr />
+        <p>Request an access token using your account credentials.</p>
+        <table class="table">
+            <thead></thead>
+            <tbody>
+                <tr>
+                    <th>Method</th>
+                    <td>POST</td>
+                </tr>
+                <tr>
+                    <th>Url</th>
+                    <td>https://sielacapi.olacde.org/token</td>
+                </tr>
+                <tr>
+                    <th colspan="2">Parameters</th>
+                </tr>
+                <tr>
+                    <td>grant_type</td>
+                    <td>password</td>
+                </tr>
+                <tr>
+                    <td>username</td>
+                    <td>Your account username</td>
+                </tr>
+                <tr>
+                    <td>password</td>
+                    <td>Your account password</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>If everything is okay, you will receive the following response.</p>
+        <table class="table">
+            <thead></thead>
+            <tbody>
+                <tr>
+                    <th>access_token</th>
+                    <td>A sequence of alphanumeric characters.</td>
+                </tr>
+                <tr>
+                    <th>token_type</th>
+                    <td>bearer</td>
+                </tr>
+                <tr>
+                    <th>expires_in</th>
+                    <td>Tokens have a lifespan of 24h (86399s).</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="card mb-3">
+            <div class="card-body">
+                <code>
+                    {
+                    <span>"access_token"</span>:
+                    <span>"[token de ejemplo truncado en la pagina de ayuda - no es una credencial valida]"</span>,
+                    <span>"token_type"</span>:
+                    <span>"bearer"</span>,
+                    <span>"expires_in"</span>:
+                    <span>86399</span>
+                    }
+                </code>
+            </div>
+        </div>
+        <p>Use the access token to authenticate requests made to the API.</p>
+        <p>In the request header include the "Authorization" option, the value is the concatenation of "token_type" and "access_token" joined with a space.</p>
+        <div class="card mb-3">
+            <div class="card-body">
+                <code>
+                    <span>Authorization</span>:
+                    <span>bearer [token de ejemplo truncado en la pagina de ayuda - no es una credencial valida]</span>
+                </code>
+            </div>
+        </div>
+    </div>
+    <p>For information about the requests available in the API <a href="/Help">check the docs</a>.</p>
+</main>
+        </div>
+    </div>
+    <div class="footer">
+        <footer>
+            <div class="row">
+                <div class="col">&copy; 2026 - OLACDE</div>
+                <div class="col" style="text-align: right;">
+                    <img src="/Content/Images/logo_olacde.png" style="height: 40px;" />
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/bundles/jquery?v=N2YlHnRI7it2_JoqUZTYWxPtx-s61zIGkk78Q0eabPM1"></script>
+
+    <script src="/bundles/bootstrap?v=7I8QxeA7ZWLctAj_7OWbRtfKqcqvWlpuwz_NogankC41"></script>
+
+    
+</body>
+</html>
