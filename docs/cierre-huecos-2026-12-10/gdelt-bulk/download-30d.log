@@ -1,0 +1,16 @@
+slots a descargar: 2881  ventana 20261110101500 .. 20261210101500
+  200/2881 ok=200 fail=0 elapsed=35s
+  400/2881 ok=400 fail=0 elapsed=66s
+  600/2881 ok=600 fail=0 elapsed=97s
+  800/2881 ok=800 fail=0 elapsed=131s
+  1000/2881 ok=1000 fail=0 elapsed=161s
+  1200/2881 ok=1200 fail=0 elapsed=193s
+  1400/2881 ok=1400 fail=0 elapsed=225s
+  1600/2881 ok=1600 fail=0 elapsed=257s
+  1800/2881 ok=1800 fail=0 elapsed=287s
+  2000/2881 ok=2000 fail=0 elapsed=321s
+  2200/2881 ok=2200 fail=0 elapsed=352s
+  2400/2881 ok=2400 fail=0 elapsed=386s
+  2600/2881 ok=2600 fail=0 elapsed=416s
+  2800/2881 ok=2800 fail=0 elapsed=448s
+TERMINADO ok=2881 no_obtenido=0 bytes=189859678 elapsed=459s

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>SIE - API</title>
+    <link href="/Content/css?v=ZG1emp4jjerqXHAZLLfWgQRAF4tNcz1R85BEIbhDeHY1" rel="stylesheet"/>
+
+    <script src="/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
+
+</head>
+<body>
+    <nav id="header" class="navbar navbar-expand-sm navbar-toggleable-sm">
+        <div class="container-fluid">
+            <a href="https://sielac.olade.org" target="_blank">
+                <img src="/Content/Images/logo.png" style="height: 40px;" />
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between ms-3">
+                <ul class="navbar-nav flex-grow-1">
+                    <li><a class="nav-link" href="/">API</a></li>
+                    <li><a class="nav-link" href="/Help">Docs</a></li>
+                    <li><a class="nav-link" href="/Home/TermsOfUse">Terms of use</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="body-content">
+        <div class="container" style="min-height: 600px;">
+            
+
+<link type="text/css" href="/Areas/HelpPage/HelpPage.css" rel="stylesheet" />
+<header class="help-page pt-3">
+    <div class="content-wrapper">
+        <div class="float-left">
+            <h1>API Help page</h1>
+        </div>
+    </div>
+</header>
+<div id="body" class="help-page pb-3">
+    <section class="featured my-4">
+        <div class="content-wrapper">
+            <p>Currently, there are two data sources available to obtain information.</p>
+            <ul>
+                <li>Indicators</li>
+                <li>Energy Balance</li>
+            </ul>
+        </div>
+        <p>The supported languages for responses are:</p>
+        <ul>
+            <li>Spanish (es)</li>
+            <li>English (en)</li>
+        </ul>
+        <p>Use the "Accept-Language" option in the request header to specify the response language.</p>
+        <div class="card">
+            <div class="card-body">
+                <code>Accept-Language: es</code>
+            </div>
+        </div>
+    </section>
+    <section class="content-wrapper main-content clear-fix my-3">
+
+
+<h2 id="Indicators">Indicators</h2>
+    <p>Retrieves information from the indicators data source.</p>
+<table class="help-page-table">
+    <thead>
+        <tr><th>API</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="api-name"><a href="/Help/Api/GET-api-indicators-indicatorId">GET api/indicators/{indicatorId}</a></td>
+            <td class="api-documentation">
+                <p>Retrieves information from the data source.</p>
+            </td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="/Help/Api/GET-api-indicators-types">GET api/indicators/types</a></td>
+            <td class="api-documentation">
+                <p>Retrieves the available indicator types in the data source.</p>
+            </td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="/Help/Api/GET-api-indicators_typeId">GET api/indicators?typeId={typeId}</a></td>
+            <td class="api-documentation">
+                <p>Retrieves the available indicators in the data source.</p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<h2 id="EnergyBalance">EnergyBalance</h2>
+    <p>Retrieves information from the energy balance data source.</p>
+<table class="help-page-table">
+    <thead>
+        <tr><th>API</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="api-name"><a href="/Help/Api/GET-api-energyBalance-timeId-informationUnitId_unitId">GET api/energyBalance/{timeId}/{informationUnitId}?unitId={unitId}</a></td>
+            <td class="api-documentation">
+                <p>Retrieves information from the data source.</p>
+            </td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="/Help/Api/GET-api-energyBalance-times">GET api/energyBalance/times</a></td>
+            <td class="api-documentation">
+                <p>Retrieves the available years in the data source.</p>
+            </td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="/Help/Api/GET-api-energyBalance-informationUnits">GET api/energyBalance/informationUnits</a></td>
+            <td class="api-documentation">
+                <p>Retrieves the available countries or subregions in the data source.</p>
+            </td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="/Help/Api/GET-api-energyBalance-units">GET api/energyBalance/units</a></td>
+            <td class="api-documentation">
+                <p>Retrieves the available caloric units in the data source.</p>
+            </td>
+        </tr>
+    </tbody>
+</table>    </section>
+</div>
+
+        </div>
+    </div>
+    <div class="footer">
+        <footer>
+            <div class="row">
+                <div class="col">&copy; 2026 - OLACDE</div>
+                <div class="col" style="text-align: right;">
+                    <img src="/Content/Images/logo_olacde.png" style="height: 40px;" />
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/bundles/jquery?v=N2YlHnRI7it2_JoqUZTYWxPtx-s61zIGkk78Q0eabPM1"></script>
+
+    <script src="/bundles/bootstrap?v=7I8QxeA7ZWLctAj_7OWbRtfKqcqvWlpuwz_NogankC41"></script>
+
+    
+</body>
+</html>
