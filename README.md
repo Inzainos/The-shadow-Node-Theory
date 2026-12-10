@@ -198,7 +198,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 | Finanzas — BIS (flujos entre países) | país o jurisdicción contraparte | H3-BIS retro corrida una vez: no concluyente (resultado arriba). H3-BIS-P pendiente de la publicación del BIS 2026-Q4 |
 | Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro. Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
 | Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
-| Energía, Medios, Salud | — | Sin análisis SNT ni preregistro: faltan datos (serie por nodo, ventana mínima, CSV originales) |
+| Energía, Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Energía tiene un borrador de preregistro sin sellar; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
 
 ## Zenodo y SSRN
 

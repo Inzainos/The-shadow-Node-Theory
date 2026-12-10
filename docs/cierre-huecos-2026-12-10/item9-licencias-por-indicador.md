@@ -26,7 +26,7 @@ sustituido: lo que no se localizó se reporta como «no encontrada» con dónde 
 | 11 | BIS LBS / CBS | Términos de uso permitido de estadísticas BIS | Sí | Sí | Sí | Sí, con cita; en comercial, sin cargo adicional por los datos BIS | Ninguno para uso de investigación; vigilar la condición de no-cargo-adicional si algún producto se vende |
 | 12 | Banco Mundial (Finanzas-mundo: WDI/GFDD, API v2) | CC BY 4.0 (+ cláusulas WB de mediación/arbitraje) | Sí, incl. comercial | Sí | Sí | Sí | Ninguno; citar «The World Bank: Dataset name: Data source» e indicar cambios |
 
-**Lectura rápida:** 8 de 12 fuentes están limpias para el uso del proyecto con cita.
+**Lectura rápida:** 5 de 12 fuentes tienen términos que permiten el uso del proyecto (filas 1, 5, 10, 11, 12); 5 más no tienen licencia localizada y se usan con cita (filas 2, 4, 6, 7, 8); 1 está bloqueada (fila 3, OLADE sieLAC) y 1 no publica por sí misma (fila 9, Acaray). *[Corregido en la revisión del PR #129, 2026-12-10: el texto original decía «8 de 12 limpias», que no coincide con la tabla.]*
 El único bloqueo de licencia es **OLADE sieLAC (§3a/§3f)**. En 5 fuentes
 (ANDE, Itaipú, EBY, Reporte OLADE, DIGIES) no se localizó licencia expresa:
 no hay prohibición localizada, pero tampoco una autorización expresa; el uso
