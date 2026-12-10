@@ -34,6 +34,17 @@ restaurada en la v30).
   p < 0.05 en 233 de 234" para E3; se reemplaza por la cota AR(1) conservadora
   (176 de 198 casos estimables), porque Newey-West con el rezago estándar subcorrige
   con residuos tan persistentes. La conclusión (el polo sin fricción es real) no cambia.
+- **2026-12-09 — Enmienda: Axiomas 4, 5 y 10 reclasificados; axiomas conceptuales
+  separados** (decisión del autor; sin subir la versión). Axioma 4: ANCLADO →
+  CONCEPTUAL. Axioma 5: ANCLADO PARCIAL → CONCEPTUAL, con el anclaje local
+  declarado (fricción → Δ, n = 6 en un dominio; fricción física astronómica).
+  Axioma 10: ANCLADO → CASO (n = 1, Delta→Ómicron), etiqueta nueva. Los axiomas
+  CONCEPTUAL (2, 3, 4, 5, 6, 7, 9, 11, 12) y la extensión «cimática del colapso»
+  pasan, con su texto íntegro, a `papers/marco_axiomas_conceptuales.md`; el marco
+  conserva el índice de enunciados y la tabla de estatus de los doce. Ningún axioma
+  se borra ni se reescribe (cláusula 9). Las líneas 1–178 del marco no cambian de
+  numeración. Origen: filas 17, 18, 19 y 28 de `docs/AUDITORIA_TEORIA_2026-12-08.md`.
+  Si el autor quiere numerar esta enmienda como v35, el texto sirve sin cambios.
 
 ## Auditoría de continuidad (junio 2026)
 

@@ -40,11 +40,6 @@ Tela integrada de 740 trayectorias con 699 series reales versionadas y 41 sombra
 
 ![Tela incertidumbre](figures/tela_incertidumbre.png)
 
-**Capa 5 — Tela simática**
-Representación cimática de patrones de resonancia entre dominios, basada en correlaciones de forma y tono.
-
-![Tela simática](figures/tela_simática.png)
-
 **Índice de Soberanía Atómica ASI**
 `ASI = δH · α / F`. Computable desde datos de comportamiento. Umbral ASI >1 define soberanía (definición, no resultado validado; otros documentos citan 0.167, sin resolver). La «separación perfecta» en datos HackerEarth no está verificada de forma independiente y no se cita como resultado. Operacionalización pendiente de validación independiente. Ver [glosario](docs/GLOSARIO_SNT.md).
 
@@ -247,7 +242,7 @@ auditorías correspondientes — vive en
 - [Corpus consolidado v6](reconstruction_real/data/snt_corpus_REAL_v6.csv)
 - [Tela integrada v2](reconstruction_real/audits/TELA_V2_INTEGRADA_2026-10-21.md)
 - [Implementación de la capa de incertidumbre](reconstruction_real/audits/TELA_DE_INCERTIDUMBRE_2026-10-21.md)
-- [Resultados de la capa cimática](reconstruction_real/audits/TELA_CIMATICA_2026-10-21.md)
+- [Clasificación de la tela por forma y tono](reconstruction_real/audits/TELA_CIMATICA_2026-10-21.md) (el archivo conserva el nombre histórico «capa cimática»; es una analogía de forma, no una capa de la teoría)
 - [Marco teórico v34](papers/marco_teorico.md)
 - [Fuentes, ediciones y checksums](data/FUENTES.md)
 - [Auditorías y preregistros](reconstruction_real/audits/README.md) ·
@@ -329,15 +324,7 @@ Nodo Hub: absorbe energía productiva residual y aumenta masa gravitacional.
 Nodo Sombra: producción extraída sistemáticamente, divergencia progresiva.
 Proximidad Crítica: umbral de extracción > regeneración.
 
-**Taxonomía cinco niveles**
-
-| Nivel | Función |
-|---|---|
-| 0 Macro-Hub Central | Absorción unidireccional, limitante K_max, respuesta inmunológica |
-| 1 Atractores Secundarios | Preferential attachment propio, drenado por Nivel 0 |
-| 2 Bypass Logístico | Intercepta desbordamiento del Nivel 0, crecimiento parasitario |
-| 3 Nodos Sombra Profundo | Extracción unidireccional, flujo compuesto w(N3→N1)+w(N3→N0) |
-| E Exógeno | Inyecciones externas, exogeneidad dimensional |
+**Taxonomía de cinco niveles (N0–N3 y E).** Propuesta del autor, estatus B: no está operacionalizada ni medida (hub y sombra no tienen observable por dominio). La tabla de niveles y sus salvedades están en el [glosario](docs/GLOSARIO_SNT.md), §4.
 
 Figura: distribución de ley de potencia `figures/trayectorias_Rt.png`
 
@@ -403,7 +390,6 @@ Capa de proyección θ=(B,V,ρ,W,λ). Tono φ.
 | LOO dominio | 50.7% (base mayoritaria 60.5%) |
 | LOO tono φ | 66.2% (base mayoritaria 63.8%; en LODO, exactitud balanceada 36.4% contra 33.3% de azar) |
 
-Figuras: `figures/tela_incertidumbre.png`, `figures/tela_simática.png`
+Figura: `figures/tela_incertidumbre.png`
 
-Cimática del colapso: familias morfológicas de colapso sin atribuir causalidad vibratoria.
 Cubo ontológico especulativo fuera del cuerpo axiomático.

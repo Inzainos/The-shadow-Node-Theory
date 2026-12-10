@@ -85,7 +85,8 @@ completo de carpetas. En resumen:
   release activa **2.6.1**): datos, código, metodología, `audits/` (auditoría
   integral v32, prueba discriminante y reconstrucción del dominio B, resultados
   del pre-registro 2026-09-27), `preregistro/` y `tests/`.
-- `papers/` — marco teórico activo **v34** (`papers/marco_teorico.md`), linaje en
+- `papers/` — marco teórico activo **v34** (`papers/marco_teorico.md`; axiomas
+  conceptuales en `papers/marco_axiomas_conceptuales.md`), linaje en
   `papers/CHANGELOG_marco.md`, y manuscritos/preprints (v30).
 - `code/` — utilidades compartidas (`snt_utils.py`, `snt_utils_v32.py`) y scripts
   históricos (v28).

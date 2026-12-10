@@ -58,3 +58,16 @@ Los cuatro filtros del glosario (§1), más uno para esta auditoría: **una afir
 ## 5. Qué decide el autor
 
 Acepta, cambia o rechaza cada fila. Las acciones sobre axiomas (17–19, 28) cambian etiquetas del marco: la decisión es suya, como en el Axioma 5 (2026-10-26).
+
+## 6. Ejecución (registro agregado el 2026-12-09)
+
+Este documento queda como fue entregado; esta sección solo registra qué se ejecutó.
+
+| Fila | Decisión del autor (2026-12-09) | Dónde quedó |
+|---|---|---|
+| 14 | Capa 5 «Tela simática» fuera de la lista de capas | `README.md` (capas, Módulo 2, enlace de Fuentes); glosario §5 (C). Scripts, datos y auditorías se conservan |
+| 17 | Axioma 4 → CONCEPTUAL | `papers/marco_axiomas_conceptuales.md` |
+| 18 | Axioma 5 → CONCEPTUAL, con anclaje local declarado | `papers/marco_axiomas_conceptuales.md` |
+| 19 | Axioma 10 → caso (n = 1) | `papers/marco_teorico.md`, etiqueta nueva CASO |
+| 24 | Taxonomía de cinco niveles → propuesta B | `docs/GLOSARIO_SNT.md` §4; el README deja un puntero |
+| 28 | Separar los axiomas conceptuales | `papers/marco_axiomas_conceptuales.md`. Se movieron solo los de etiqueta CONCEPTUAL (2, 3, 4, 5, 6, 7, 9, 11, 12); los Axiomas 0, 0.1 y 0.2 siguen en el marco por llevar etiquetas propias (FUNDAMENTAL, ESTRUCTURAL, OBSERVABLE) |

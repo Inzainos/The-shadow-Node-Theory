@@ -8,6 +8,17 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [2.7.5] — 2026-11-04 (en desarrollo)
 
+### 2026-12-09 — Marco: axiomas 4, 5 y 10 reclasificados; axiomas conceptuales separados; README sin capa simática
+
+Decisiones del autor del 2026-12-09, que ejecutan las filas 14, 17, 18, 19, 24 y 28 de `docs/AUDITORIA_TEORIA_2026-12-08.md`.
+
+- `papers/marco_teorico.md`: Axioma 4 ANCLADO → CONCEPTUAL; Axioma 5 ANCLADO PARCIAL → CONCEPTUAL (anclaje local declarado: fricción → Δ con n = 6 en un dominio y fricción física astronómica; fricción → b sigue NO MEDIDA); Axioma 10 ANCLADO → **CASO** (n = 1, Delta→Ómicron), etiqueta nueva. ANCLADO queda definida y sin ningún axioma. Enmienda fechada dentro de la v34, sin subir la versión (precedente: Axioma 5, 2026-10-26). Cláusula 1, encabezado y estructura operativa llevan una anotación fechada; los «Cierre de versión» se conservan como registro del estado al integrar cada versión.
+- `papers/marco_axiomas_conceptuales.md` (nuevo): texto íntegro de los axiomas CONCEPTUAL (2, 3, 4, 5, 6, 7, 9, 11, 12) y de la extensión «cimática del colapso». Verificado por diferencia de secuencias contra `c2c3bf7`: solo difieren las etiquetas de los Axiomas 4 y 5. El marco conserva un índice con los enunciados y la tabla de estatus de los doce. Los Axiomas 0, 0.1, 0.2, 1 y 8 (etiquetas FUNDAMENTAL, ESTRUCTURAL, OBSERVABLE, INFRAESTRUCTURA) y el 10 (CASO) siguen en el marco.
+- Las líneas 1–178 del marco conservan su numeración: siguen válidas las referencias externas a `marco_teorico.md:100`, `:110`, `:165` y «líneas 97–118». La cita del Axioma 2 en `PREREGISTRO_RC1_SUPERLINEAL_2026-10-02.md` y `AUDITORIA_REGLA_POR_DOMINIO_2026-10-02.md` (`:163`) ya no coincidía con la línea 163 (en `c2c3bf7` el texto estaba en la 187); ahora vive en el anexo. Los registros históricos no se editan.
+- `README.md`: se retira la «Capa 5 — Tela simática» y su figura de la lista de capas, la referencia a `tela_simática.png` y la línea «Cimática del colapso» del Módulo 2; el enlace de Fuentes pasa a llamarse «Clasificación de la tela por forma y tono» (el archivo conserva su nombre). La taxonomía de cinco niveles sale del cuerpo y queda como propuesta B con un puntero al glosario.
+- `docs/GLOSARIO_SNT.md`: §4 (B) gana la taxonomía de cinco niveles con su tabla íntegra y salvedades; §5 (C) gana «Tela simática / cimática».
+- No se borra ningún script, dato, auditoría ni figura (`figures/generar_simaticas.py`, `figures/tela_simática.png`, `tela_cimatica_*.csv`, `TELA_CIMATICA_2026-10-21.md` quedan). `zenodo_manifest_v2.7.5.1.md` conserva el SHA-256 del marco de esa publicación y no se modifica.
+
 ### 2026-12-03 — Glosario con estatus A/B/C y salvedades de afirmaciones
 
 - Nuevo `docs/GLOSARIO_SNT.md`: términos del marco (A), propuestas del autor sin
