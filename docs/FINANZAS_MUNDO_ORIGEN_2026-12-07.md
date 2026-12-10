@@ -34,3 +34,7 @@ La copia de registro y la de Drive difieren en contenido, no solo en espacios. *
 - Todo Finanzas-mundo es **visto** (análisis descriptivo, Banco Mundial 1960–2024, R-análogo con ventana 2010–2024). Un contraste nuevo sobre esos datos debe declararlo.
 - El script usa el vocabulario retirado (luz, sombra, puente, hub): no entra como evidencia con esas lecturas. Las cifras no cambian.
 - BIS (para el siguiente preregistro): visto solo `bis-resumen.md` (claims totales 2000-Q1 9,99 → 2024-Q4 40,79 → 2026-Q2 49,47 billones USD; top acreedores 2024-Q4 GBR 5,60, FRA 5,04, JPN 4,67, DEU 3,85, USA 3,58; top deudores USA 7,65, GBR 6,26, FRA 2,31, CYM 2,01, DEU 1,92; ratio mediana 0,987 sobre n=2841 pares) y la ausencia de detalle bilateral en 17 declarantes. El contenido valor por valor de las matrices LBS/CBS está **sin ver**.
+
+## Nota 2026-12-10
+
+El autor indica que el original declarado no está en Drive. Una búsqueda por título en Drive devuelve una sola copia de `finanzas-mundo-snt.md` (37 516 B), que es la versión «Drive» de la tabla de arriba. La discrepancia sigue sin resolverse; lo verificable son las cifras, que se reproducen desde el script y los CSV.

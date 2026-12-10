@@ -234,7 +234,7 @@ Estos dominios se aplicaron después de cerrar el corpus. **No suman a los 721 c
 ### Finanzas-mundo (Banco Mundial)
 
 - **Qué es:** aplicación descriptiva del R-análogo sobre indicadores bancarios del Banco Mundial (1960–2024). Sin preregistro: todo se declara «ya visto» en los preregistros posteriores y este dominio no se usa como contraste.
-- **Reproducibilidad:** el script y los CSV de origen se recuperaron y verificaron ([`FINANZAS_MUNDO_ORIGEN_2026-12-07.md`](FINANZAS_MUNDO_ORIGEN_2026-12-07.md)): el CSV de valores se regenera byte a byte. **No es verificable qué texto escribió el autor el 2026-11-07**: las tres versiones de `finanzas-mundo-snt.md` difieren y el original declarado no se encontró.
+- **Reproducibilidad:** el script y los CSV de origen se recuperaron y verificaron ([`FINANZAS_MUNDO_ORIGEN_2026-12-07.md`](FINANZAS_MUNDO_ORIGEN_2026-12-07.md)): el CSV de valores se regenera byte a byte. **No es verificable qué texto escribió el autor el 2026-11-07**: las tres versiones de `finanzas-mundo-snt.md` difieren y el original declarado no se encontró ni está en Drive (el autor lo confirmó el 2026-12-10; Drive conserva una sola copia, de 37 516 B).
 - **Vocabulario:** el documento usa «luz», «sombra», «puente» y «hub» con definiciones anteriores a la depuración del glosario; los números no cambian, pero esas lecturas no entran como evidencia ([glosario](GLOSARIO_SNT.md)).
 
 ### Ueno (caso, Paraguay)
@@ -243,4 +243,4 @@ Estos dominios se aplicaron después de cerrar el corpus. **No suman a los 721 c
 
 ### Energía, Medios y Salud
 
-- **Sin análisis SNT ni preregistro.** Solo existe el inventario de archivos y de lo «visto» y «sin ver» ([`DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md`](DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md)), con la condición que falta para preregistrar cada uno: serie por nodo y base OLADE (Energía), una ventana mayor que un solo slot de 15 minutos (Medios), y los CSV originales de SICIAP y un universo de establecimientos sin discrepancias (Salud).
+- **Sin análisis SNT ni preregistro.** Solo existe el inventario de archivos y de lo «visto» y «sin ver» ([`DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md`](DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md)), con la condición que falta para preregistrar cada uno: serie por nodo y base OLADE (Energía), una ventana mayor que un solo slot de 15 minutos (Medios), y los CSV originales de SICIAP y un universo de establecimientos sin discrepancias (Salud). Ni la base OLADE ni los 6 CSV de SICIAP están en Drive (el autor lo confirmó el 2026-12-10; comprobado por título y contra el manifiesto de los zips). El `informe-salud.md` de Drive concluye «datos insuficientes» ([actualización del 2026-12-10](DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md#actualización-2026-12-10--qué-hay-en-drive)).

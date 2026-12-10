@@ -27,3 +27,17 @@
 - **Medios:** slot GDELT 20261107060000: export 510, mentions 1 768, GKG 573 filas; Paraguay 0 filas.
 - **Salud:** conteos por fuente (BM 72 237 filas, GHO 67 567, OWID 40 400, UNICEF 56 888); valores Paraguay del extracto BM (esperanza de vida 73,98 en 2024, camas 1,04/10 000 en 2022, gasto 8,36 % del PIB en 2023, médicos 3,893/1 000 en 2022); MSPBS 2025: 615 procesos, Gs 8 747 391 460 383 adjudicados, 412 proveedores; 2026 parcial: 582 procesos; DIGIES 1 577 / 1 510 establecimientos.
 - **Finanzas:** todo Finanzas-mundo (143 países con R-análogo, b<0 en 81, etc.) y, en verificación, los totales de `bis-resumen.md` y los valores PRY 2024 (crédito privado 57,03 % del PIB, sucursales 8,87/100 000, mora 2,27 %).
+
+## Actualización 2026-12-10 — qué hay en Drive
+
+El autor indica que los archivos que faltan **no están en Drive** entre los documentos que pasó Muse. Comprobación hecha aquí con el conector de Drive (búsqueda por título y por texto) y con el manifiesto de 316 archivos de [`DATASETS_DOMINIOS_NUEVOS_SHA256.md`](DATASETS_DOMINIOS_NUEVOS_SHA256.md):
+
+| Faltante | Resultado |
+|---|---|
+| 6 CSV SICIAP originales (Salud) | Ningún archivo de Drive tiene «siciap» en el título. El zip de salud trae solo `salud/siciap-alternativo/` (DNCP–MSPBS y DIGIES). El `informe-salud.md` de Drive dice que SICIAP estaba bloqueado (portal en mantenimiento) y que los 6 CSV no están en ninguna fuente alternativa verificada. |
+| Base OLADE (Energía) | Ningún archivo de Drive tiene «olade» en el título. El zip de energía (4 archivos) trae `PROCEDENCIA-hubenergia-olade.md`, la ficha PDF de HubEnergía, `PROCEDENCIA-owid-energy.md` y `owid_energy.csv`: ningún dato de OLADE. |
+| `finanzas-mundo-snt.md` original declarado (`b10a8989…56a978`) | Drive tiene una sola copia de ese nombre (37 516 B, la «Drive» de [`FINANZAS_MUNDO_ORIGEN_2026-12-07.md`](FINANZAS_MUNDO_ORIGEN_2026-12-07.md)). El original declarado no aparece. |
+
+**Corrección al hallazgo 4.** `informe-salud.md` **sí está en Drive** (`kaggle-snt/salida-snt/`, 2 139 B, subido el 2026-11-22); no estaba en el espacio de trabajo de Muse. Es un informe generado por el agente (Agente SNT v1.0.0) y su resultado es «DATOS INSUFICIENTES»: hub y sombra de Salud sin definir por el autor, sin serie por establecimiento ni medicamento, sin par parte/resto para un R-análogo; solo existen las series por país del Banco Mundial (72 237 valores). Se leyó por el conector; no se descargó, así que no se registra su SHA-256.
+
+**Consecuencia.** Los tres huecos no se pueden cerrar desde Drive. Siguen abiertos hasta que el autor o Muse consigan los originales por otra vía, o hasta que se declare que no existen. Los preregistros de estos dominios siguen bloqueados por las mismas condiciones de la tabla de arriba.
