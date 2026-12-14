@@ -408,6 +408,165 @@ claims:
     escala: 100
     decimales: 1
 
+  # --- EFIPEM (INEGI; reconstruction_real/data/efipem/LEEME.md) ------------------
+  - id: efipem_n
+    readme: "62 ajustes, media b = −0.049"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "len(df)"
+    esperado: 62
+
+  - id: efipem_b_media
+    readme: "media b = −0.049"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "df.b.mean()"
+    esperado: -0.049
+    decimales: 3
+
+  - id: efipem_b_mediana
+    readme: "mediana −0.074"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "df.b.median()"
+    esperado: -0.074
+    decimales: 3
+
+  - id: efipem_b_neg
+    readme: "b < 0: 43 casos"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "int(df.b.lt(0).sum())"
+    esperado: 43
+
+  - id: efipem_b_0_1
+    readme: "0 ≤ b < 1: 19"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "int((df.b.ge(0) & df.b.lt(1)).sum())"
+    esperado: 19
+
+  - id: efipem_b_ge1
+    readme: "b ≥ 1: 0"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "int(df.b.ge(1).sum())"
+    esperado: 0
+
+  - id: efipem_ingresos_media
+    readme: "Ingresos media −0.054"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "df[df.TEMA.eq('Ingresos')].b.mean()"
+    esperado: -0.054
+    decimales: 3
+
+  - id: efipem_egresos_media
+    readme: "Egresos media −0.045"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit.csv
+    expr: "df[df.TEMA.eq('Egresos')].b.mean()"
+    esperado: -0.045
+    decimales: 3
+
+  - id: efipem_tema_media
+    readme: "media −0.063, mediana −0.094"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "df.b.mean()"
+    esperado: -0.063
+    decimales: 3
+
+  - id: efipem_tema_mediana
+    readme: "media −0.063, mediana −0.094"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "df.b.median()"
+    esperado: -0.094
+    decimales: 3
+
+  - id: efipem_tema_neg
+    readme: "46 / 16 / 0 en las mismas bandas"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "int(df.b.lt(0).sum())"
+    esperado: 46
+
+  - id: efipem_tema_0_1
+    readme: "46 / 16 / 0 en las mismas bandas"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "int((df.b.ge(0) & df.b.lt(1)).sum())"
+    esperado: 16
+
+  - id: efipem_tema_ge1
+    readme: "46 / 16 / 0 en las mismas bandas"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "int(df.b.ge(1).sum())"
+    esperado: 0
+
+  - id: efipem_tema_series_distintas
+    readme: "23 / 8 / 0 de 31"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "int(df.b.round(12).nunique())"
+    esperado: 31
+
+  - id: efipem_tema_neg_31
+    readme: "23 / 8 / 0 de 31"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "int(df[df.TEMA.eq('Ingresos')].b.lt(0).sum())"
+    esperado: 23
+
+  - id: efipem_ar1_rho
+    readme: "ρ mediana 0.483"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion.csv
+    expr: "df.rho_ar1.median()"
+    esperado: 0.483
+    decimales: 3
+
+  - id: efipem_ar1_neff
+    readme: "n_eff mediano 12.91"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion.csv
+    expr: "df.n_eff.median()"
+    esperado: 12.91
+    decimales: 2
+
+  - id: efipem_ar1_nominal
+    readme: "49 de 62 sin corregir"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion.csv
+    expr: "int(df.sig_nominal.sum())"
+    esperado: 49
+
+  - id: efipem_ar1_cota_inf
+    readme: "35 a 46 con la cota AR(1)"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion.csv
+    expr: "int(df.sig_ar1.sum())"
+    esperado: 35
+
+  - id: efipem_ar1_cota_sup
+    readme: "35 a 46 con la cota AR(1)"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion.csv
+    expr: "int(df.sig_ar1_solo_gl.sum())"
+    esperado: 46
+
+  - id: efipem_ar1_nw
+    readme: "44 con Newey-West"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion.csv
+    expr: "int(df.sig_newey_west.sum())"
+    esperado: 44
+
+  - id: efipem_tema_ar1_nominal
+    readme: "54 de 62 sin corregir"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df.sig_nominal.sum())"
+    esperado: 54
+
+  - id: efipem_tema_ar1_cota_inf
+    readme: "40 a 52 con la cota AR(1)"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df.sig_ar1.sum())"
+    esperado: 40
+
+  - id: efipem_tema_ar1_cota_sup
+    readme: "40 a 52 con la cota AR(1)"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df.sig_ar1_solo_gl.sum())"
+    esperado: 52
+
+  - id: efipem_tema_ar1_nw
+    readme: "48 con Newey-West"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df.sig_newey_west.sum())"
+    esperado: 48
+
   # --- Postura de evidencia (auditoría de la teoría 2026-12-08) --------------
   - id: friccion_nulo_prereg_rho
     readme: "ρ = −0.131"

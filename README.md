@@ -391,12 +391,13 @@ Figura: `figures/campo_phi.png`
 **Muro de 5 eventos**
 5-Event Wall: afirmación de trabajo, no umbral demostrado. La medición con la población honesta de HackerEarth muestra un gradiente suave, sin acantilado en 5 (ver la salvedad en «Hallazgos integrados»).
 
-**Dataset EFIPEM 1989-2025**
-Ratio Nacional/Estado para Ingresos y Egresos.
-62 ajustes, media b = -0.049, mediana -0.074.
-b>0: 19 casos, b<0: 43 casos, b≥1: 0.
-Ingresos media -0.054, Egresos media -0.045.
-Resultado: convergencia fiscal relativa dominante, sin superlinealidad ni ACO calificable.
+**Dataset EFIPEM 1989-2025 (Fuente: INEGI, Estadística de Finanzas Públicas Estatales y Municipales)**
+R = total de los 31 gobiernos estatales / estado (hub/nodo), para Ingresos y Egresos; descriptivo, sin preregistro. Reproducible desde el repo: crudo de INEGI, script y salidas en [`reconstruction_real/data/efipem/`](reconstruction_real/data/efipem/LEEME.md) (`efipem_ajuste.py`).
+- Receta original (las cifras citadas desde 2026-11): 62 ajustes, media b = −0.049, mediana −0.074; b < 0: 43 casos, 0 ≤ b < 1: 19, b ≥ 1: 0. Ingresos media −0.054, Egresos media −0.045.
+- **Corrección declarada:** la receta original suma todos los niveles de desglose de INEGI (Tema, Capítulo, Concepto, Partida), así que cuenta cada peso varias veces. Con solo el nivel «Tema» (el total de cada estado): media −0.063, mediana −0.094; 46 / 16 / 0 en las mismas bandas. Pero en ese nivel el total de ingresos es igual al de egresos en los 1 147 entidad-años, así que esos 62 ajustes son 31 series distintas duplicadas: 23 / 8 / 0 de 31.
+- **Control de autocorrelación** (el del corpus): receta original, ρ mediana 0.483 y n_eff mediano 12.91; significativos 49 de 62 sin corregir, 35 a 46 con la cota AR(1) y 44 con Newey-West. Solo «Tema»: 54 de 62 sin corregir, 40 a 52 con la cota AR(1) y 48 con Newey-West (la mitad en series distintas: 27 de 31, 20 a 26 y 24).
+- **Nota de cuota (auditoría 2026-12-08, fila 26):** el total incluye al propio estado (R = 1 / cuota del estado) y no incluye a la Ciudad de México.
+- Lectura: convergencia fiscal relativa dominante (b < 0 en la mayoría, en ambas recetas), sin superlinealidad ni ACO calificable. Es descriptivo sobre años ya vistos.
 
 ### Módulo 1 – ACO-A
 
