@@ -1,0 +1,70 @@
+2026-12-14 17:01:40,053 | INFO    | ==============================================================================
+2026-12-14 17:01:40,053 | INFO    | CORPUS v7 (EXPLORATORIO) — protocolo docs/PROTOCOLO_CORPUS_V7_2026-12-14.md
+2026-12-14 17:01:40,054 | INFO    | insumo v6            reconstruction_real/data/snt_corpus_REAL_v6.csv sha256=9f380d1cd1c70685136192fd13f632da6f2dae55949e14a1c7913a263c3d38f1
+2026-12-14 17:01:40,055 | INFO    | insumo sep27         reconstruction_real/data/friccion_dominios_nuevos_casos.csv sha256=a6577637b9e9187ee286c64d0dcf1eace817f3065ad443170c53c2a91cdccedf
+2026-12-14 17:01:40,059 | INFO    | insumo mpox          data/owid_mpox_casos_totales.csv.gz sha256=bc7d9ca5476448d62fd201e07a2af5e7519cda227730e38c0c0f2bd41b3c41c0
+2026-12-14 17:01:40,059 | INFO    | insumo statcounter   data/statcounter_2009_2024.csv.gz sha256=851ed4eedcff152724af3e3c84325810f2211712361ac72b3282c6b9f223a118
+2026-12-14 17:01:40,062 | INFO    | insumo wup           data/wup2018_aglomeraciones_1950_2018.csv.gz sha256=8eb47691607e7e9a3cafb0c3049d3dff51b4c6bd8c1927c8eb11398baf2d0665
+2026-12-14 17:01:40,063 | INFO    | insumo bcom          reconstruction_real/data/dominio_B_hub_comercio.csv sha256=465e8906b30e8be7e9475674ac9f8efba972bc35b530be95299c56ff9028f791
+2026-12-14 17:01:40,064 | INFO    | insumo maddison      data/maddison_mpd2020.csv sha256=1c0b15ae4b78d54134d3c781e361784ee06c8519762ca6ceb45ef65fc31d54c0
+2026-12-14 17:01:40,071 | INFO    | insumo tela_exogena  reconstruction_real/data/tela_exogena_series.csv sha256=e22f9387af008fc5bf8fd21e31e18780b421229537363eae415aac6f15c9529a
+2026-12-14 17:01:40,078 | INFO    | insumo tela          reconstruction_real/data/tela_de_incertidumbre.csv sha256=efcd97568a5f79663083e148033d47e1aa5b1e32425224df46f08fabd062e2b3
+2026-12-14 17:01:40,078 | INFO    | insumo energia_b     reconstruction_real/data/energia/h3e/congelar_2026-12-14_b_congelados.csv sha256=5e9667e98dc2672919184e1cdb8f1b22c3f2d367713983c56a55e4547aedcab6
+2026-12-14 17:01:40,079 | INFO    | insumo energia_det   reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv sha256=cf55a8841bd870e95178b53fb36bd65cda86fcf771099abd347e6ad00f081338
+2026-12-14 17:01:40,091 | INFO    | insumo owid_energy   reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-14 17:01:40,092 | INFO    | insumo efipem_b      reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv sha256=0299152599adddcdff83705abfbf55b86dc90b1e18f7113f692c521878ecc7fc
+2026-12-14 17:01:40,097 | INFO    | insumo efipem_zip    reconstruction_real/data/efipem/efipem_estatal_anual_1989_2025.zip sha256=c1d00984c1eb244805f2f3af20be291c90a4076ca3bd5f4302b96ab4e61a4cac
+2026-12-14 17:01:40,100 | INFO    | insumo finanzas      reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv sha256=7b8d843d0ba96b215b1f0e626cb81f66f9b516428bbb8fdf4eb26879f897e18b
+2026-12-14 17:01:40,100 | INFO    | insumo bis           reconstruction_real/data/bis_finanzas/b_congelados_retro_2026-12-08.csv sha256=76fe604d4e1395435a7ab6c4d90098e72fac97855b81b22ba251261165397cd8
+2026-12-14 17:01:40,101 | INFO    | insumo wb_npl        reconstruction_real/data/corpus_v7/wb_FB.AST.NPER.ZS_2010_2024_2026-12-14.json.gz sha256=13451cb8bc22d843060c98f681d3756ef8172969649dd857edf2272b9eac7c23
+2026-12-14 17:01:40,101 | INFO    | insumo wb_paises     reconstruction_real/data/corpus_v7/wb_paises_2026-12-14.json.gz sha256=44ac615da80ab54c5b0bbbba5bf9a5320cfc472bcf318fcfcb4c0510cac1cba7
+2026-12-14 17:01:40,106 | INFO    | v6: 721 casos; b con hasta 4 decimales
+2026-12-14 17:01:40,112 | INFO    | prueba 2026-09-27: {'A2': 1704, 'B-comercio': 102, 'E4': 59, 'D2': 18}; b con 6 decimales
+2026-12-14 17:01:40,121 | INFO    | Energía: 193 b congelados del panel principal; excluido como en H3-E: ['LSO']
+2026-12-14 17:01:40,127 | INFO    | BIS retro: 206 contrapartes; b con 19 decimales
+2026-12-14 17:01:40,132 | INFO    | corpus v7: 3176 casos en 18 dominios (previsto 3176 en 18)
+2026-12-14 17:01:40,921 | INFO    | Maddison: data/maddison_mpd2020.csv | SHA-256 1c0b15ae4b78d54134d3c781e361784ee06c8519762ca6ceb45ef65fc31d54c0
+2026-12-14 17:01:40,925 | INFO    | PIB per cápita <= 0 descartado (no admite log): 2 filas (United Arab Emirates)
+2026-12-14 17:01:41,457 | INFO    | Banco Mundial FB.AST.NPER.ZS: 3990 observaciones, lastupdated 2026-11-11; 79 agregados excluidos
+2026-12-14 17:01:41,495 | INFO    | Finanzas-mundo: publicados 143; re-descarga 143 países; solo publicados 0 []; solo re-descarga 0 []; b a 3 decimales distinto en 0 de 143 []; bandas [81, 58, 4] (publicadas 81/58/4) -> REPRODUCE: opción (a)
+2026-12-14 17:01:41,500 | INFO    | series disponibles para casos del corpus: 2929
+2026-12-14 17:01:43,917 | INFO    | series que NO reproducen b: 1 ({'E3': 1})
+2026-12-14 17:01:43,917 | INFO    |    E3_060: b serie 0.111019 vs publicado 0.6875
+2026-12-14 17:01:43,949 | INFO    | snt_corpus_v7.csv: 3176 filas sha256=4f3137a03747d57f7b3f40dced40291f21c4d08977467d373c91eb15dcdd8e43
+2026-12-14 17:01:43,980 | INFO    | (1) A               n=   4 bandas    1/   3/  0 media +0.082 mediana +0.060 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) B               n= 446 bandas  170/ 270/  6 media +0.092 mediana +0.058 | serie  446 DW 0.11 rho 0.94 nominal 374.0 AR1 [33.0, 113.0] de 156 NW 326.0
+2026-12-14 17:01:43,980 | INFO    | (1) C               n=  24 bandas   10/  14/  0 media +0.091 mediana +0.059 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) D               n=   3 bandas    3/   0/  0 media -1.364 mediana -1.520 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) E1              n=   4 bandas    0/   0/  4 media +2.891 mediana +3.272 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) E2              n=   2 bandas    1/   1/  0 media +0.145 mediana +0.145 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) E3              n= 234 bandas    0/ 144/ 90 media +0.912 mediana +0.846 | serie  233 DW 0.44 rho 0.78 nominal 233.0 AR1 [176.0, 196.0] de 197 NW 232.0
+2026-12-14 17:01:43,980 | INFO    | (1) F1              n=   2 bandas    2/   0/  0 media -1.807 mediana -1.807 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) F2              n=   1 bandas    0/   0/  1 media +1.273 mediana +1.273 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) F3              n=   1 bandas    0/   0/  1 media +1.264 mediana +1.264 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,980 | INFO    | (1) E4              n=  59 bandas    0/  53/  6 media +0.425 mediana +0.303 | serie   59 DW 0.26 rho 0.87 nominal 58.0 AR1 [34.0, 41.0] de 41 NW 58.0
+2026-12-14 17:01:43,980 | INFO    | (1) D2              n=  18 bandas    8/   6/  4 media +0.018 mediana +0.072 | serie   18 DW 0.08 rho 0.96 nominal 17.0 AR1 [4.0, 8.0] de 10 NW 16.0
+2026-12-14 17:01:43,980 | INFO    | (1) A2              n=1704 bandas 1346/ 358/  0 media -0.315 mediana -0.214 | serie 1704 DW 0.05 rho 0.97 nominal 1590.0 AR1 [17.0, 31.0] de 32 NW 1490.0
+2026-12-14 17:01:43,980 | INFO    | (1) B-comercio      n= 102 bandas   66/  36/  0 media -0.074 mediana -0.094 | serie  102 DW 0.11 rho 0.94 nominal 90.0 AR1 [10.0, 31.0] de 36 NW 83.0
+2026-12-14 17:01:43,980 | INFO    | (1) Energia         n= 192 bandas   91/ 100/  1 media +0.025 mediana +0.005 | serie  192 DW 0.58 rho 0.71 nominal 152.0 AR1 [35.0, 59.0] de 108 NW 147.0
+2026-12-14 17:01:43,980 | INFO    | (1) EFIPEM          n=  31 bandas   23/   8/  0 media -0.063 mediana -0.094 | serie   31 DW 1.02 rho 0.49 nominal 27.0 AR1 [20.0, 26.0] de 31 NW 24.0
+2026-12-14 17:01:43,980 | INFO    | (1) Finanzas-mundo  n= 143 bandas   81/  58/  4 media -0.115 mediana -0.104 | serie  143 DW 0.76 rho 0.62 nominal 84.0 AR1 [31.0, 40.0] de 79 NW 85.0
+2026-12-14 17:01:43,980 | INFO    | (1) BIS             n= 206 bandas   82/ 106/ 18 media +0.062 mediana +0.081 | serie    0 DW nan rho nan nominal nan AR1 [nan, nan] de 0 NW nan
+2026-12-14 17:01:43,989 | INFO    | (2) v6 principal (media)       7 dominios rho=-0.356 p1=0.2071 p2=0.4143 (420 asignaciones) sin asociación detectable
+2026-12-14 17:01:43,996 | INFO    | (2) v6 (a) mediana             7 dominios rho=-0.505 p1=0.1262 p2=0.2524 (420 asignaciones) sin asociación detectable
+2026-12-14 17:01:44,002 | INFO    | (2) v6 (c) sin COVID E1 E3     5 dominios rho=+0.894 p1=1.0000 p2=0.1000 (20 asignaciones) sin asociación detectable
+2026-12-14 17:01:44,005 | INFO    | (2) v6 (4c) sin polo E3        6 dominios rho=+0.030 p1=0.5583 p2=1.0000 (120 asignaciones) sin asociación detectable
+2026-12-14 17:01:47,893 | INFO    | (2) v7 principal (media)      15 dominios rho=-0.275 p1=0.1621 p2=0.3242 (3603600 asignaciones) sin asociación detectable
+2026-12-14 17:01:51,771 | INFO    | (2) v7 (a) mediana            15 dominios rho=-0.370 p1=0.0891 p2=0.1781 (3603600 asignaciones) sin asociación detectable
+2026-12-14 17:01:53,210 | INFO    | (2) v7 (b) EFIPEM = 3         15 dominios rho=-0.324 p1=0.1184 p2=0.2369 (1351350 asignaciones) sin asociación detectable
+2026-12-14 17:01:53,279 | INFO    | (2) v7 (c) sin COVID E1 E3    13 dominios rho=+0.142 p1=0.6826 p2=0.6428 (102960 asignaciones) sin asociación detectable
+2026-12-14 17:01:53,375 | INFO    | (2) v7 (4c) sin polo E3 E4    13 dominios rho=+0.142 p1=0.6826 p2=0.6428 (102960 asignaciones) sin asociación detectable
+2026-12-14 17:01:53,568 | INFO    | (3) v6: 721 de 721 casos con trayectoria en la tela
+2026-12-14 17:01:56,416 | INFO    | (3) v6: 721 casos, 719 evaluables, exactitud 0.534; mayoritaria (B) 0.620; balanceada 0.607
+2026-12-14 17:01:56,423 | INFO    | (3) v7: 2970 casos, 2968 evaluables, exactitud 0.362; mayoritaria (A2) 0.574; balanceada 0.506
+2026-12-14 17:01:56,426 | INFO    | (4a) v6 todos con fricción           n= 717 rho=-0.668 (descriptivo)
+2026-12-14 17:01:56,428 | INFO    | (4a) v6 control README: sin D        n= 714 rho=-0.678 (descriptivo)
+2026-12-14 17:01:56,429 | INFO    | (4a) v6 control README: sin D ni E3  n= 480 rho=-0.116 (descriptivo)
+2026-12-14 17:01:56,430 | INFO    | (4a) v6 sin polo E3                  n= 483 rho=-0.029 (descriptivo)
+2026-12-14 17:01:56,432 | INFO    | (4a) v7 todos con fricción           n=3172 rho=+0.035 (descriptivo)
+2026-12-14 17:01:56,433 | INFO    | (4a) v7 sin polo E3 E4               n=2879 rho=+0.381 (descriptivo)
+2026-12-14 17:01:56,434 | INFO    | salidas en reconstruction_real/data/corpus_v7

@@ -1,0 +1,10 @@
+version,variante,estadistico,dominios,lista,rho,p_una_cola,p_dos_colas,asignaciones,lectura
+v6,principal (media),mean,7,A B C D E1 E2 E3,-0.3555285645684319,0.20714285714285716,0.4142857142857143,420,sin asociación detectable
+v6,(a) mediana,median,7,A B C D E1 E2 E3,-0.5052248022814558,0.1261904761904762,0.2523809523809524,420,sin asociación detectable
+v6,(c) sin COVID E1 E3,mean,5,A B C D E2,0.8944271909999159,1.0,0.1,20,sin asociación detectable
+v6,(4c) sin polo E3,mean,6,A B C D E1 E2,0.030358837035945815,0.5583333333333333,1.0,120,sin asociación detectable
+v7,principal (media),mean,15,A A2 B B-comercio BIS C D D2 E1 E2 E3 E4 EFIPEM Energia Finanzas-mundo,-0.275404726444125,0.1620845820845821,0.3241691641691642,3603600,sin asociación detectable
+v7,(a) mediana,median,15,A A2 B B-comercio BIS C D D2 E1 E2 E3 E4 EFIPEM Energia Finanzas-mundo,-0.37037187349382333,0.08905844155844156,0.17811688311688312,3603600,sin asociación detectable
+v7,(b) EFIPEM = 3,mean,15,A A2 B B-comercio BIS C D D2 E1 E2 E3 E4 EFIPEM Energia Finanzas-mundo,-0.3235676878679619,0.11842749842749843,0.23685499685499686,1351350,sin asociación detectable
+v7,(c) sin COVID E1 E3,mean,13,A A2 B B-comercio BIS C D D2 E2 E4 EFIPEM Energia Finanzas-mundo,0.14152261733295504,0.682566045066045,0.6428127428127428,102960,sin asociación detectable
+v7,(4c) sin polo E3 E4,mean,13,A A2 B B-comercio BIS C D D2 E1 E2 EFIPEM Energia Finanzas-mundo,0.14152261733295504,0.682566045066045,0.6428127428127428,102960,sin asociación detectable
