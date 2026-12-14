@@ -277,4 +277,14 @@ Estos dominios se aplicaron después de cerrar el corpus. **No suman a los 721 c
 - **Fricción → b por dominio (15 dominios):** ρ = −0.275, permutación exacta p = 0.16 (una cola); con la mediana ρ = −0.370, p = 0.089; con EFIPEM = 3, ρ = −0.324. Lado a lado, en v6 (7 dominios), ρ = −0.356, p = 0.21; con la mediana ρ = −0.505, p = 0.13. Sin los dominios de fricción nula con `b` alto el signo se invierte (ρ = +0.142). Sin asociación detectable.
 - **Fricción → b por caso (descriptivo):** ρ = +0.035 con los 3 172 casos con fricción, frente a −0.668 en v6 (n = 717); sin el polo E3/E4, ρ = +0.381 (sin E3 en v6, −0.029).
 - **Forma → dominio (LOO):** 36.2 % de acierto, por debajo de la clase mayoritaria (57.4 %, A2); en v6, 53.4 % frente a 62.0 %.
-- **Polo sin fricción:** E4 (mpox) se suma a E3 como polo robusto a la autocorrelación (34 a 41 de 41 estimables con la cota AR(1); E3: 176 a 196 de 197 estimables); fuera del polo no hay relación fricción → b.
+- **Polo sin fricción:** E4 (mpox) se suma a E3 como polo robusto a la autocorrelación (34 a 41 de 41 estimables con la cota AR(1); E3: 176 a 196 de 197 estimables); fuera del polo no hay relación fricción → b. La prueba de conmensurabilidad (sección siguiente) indica que ese polo sale de medir acumulados en la ventana de arranque.
+
+## Conmensurabilidad del polo E3/E4 (exploratoria, 2026-12-14)
+
+**Exploratoria:** las series ya se habían visto; los `b` de estas construcciones no ([protocolo](PROTOCOLO_CONMENSURABILIDAD_POLO_2026-12-14.md), commiteado antes de calcular; [resultados](../reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)). Pregunta: el polo sin fricción de E3 y E4 usa casos acumulados en los 60 días de arranque (`b ≥ 0` por construcción); ¿sobrevive con una medición conmensurable con la de los demás dominios?
+
+- **Veredicto de la regla: mixto.** Con el nivel de incidencia (casos nuevos, media de 7 días) en ventanas móviles sobre toda la serie, ninguna epidemia conserva la firma del polo (mediana de `b` ≥ 0.25 y como mucho 10 % de `b < 0`): E3 da mediana −0.037 con 52.7 % de `b < 0` y E4 −0.087 con 61.4 %. Con el nivel del nodo en ventanas, ningún dominio institucional tiene la firma (el más cercano, A2, mediana 0.240 con 3.0 % de `b < 0`).
+- **El polo es la fase de arranque del acumulado:** en la ventana de arranque el acumulado da mediana +0.820 en E3 y +0.292 en E4, sin ningún `b < 0`; en las ventanas siguientes, +0.006 y +0.003. La incidencia ya tiene 36.3 % de `b < 0` en el arranque de E3.
+- **La firma no es propia de las epidemias:** medidos en todo su período, los niveles de B (PIB per cápita, mediana +0.449), A2 (población, +0.730) y EFIPEM deflactado (+0.265) también la tienen.
+- Con el hub fijo (China en COVID, Canadá en mpox) el cociente hub/nodo cae por construcción (97.8 % de `b < 0` en el arranque de E3); se reporta como descriptivo. Con umbral 1000 quedan 228 nodos en E3 y 26 de 57 en E4.
+- Implicación: un preregistro de «dos regímenes» no puede apoyarse en el `b` de E3/E4 con acumulados en el arranque.
