@@ -20,7 +20,7 @@ Términos de Libre Uso de la Información del INEGI (https://www.inegi.org.mx/in
 | `efipem_snt_fit_original_2026-11-06.csv` | 3 314 | `c1288f53fdcc64b0465738b51b48db3a50bd0e70d9508448693433cef2815289` | El CSV que generó el script original el 2026-11-06 (antes en `data/efipem_snt_fit.csv` de un checkout local, sin versionar), como referencia |
 | `efipem_ajuste_log.txt` | — | — | Log de la corrida que generó las salidas |
 
-Todas las salidas las genera `reconstruction_real/code/efipem_ajuste.py`. `reconstruction_real/tests/test_efipem_ajuste.py` exige que se regeneren desde el zip (claves, n y banderas idénticas; números con tolerancia relativa 1e-9, porque las sumas en coma flotante cambian en los últimos bits entre plataformas) y que la receta original reproduzca el CSV del 2026-11-06 (mismas columnas, entidades, temas y n; |Δb| < 10⁻¹², observado 9×10⁻¹⁶; no es idéntico byte a byte porque el orden de concatenación de los CSV cambia los últimos bits de las sumas).
+Todas las salidas las genera `reconstruction_real/code/efipem_ajuste.py`. `reconstruction_real/tests/test_efipem_ajuste.py` exige que se regeneren desde el zip (con `reconstruction_real/tests/comparar_csv.py`: mismas columnas y filas; textos, enteros y banderas idénticos; números con tolerancia absoluta 1e-9, porque las sumas en coma flotante cambian en los últimos bits entre plataformas) y que la receta original reproduzca el CSV del 2026-11-06 (mismas columnas, entidades, temas y n; |Δb| < 10⁻¹², observado 9×10⁻¹⁶; no es idéntico byte a byte porque el orden de concatenación de los CSV cambia los últimos bits de las sumas).
 
 ## Procedencia
 

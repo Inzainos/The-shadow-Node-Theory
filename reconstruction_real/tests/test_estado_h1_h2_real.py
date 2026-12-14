@@ -3,8 +3,10 @@
 
 Regenera `estado_exploratorio_h1.csv` y `estado_exploratorio_h2.csv` desde
 `estado_licitado_por_entidad_anio.csv` (SHA-256 fijado en el LEEME) y exige que
-coincidan byte a byte con los versionados, que son los que cita
-`reconstruction_real/claims.yaml`. Resultados EXPLORATORIOS (preregistro de
+coincidan con los versionados, que son los que cita
+`reconstruction_real/claims.yaml`: textos y enteros exactos, floats con
+tolerancia absoluta 1e-9 (`comparar_csv`; no byte a byte, porque los últimos
+bits de la coma flotante cambian entre entornos). Resultados EXPLORATORIOS (preregistro de
 Estado §4): esta prueba fija la aritmética, no les da valor de contraste.
 """
 import hashlib
@@ -13,6 +15,9 @@ import subprocess
 import sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)
+from comparar_csv import comparar_csv  # noqa: E402
+
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
 DATOS = os.path.join(RAIZ, "reconstruction_real", "data", "estado_paraguay")
 SCRIPT = os.path.join(RAIZ, "reconstruction_real", "code",
@@ -36,4 +41,4 @@ def test_h1_h2_reproducen_versionados(tmp_path):
     for sufijo in ("h1", "h2"):
         nuevo = f"{prefijo}_{sufijo}.csv"
         versionado = os.path.join(DATOS, f"estado_exploratorio_{sufijo}.csv")
-        assert _sha(nuevo) == _sha(versionado), sufijo
+        comparar_csv(nuevo, versionado)
