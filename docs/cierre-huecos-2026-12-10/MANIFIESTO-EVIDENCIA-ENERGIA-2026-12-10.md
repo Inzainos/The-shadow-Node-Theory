@@ -29,3 +29,8 @@ Notas:
 - **Este archivo ya no es byte-idéntico a la descarga original**, porque se le redactó esa línea. SHA-256 de la copia
   redactada que vive en el repo: `77c4e89ae43782ef8bbb263303b948818307ceab4bf136ff28ac3877c43c328d`. El SHA-256 de la
   descarga sin redactar no se registró antes de editarla; no se reconstruye aquí.
+
+## Actualización 2026-12-14 — `owid_energy.csv` versionado en el repo
+
+- `owid_energy.csv` (9,081,888 B, SHA-256 `9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de`, CC BY 4.0) vive ahora en `reconstruction_real/data/energia/owid_energy.csv`, con su procedencia y `LEEME.md`. Se obtuvo de `snt-datasets-energia-2026-12-04.zip` en Drive (SHA-256 del zip `6a4908b9e9ac0a56749f765dd7ed1d2fa2a79b2a33d43e4e99bbb1dcc1bb7082`, coincide con el LEEME de la carpeta); el SHA-256 del CSV extraído coincide con el de la tabla de arriba. Se versionó antes del sellado del preregistro de Energía y de cualquier cálculo.
+- Este manifiesto es el de evidencia del preregistro de Energía: las adendas y la corrida citan este hash.

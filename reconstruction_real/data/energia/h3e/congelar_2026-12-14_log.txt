@@ -1,0 +1,9 @@
+2026-12-14 10:30:17,712 | INFO    | modo=congelar script_sha256=af2bbb973ed0342d9f604cb3ef04f29b9dde5459e39d142795d4af81eb27c318 semilla=20261210
+2026-12-14 10:30:17,718 | INFO    | OWID verificado: reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-14 10:30:17,869 | INFO    | lectura (max_anio_valores=2019): {'filas': 19494, 'fuera_rango': 8562, 'vacias': 3315, 'con_dato': 7617, 'valores_leidos': 5440, 'celdas_no_convertidas': 1052, 'duplicadas': 0}
+2026-12-14 10:30:17,893 | INFO    | total_con_entradas: SSD sin b (n < 10)
+2026-12-14 10:30:17,894 | INFO    | top-5 de generadores 2019 dentro del panel principal: ['CHN', 'USA', 'IND', 'RUS', 'JPN']
+2026-12-14 10:30:17,895 | INFO    | principal: 193 países con b (b>0: 102, b<0: 91)
+2026-12-14 10:30:17,895 | INFO    | panel_1985: 75 países con b (b>0: 36, b<0: 39)
+2026-12-14 10:30:17,896 | INFO    | total_con_entradas: 212 países con b (b>0: 107, b<0: 105)
+2026-12-14 10:30:17,896 | INFO    | b congelados -> reconstruction_real/data/energia/h3e/congelar_2026-12-14_b_congelados.csv sha256=5e9667e98dc2672919184e1cdb8f1b22c3f2d367713983c56a55e4547aedcab6

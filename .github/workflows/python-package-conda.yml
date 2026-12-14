@@ -51,3 +51,10 @@ jobs:
         # Incluye test_claims (cifras del README vs CSV) y la re-ejecución de
         # la auditoría integral v32 contra su CSV versionado (~15 s).
         pytest reconstruction_real/tests -q
+    - name: Release gate — manifiesto SHA-256 y versión = tag (solo en tags)
+      if: github.ref_type == 'tag'
+      run: |
+        # Falla si tag ≠ pyproject ≠ CITATION.cff ≠ .zenodo.json ≠ README, o si
+        # MANIFIESTO_SHA256.txt no coincide con el commit etiquetado.
+        # No publicar el GitHub Release (que dispara Zenodo) sin este paso verde.
+        python code/manifiesto_release.py --verificar

@@ -1,5 +1,7 @@
 # Preregistro (BORRADOR) — dominio Energía (Paraguay: país + plantas/regiones)
 
+> **Histórico.** Este borrador quedó sustituido por el texto sellado el 2026-12-14: `reconstruction_real/preregistro/PREREGISTRO_ENERGIA_2026-12-14.md`. No se edita más.
+
 **Fecha del borrador:** 2026-12-10 · **Estado: BORRADOR — PARA REVISIÓN DEL CAPITÁN. No es un preregistro sellado.** Se sella solo con el commit git que fije este texto, tras la revisión del Capitán. Después del sellado, solo adendas (append-only). El sellado externo (Zenodo) queda pendiente. **Las elecciones de diseño marcadas «(elección)» se pueden cambiar antes de sellar, no después.**
 
 **Historial de decisiones que rigen este borrador:**

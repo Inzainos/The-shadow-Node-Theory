@@ -1,0 +1,261 @@
+iso_code,country,es_pais,motivo_exclusion,anios_con_dato_1980_2024,primer_anio_con_dato,panel_2000_2024,panel_1985_2024
+ABW,Aruba,1,,25,2000,1,0
+AFG,Afghanistan,1,,25,2000,1,0
+AGO,Angola,1,,25,2000,1,0
+ALB,Albania,1,,25,2000,1,0
+ANT,Netherlands Antilles,1,,0,,0,0
+ARE,United Arab Emirates,1,,40,1985,1,1
+ARG,Argentina,1,,40,1985,1,1
+ARM,Armenia,1,,25,2000,1,0
+ASM,American Samoa,1,,25,2000,1,0
+ATA,Antarctica,1,,0,,0,0
+ATG,Antigua and Barbuda,1,,25,2000,1,0
+AUS,Australia,1,,40,1985,1,1
+AUT,Austria,1,,40,1985,1,1
+AZE,Azerbaijan,1,,40,1985,1,1
+BDI,Burundi,1,,25,2000,1,0
+BEL,Belgium,1,,40,1985,1,1
+BEN,Benin,1,,25,2000,1,0
+BFA,Burkina Faso,1,,25,2000,1,0
+BGD,Bangladesh,1,,40,1985,1,1
+BGR,Bulgaria,1,,40,1985,1,1
+BHR,Bahrain,1,,25,2000,1,0
+BHS,Bahamas,1,,25,2000,1,0
+BIH,Bosnia and Herzegovina,1,,25,2000,1,0
+BLR,Belarus,1,,40,1985,1,1
+BLZ,Belize,1,,25,2000,1,0
+BMU,Bermuda,1,,25,2000,1,0
+BOL,Bolivia,1,,25,2000,1,0
+BRA,Brazil,1,,40,1985,1,1
+BRB,Barbados,1,,25,2000,1,0
+BRN,Brunei,1,,25,2000,1,0
+BTN,Bhutan,1,,25,2000,1,0
+BWA,Botswana,1,,25,2000,1,0
+CAF,Central African Republic,1,,24,2000,0,0
+CAN,Canada,1,,40,1985,1,1
+CHE,Switzerland,1,,40,1985,1,1
+CHL,Chile,1,,40,1985,1,1
+CHN,China,1,,40,1985,1,1
+CIV,Cote d'Ivoire,1,,25,2000,1,0
+CMR,Cameroon,1,,25,2000,1,0
+COD,Democratic Republic of Congo,1,,25,2000,1,0
+COG,Congo,1,,25,2000,1,0
+COK,Cook Islands,1,,25,2000,1,0
+COL,Colombia,1,,40,1985,1,1
+COM,Comoros,1,,24,2000,0,0
+CPV,Cape Verde,1,,25,2000,1,0
+CRI,Costa Rica,1,,25,2000,1,0
+CUB,Cuba,1,,25,2000,1,0
+CUW,Curacao,1,,0,,0,0
+CYM,Cayman Islands,1,,25,2000,1,0
+CYP,Cyprus,1,,40,1985,1,1
+CZE,Czechia,1,,40,1985,1,1
+DEU,Germany,1,,40,1985,1,1
+DJI,Djibouti,1,,25,2000,1,0
+DMA,Dominica,1,,24,2000,0,0
+DNK,Denmark,1,,40,1985,1,1
+DOM,Dominican Republic,1,,25,2000,1,0
+DZA,Algeria,1,,40,1985,1,1
+ECU,Ecuador,1,,40,1985,1,1
+EGY,Egypt,1,,40,1985,1,1
+ERI,Eritrea,1,,25,2000,1,0
+ESH,Western Sahara,1,,10,2000,0,0
+ESP,Spain,1,,40,1985,1,1
+EST,Estonia,1,,40,1985,1,1
+ETH,Ethiopia,1,,25,2000,1,0
+FIN,Finland,1,,40,1985,1,1
+FJI,Fiji,1,,25,2000,1,0
+FLK,Falkland Islands,1,,24,2000,0,0
+FRA,France,1,,40,1985,1,1
+FRO,Faroe Islands,1,,24,2000,0,0
+FSM,Micronesia (country),1,,0,,0,0
+GAB,Gabon,1,,25,2000,1,0
+GBR,United Kingdom,1,,45,1980,1,1
+GEO,Georgia,1,,25,2000,1,0
+GHA,Ghana,1,,25,2000,1,0
+GIB,Gibraltar,1,,25,2000,1,0
+GIN,Guinea,1,,25,2000,1,0
+GLP,Guadeloupe,1,,24,2000,0,0
+GMB,Gambia,1,,25,2000,1,0
+GNB,Guinea-Bissau,1,,25,2000,1,0
+GNQ,Equatorial Guinea,1,,25,2000,1,0
+GRC,Greece,1,,40,1985,1,1
+GRD,Grenada,1,,25,2000,1,0
+GRL,Greenland,1,,25,2000,1,0
+GTM,Guatemala,1,,25,2000,1,0
+GUF,French Guiana,1,,24,2000,0,0
+GUM,Guam,1,,25,2000,1,0
+GUY,Guyana,1,,25,2000,1,0
+HKG,Hong Kong,1,,40,1985,1,1
+HND,Honduras,1,,25,2000,1,0
+HRV,Croatia,1,,35,1990,1,0
+HTI,Haiti,1,,25,2000,1,0
+HUN,Hungary,1,,40,1985,1,1
+IDN,Indonesia,1,,40,1985,1,1
+IND,India,1,,40,1985,1,1
+IRL,Ireland,1,,40,1985,1,1
+IRN,Iran,1,,40,1985,1,1
+IRQ,Iraq,1,,40,1985,1,1
+ISL,Iceland,1,,40,1985,1,1
+ISR,Israel,1,,40,1985,1,1
+ITA,Italy,1,,40,1985,1,1
+JAM,Jamaica,1,,25,2000,1,0
+JOR,Jordan,1,,25,2000,1,0
+JPN,Japan,1,,40,1985,1,1
+KAZ,Kazakhstan,1,,40,1985,1,1
+KEN,Kenya,1,,25,2000,1,0
+KGZ,Kyrgyzstan,1,,25,2000,1,0
+KHM,Cambodia,1,,25,2000,1,0
+KIR,Kiribati,1,,25,2000,1,0
+KNA,Saint Kitts and Nevis,1,,25,2000,1,0
+KOR,South Korea,1,,40,1985,1,1
+KWT,Kuwait,1,,40,1985,1,1
+LAO,Laos,1,,25,2000,1,0
+LBN,Lebanon,1,,25,2000,1,0
+LBR,Liberia,1,,25,2000,1,0
+LBY,Libya,1,,25,2000,1,0
+LCA,Saint Lucia,1,,25,2000,1,0
+LKA,Sri Lanka,1,,40,1985,1,1
+LSO,Lesotho,1,,25,2000,1,0
+LTU,Lithuania,1,,40,1985,1,1
+LUX,Luxembourg,1,,40,1985,1,1
+LVA,Latvia,1,,40,1985,1,1
+MAC,Macao,1,,25,2000,1,0
+MAR,Morocco,1,,40,1985,1,1
+MDA,Moldova,1,,25,2000,1,0
+MDG,Madagascar,1,,25,2000,1,0
+MDV,Maldives,1,,25,2000,1,0
+MEX,Mexico,1,,40,1985,1,1
+MKD,North Macedonia,1,,35,1990,1,0
+MLI,Mali,1,,25,2000,1,0
+MLT,Malta,1,,35,1990,1,0
+MMR,Myanmar,1,,25,2000,1,0
+MNE,Montenegro,1,,20,2005,0,0
+MNG,Mongolia,1,,25,2000,1,0
+MNP,Northern Mariana Islands,1,,0,,0,0
+MOZ,Mozambique,1,,25,2000,1,0
+MRT,Mauritania,1,,25,2000,1,0
+MSR,Montserrat,1,,25,2000,1,0
+MTQ,Martinique,1,,24,2000,0,0
+MUS,Mauritius,1,,25,2000,1,0
+MWI,Malawi,1,,25,2000,1,0
+MYS,Malaysia,1,,40,1985,1,1
+NAM,Namibia,1,,25,2000,1,0
+NCL,New Caledonia,1,,25,2000,1,0
+NER,Niger,1,,25,2000,1,0
+NGA,Nigeria,1,,25,2000,1,0
+NIC,Nicaragua,1,,25,2000,1,0
+NIU,Niue,1,,24,2000,0,0
+NLD,Netherlands,1,,40,1985,1,1
+NOR,Norway,1,,40,1985,1,1
+NPL,Nepal,1,,25,2000,1,0
+NRU,Nauru,1,,25,2000,1,0
+NZL,New Zealand,1,,40,1985,1,1
+OMN,Oman,1,,40,1985,1,1
+PAK,Pakistan,1,,40,1985,1,1
+PAN,Panama,1,,25,2000,1,0
+PER,Peru,1,,40,1985,1,1
+PHL,Philippines,1,,40,1985,1,1
+PNG,Papua New Guinea,1,,25,2000,1,0
+POL,Poland,1,,40,1985,1,1
+PRI,Puerto Rico,1,,25,2000,1,0
+PRK,North Korea,1,,25,2000,1,0
+PRT,Portugal,1,,40,1985,1,1
+PRY,Paraguay,1,,25,2000,1,0
+PSE,Palestine,1,,25,2000,1,0
+PYF,French Polynesia,1,,25,2000,1,0
+QAT,Qatar,1,,40,1985,1,1
+REU,Reunion,1,,24,2000,0,0
+ROU,Romania,1,,40,1985,1,1
+RUS,Russia,1,,40,1985,1,1
+RWA,Rwanda,1,,25,2000,1,0
+SAU,Saudi Arabia,1,,40,1985,1,1
+SDN,Sudan,1,,25,2000,1,0
+SEN,Senegal,1,,25,2000,1,0
+SGP,Singapore,1,,40,1985,1,1
+SHN,Saint Helena,1,,24,2000,0,0
+SLB,Solomon Islands,1,,25,2000,1,0
+SLE,Sierra Leone,1,,25,2000,1,0
+SLV,El Salvador,1,,25,2000,1,0
+SOM,Somalia,1,,25,2000,1,0
+SPM,Saint Pierre and Miquelon,1,,24,2000,0,0
+SRB,Serbia,1,,35,1990,1,0
+SSD,South Sudan,1,,13,2012,0,0
+STP,Sao Tome and Principe,1,,24,2000,0,0
+SUR,Suriname,1,,25,2000,1,0
+SVK,Slovakia,1,,40,1985,1,1
+SVN,Slovenia,1,,35,1990,1,0
+SWE,Sweden,1,,40,1985,1,1
+SWZ,Eswatini,1,,25,2000,1,0
+SYC,Seychelles,1,,25,2000,1,0
+SYR,Syria,1,,25,2000,1,0
+TCA,Turks and Caicos Islands,1,,25,2000,1,0
+TCD,Chad,1,,25,2000,1,0
+TGO,Togo,1,,25,2000,1,0
+THA,Thailand,1,,40,1985,1,1
+TJK,Tajikistan,1,,25,2000,1,0
+TKM,Turkmenistan,1,,40,1985,1,1
+TLS,East Timor,1,,22,2003,0,0
+TON,Tonga,1,,25,2000,1,0
+TTO,Trinidad and Tobago,1,,40,1985,1,1
+TUN,Tunisia,1,,25,2000,1,0
+TUR,Turkey,1,,40,1985,1,1
+TUV,Tuvalu,1,,0,,0,0
+TWN,Taiwan,1,,40,1985,1,1
+TZA,Tanzania,1,,25,2000,1,0
+UGA,Uganda,1,,25,2000,1,0
+UKR,Ukraine,1,,38,1985,0,0
+URY,Uruguay,1,,25,2000,1,0
+USA,United States,1,,40,1985,1,1
+UZB,Uzbekistan,1,,40,1985,1,1
+VCT,Saint Vincent and the Grenadines,1,,25,2000,1,0
+VEN,Venezuela,1,,40,1985,1,1
+VGB,British Virgin Islands,1,,24,2000,0,0
+VIR,United States Virgin Islands,1,,24,2000,0,0
+VNM,Vietnam,1,,40,1985,1,1
+VUT,Vanuatu,1,,24,2000,0,0
+WSM,Samoa,1,,25,2000,1,0
+YEM,Yemen,1,,25,2000,1,0
+ZAF,South Africa,1,,40,1985,1,1
+ZMB,Zambia,1,,25,2000,1,0
+ZWE,Zimbabwe,1,,25,2000,1,0
+,ASEAN (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Africa,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Africa (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Africa (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Asia,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Asia (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Asia Pacific (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,CIS (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Czechoslovakia,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,EU (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,East Germany,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Europe,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Europe (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Europe (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,European Union (27),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,G20 (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,G7 (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,High-income countries,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Kosovo,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Latin America and Caribbean (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Low-income countries,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Lower-middle-income countries,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Middle East (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Middle East (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,North America,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,North America (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,North America (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,OECD (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,OECD (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,OPEC (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Oceania,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Oceania (Ember),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Serbia and Montenegro,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,South America,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,South and Central America (EI),0,iso_code vacío (agregado o entidad histórica),,,0,0
+,USSR,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Upper-middle-income countries,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,West Germany,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,World,0,iso_code vacío (agregado o entidad histórica),,,0,0
+,Yugoslavia,0,iso_code vacío (agregado o entidad histórica),,,0,0

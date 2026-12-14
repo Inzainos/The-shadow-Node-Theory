@@ -1,0 +1,176 @@
+{
+  "exploratorio": true,
+  "sha256_owid": "9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de",
+  "sha256_script": "5d8a04e676861c794bd3abea9bb1a14373902f8e662dcf2a86250ca54434050a",
+  "semilla": 20261210,
+  "lectura": {
+    "filas": 19494,
+    "fuera_rango": 8562,
+    "vacias": 3315,
+    "con_dato": 7617,
+    "valores_leidos": 6487,
+    "celdas_no_convertidas": 5,
+    "duplicadas": 0
+  },
+  "h2014_2019_principal": {
+    "poblacion": "h2014_2019_principal",
+    "n": 193,
+    "excluidas": 0,
+    "n_obs_sube": 97,
+    "n_obs_baja": 96,
+    "acc_b": 0.6839378238341969,
+    "acc_b_balanceada": 0.6839024914089347,
+    "acc_b_ponderada_X_base": 0.8829479774923479,
+    "base_i": 0.5025906735751295,
+    "base_ii": 0.7253886010362695,
+    "ic95_acc_b": [
+      0.616580310880829,
+      0.7461139896373057
+    ],
+    "ic95_dif_vs_i": [
+      0.08808290155440412,
+      0.2746113989637306
+    ],
+    "ic95_dif_vs_ii": [
+      -0.10362694300518138,
+      0.015544041450777257
+    ],
+    "nulo_ar1": {
+      "n": 193,
+      "acc_obs": 0.6839378238341969,
+      "acc_nulo_media": 0.3163290155440415,
+      "p": 0.0
+    },
+    "veredicto": "falsa",
+    "veredicto_regla": "falsa",
+    "excluidas_detalle": [],
+    "perfil": {
+      "ajuste": 2014,
+      "base": 2014,
+      "prueba": 2019,
+      "previo": 2009
+    }
+  },
+  "h2014_2019_panel_1985": {
+    "poblacion": "h2014_2019_panel_1985",
+    "n": 75,
+    "excluidas": 0,
+    "n_obs_sube": 34,
+    "n_obs_baja": 41,
+    "acc_b": 0.7333333333333333,
+    "acc_b_balanceada": 0.7360114777618364,
+    "acc_b_ponderada_X_base": 0.8835415789309585,
+    "base_i": 0.5466666666666666,
+    "base_ii": 0.72,
+    "ic95_acc_b": [
+      0.6266666666666667,
+      0.8266666666666667
+    ],
+    "ic95_dif_vs_i": [
+      0.026666666666666727,
+      0.3466666666666666
+    ],
+    "ic95_dif_vs_ii": [
+      -0.10666666666666669,
+      0.1333333333333333
+    ],
+    "nulo_ar1": {
+      "n": 75,
+      "acc_obs": 0.7333333333333333,
+      "acc_nulo_media": 0.34452000000000005,
+      "p": 0.0
+    },
+    "veredicto": "falsa",
+    "veredicto_regla": "falsa",
+    "excluidas_detalle": [],
+    "perfil": {
+      "ajuste": 2014,
+      "base": 2014,
+      "prueba": 2019,
+      "previo": 2009
+    }
+  },
+  "h2014_2024_principal": {
+    "poblacion": "h2014_2024_principal",
+    "n": 192,
+    "excluidas": 1,
+    "n_obs_sube": 78,
+    "n_obs_baja": 114,
+    "acc_b": 0.6927083333333334,
+    "acc_b_balanceada": 0.7007422402159245,
+    "acc_b_ponderada_X_base": 0.9022864484343976,
+    "base_i": 0.59375,
+    "base_ii": 0.7083333333333334,
+    "ic95_acc_b": [
+      0.625,
+      0.7552083333333334
+    ],
+    "ic95_dif_vs_i": [
+      -0.00013020833333321307,
+      0.19791666666666663
+    ],
+    "ic95_dif_vs_ii": [
+      -0.0625,
+      0.03125
+    ],
+    "nulo_ar1": {
+      "n": 192,
+      "acc_obs": 0.6927083333333334,
+      "acc_nulo_media": 0.29004166666666664,
+      "p": 0.0
+    },
+    "veredicto": "falsa",
+    "veredicto_regla": "falsa",
+    "excluidas_detalle": [
+      {
+        "iso_code": "LSO",
+        "motivo": "sin R > 0 en 2014 o 2024"
+      }
+    ],
+    "perfil": {
+      "ajuste": 2014,
+      "base": 2014,
+      "prueba": 2024,
+      "previo": 2004
+    }
+  },
+  "h2014_2024_panel_1985": {
+    "poblacion": "h2014_2024_panel_1985",
+    "n": 75,
+    "excluidas": 0,
+    "n_obs_sube": 27,
+    "n_obs_baja": 48,
+    "acc_b": 0.72,
+    "acc_b_balanceada": 0.7407407407407407,
+    "acc_b_ponderada_X_base": 0.8747676421779563,
+    "base_i": 0.64,
+    "base_ii": 0.7866666666666666,
+    "ic95_acc_b": [
+      0.6133333333333333,
+      0.8133333333333334
+    ],
+    "ic95_dif_vs_i": [
+      -0.07999999999999996,
+      0.24
+    ],
+    "ic95_dif_vs_ii": [
+      -0.16000000000000003,
+      0.026666666666666727
+    ],
+    "nulo_ar1": {
+      "n": 75,
+      "acc_obs": 0.72,
+      "acc_nulo_media": 0.30393333333333333,
+      "p": 0.0
+    },
+    "veredicto": "falsa",
+    "veredicto_regla": "falsa",
+    "excluidas_detalle": [],
+    "perfil": {
+      "ajuste": 2014,
+      "base": 2014,
+      "prueba": 2024,
+      "previo": 2004
+    }
+  }
+}

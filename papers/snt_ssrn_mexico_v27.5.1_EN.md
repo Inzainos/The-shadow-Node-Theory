@@ -17,3 +17,15 @@ Mexico fiscal data reinforces the descriptive SNT narrative of weak satellizatio
 
 ## References
 SNT v2.7.5.1, papers/marco_teorico.md v34, reconstruction_real/claims.yaml.
+
+---
+
+## Reproduction note (2026-12-14, appended without rewriting the text above)
+
+The figures in this note (62 fits, mean b = −0.049, median −0.074, 43/62 and 19/62, none with b ≥ 1, std 0.146) reproduce exactly from the versioned INEGI raw data with the reconstructed script `reconstruction_real/code/efipem_ajuste.py` ([`reconstruction_real/data/efipem/LEEME.md`](../reconstruction_real/data/efipem/LEEME.md)). The reproduction found three caveats the text does not state:
+
+1. **Double counting:** the recipe sums every INEGI breakdown level (Tema, Capítulo, Concepto, Partida), so each peso is counted several times.
+2. **Not 62 independent cases:** at the «Tema» level, total revenue equals total expenditure in all 1,147 state-years, so Ingresos and Egresos give the same series for each state. The current headline is **31 states (Mexico City excluded): 23 mild convergence / 8 mild satellization / 0 superlinear**. Under the corpus autocorrelation control, 20 to 26 of 31 are significant (AR(1) bound) and 24 of 31 with Newey-West.
+3. **Share note:** R = total / state includes the state itself in the total (R = 1 / the state's share) and excludes Mexico City.
+
+The 62-fit figures stand as a reproduction of what was published. See `README.md` and `CHANGELOG.md` (2.8.0).
