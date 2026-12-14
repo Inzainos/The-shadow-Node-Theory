@@ -13,7 +13,7 @@ El criterio de H3-BIS (preregistro §3) tiene tres salidas: **sostiene** (límit
 
 ## 2. El retro de H3-BIS ya cae en el segundo caso
 
-Del resultado retro (adenda 3), sin recalcular nada:
+Del resultado retro (adenda 3), sin recalcular nada. Cifras verificadas el 2026-12-14 contra `reconstruction_real/data/bis_finanzas/resultado_retro_2026-12-08_resultado.json` (SHA-256 `ba714d9c7e53cd3f92870504f2768fc3fe8e96d54d7eaa3f1ce9312800a9dcaa`), redondeadas a tres decimales; la mejor línea base es la mayor de (i) y (ii) en cada población:
 
 | Población | IC95 exactitud | Mejor línea base | ¿IC95 entero por debajo? |
 |---|---|---|---|
