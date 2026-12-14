@@ -363,8 +363,9 @@ def modo_probar(args):
         res["miembros_denominador"] = len(m)
         salida[etiqueta] = res
         bis.escribir_detalle("%s_detalle_%s.csv" % (args.salida, etiqueta), filas, ex)
-    salida["panel_principal"] = miembros("principal", disponible, lista)
-    salida["panel_1985"] = miembros("panel_1985", disponible, lista)
+    # Claves distintas de las de los análisis (en la corrida 1 «panel_1985» pisó su resultado; adenda 3).
+    salida["miembros_panel_principal"] = miembros("principal", disponible, lista)
+    salida["miembros_panel_1985"] = miembros("panel_1985", disponible, lista)
     with open(args.salida + "_resultado.json", "w", encoding="utf-8") as fh:
         json.dump(salida, fh, indent=2, ensure_ascii=False)
     log.info("veredicto de H3-E (análisis principal): %s", salida["principal"]["veredicto"])

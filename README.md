@@ -151,6 +151,7 @@ Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12
 | Polo sin fricción (E3, series crudas OWID) | 176 de 198 estimables significativos con la cota AR(1) conservadora | Robusto; describe un polo, no una ley general |
 | Disparadores abruptos codificados a ciegas (traslados de capital y ZEE de 1980) | 8 de 8, Wilcoxon unilateral p = 0.0039 (mínimo alcanzable con n = 8) | Respaldada, en una pregunta estrecha y con sesgo de supervivencia de la fuente |
 | El signo de `b` predice la dirección futura (H3-BIS retro) | 44.2 % de 206, por debajo de la mayoría (66.5 %) y de la persistencia (51.5 %) | No concluyente; Estado H3 y H3-BIS-P pendientes |
+| El signo de `b` predice la dirección futura (H3-E, generación eléctrica, panel 2000–2024) | 58.9 % de 192, por debajo de la mayoría (66.7 %) e igual que la persistencia (60.9 %) | No concluyente — por debajo de la línea base; H3-E-P pendiente (2027-06-30) |
 
 En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota contra el resto del sistema): ahí `b < 0` aparece por construcción cuando el total se ensancha y no se lee como «el nodo gana terreno». El marco v34 registra esta postura en su [nota de integración del 2026-12-14](papers/marco_teorico.md#nota-de-integración-2026-12-14--dominios-nuevos-y-postura-de-evidencia-release-280); ningún axioma cambia de etiqueta.
 
@@ -214,7 +215,8 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 | Finanzas — BIS (flujos entre países) | país o jurisdicción contraparte | H3-BIS retro corrida una vez: no concluyente (resultado arriba). H3-BIS-P pendiente de la publicación del BIS 2026-Q4 |
 | Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro: R-análogo de morosidad en 143 países (81 con `b < 0`, 58 con `0 ≤ b < 1`, 4 en la banda `b ≥ 1`). Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
 | Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1: 31 meses con `R(t)`, b = 0.8234 (R² = 0.9108) en la serie completa. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
-| Energía, Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Energía tiene un borrador de preregistro sin sellar; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
+| Energía (generación eléctrica, OWID) | país | Preregistro sellado el 2026-12-14. H3-E corrida una vez sobre el panel 2000–2024 (193 países): no concluyente — por debajo de la línea base (resultado arriba). H3-E-P pendiente (datos de 2026; fecha límite 2027-06-30). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) es exploratoria y pendiente del dato |
+| Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
 
 ## Zenodo y SSRN
 
@@ -271,9 +273,14 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
   congelado sobre 2000–2019, el signo acertó la dirección de ΔR 2019→2025 en
   44.2 % de 206 contrapartes, frente a
   66.5 % de la clase mayoritaria y
-  51.5 % de la persistencia (veredicto de la regla: no concluyente). Las pruebas
-  prospectivas (H3 de Estado y H3-BIS-P) siguen pendientes
-  ([adenda 3](reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md)).
+  51.5 % de la persistencia (veredicto de la regla: no concluyente). H3-E
+  (dominio Energía, preregistrado y corrido una vez, 2026-12-14): con `b`
+  congelado sobre 2000–2019, el signo acertó la dirección de R 2019→2024 en
+  58.9 % de 192 países, por debajo de la mayoría (66.7 %) e igual que la
+  persistencia (60.9 %): no concluyente — por debajo de la línea base
+  ([adenda 3 de Energía](reconstruction_real/preregistro/ADENDA3_ENERGIA_RESULTADO_2026-12-14.md)).
+  Las pruebas prospectivas (H3 de Estado, H3-BIS-P y H3-E-P) siguen pendientes
+  ([adenda 3 del BIS](reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md)).
 
 ## Fuentes, datos y auditorías
 

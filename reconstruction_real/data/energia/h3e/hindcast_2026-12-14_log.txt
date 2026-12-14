@@ -1,0 +1,9 @@
+2026-12-14 10:31:31,697 | INFO    | modo=hindcast script_sha256=5d8a04e676861c794bd3abea9bb1a14373902f8e662dcf2a86250ca54434050a semilla=20261210
+2026-12-14 10:31:31,706 | INFO    | OWID verificado: reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-14 10:31:31,905 | INFO    | lectura (max_anio_valores=2024): {'filas': 19494, 'fuera_rango': 8562, 'vacias': 3315, 'con_dato': 7617, 'valores_leidos': 6487, 'celdas_no_convertidas': 5, 'duplicadas': 0}
+2026-12-14 10:31:31,932 | INFO    | total_con_entradas: SSD sin b (n < 10)
+2026-12-14 10:31:32,253 | INFO    | h2014_2019_principal: n_pob=193 n_nulo=193 excluidas=0 sube/baja=97/96 acc_b=0.6839 balanceada=0.6839 ponderada_X_base=0.8829 base_i=0.5026 base_ii=0.7254 IC95=(0.616580310880829, 0.7461139896373057) p_AR1=0.0 -> falsa
+2026-12-14 10:31:32,507 | INFO    | h2014_2019_panel_1985: n_pob=75 n_nulo=75 excluidas=0 sube/baja=34/41 acc_b=0.7333 balanceada=0.7360 ponderada_X_base=0.8835 base_i=0.5467 base_ii=0.7200 IC95=(0.6266666666666667, 0.8266666666666667) p_AR1=0.0 -> falsa
+2026-12-14 10:31:32,532 | INFO    | total_con_entradas: SSD sin b (n < 10)
+2026-12-14 10:31:32,879 | INFO    | h2014_2024_principal: n_pob=192 n_nulo=192 excluidas=1 sube/baja=78/114 acc_b=0.6927 balanceada=0.7007 ponderada_X_base=0.9023 base_i=0.5938 base_ii=0.7083 IC95=(0.625, 0.7552083333333334) p_AR1=0.0 -> falsa
+2026-12-14 10:31:33,167 | INFO    | h2014_2024_panel_1985: n_pob=75 n_nulo=75 excluidas=0 sube/baja=27/48 acc_b=0.7200 balanceada=0.7407 ponderada_X_base=0.8748 base_i=0.6400 base_ii=0.7867 IC95=(0.6133333333333333, 0.8133333333333334) p_AR1=0.0 -> falsa

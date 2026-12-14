@@ -54,6 +54,9 @@ restaurada en la v30).
   por dominio ρ = −0.555, p = 0.252; nulo preregistrado ρ = −0.131, p = 0.39; polo E3 robusto), disparadores
   abruptos 8/8 (p = 0.0039), dominios nuevos sin anclaje de ningún axioma y lectura
   de `b` en R-análogo. Ninguna etiqueta cambia.
+  Misma fecha, más tarde: la nota incorpora H3-E (Energía; 58.9 % de 192 frente a
+  66.7 % de la mayoría, no concluyente — por debajo de la línea base) junto a
+  H3-BIS retro, y retira la frase «Energía no tiene análisis / borrador sin sellar».
 
 ## Auditoría de continuidad (junio 2026)
 

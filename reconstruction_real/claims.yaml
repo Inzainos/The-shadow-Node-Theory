@@ -341,6 +341,73 @@ claims:
     escala: 100
     decimales: 1
 
+  # --- H3-E (preregistro de Energía, adendas 0-3): el signo de b frente a las bases ---
+  - id: energia_panel_principal
+    readme: "con 193 países (Paraguay incluido)"
+    archivo: reconstruction_real/data/energia/h3e/estructura_2026-12-14_entidades.csv
+    expr: "int(df.panel_2000_2024.sum())"
+    esperado: 193
+
+  - id: energia_panel_1985
+    readme: "el panel 1985–2024, con 75 países"
+    archivo: reconstruction_real/data/energia/h3e/estructura_2026-12-14_entidades.csv
+    expr: "int(df.panel_1985_2024.sum())"
+    esperado: 75
+
+  - id: energia_h3e_n
+    readme: "58.9 % de 192"
+    archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv
+    expr: "int(pd.to_numeric(df.obs, errors='coerce').notna().sum())"
+    esperado: 192
+
+  - id: energia_h3e_acc_b
+    readme: "58.9 % de 192"
+    archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv
+    expr: "(np.sign(pd.to_numeric(df.b, errors='coerce')) == pd.to_numeric(df.obs, errors='coerce')).sum() / pd.to_numeric(df.obs, errors='coerce').notna().sum()"
+    esperado: 58.9
+    escala: 100
+    decimales: 1
+
+  - id: energia_h3e_mayoria
+    readme: "por debajo de la mayoría (66.7 %)"
+    archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv
+    expr: "np.maximum(pd.to_numeric(df.obs, errors='coerce').eq(1).sum(), pd.to_numeric(df.obs, errors='coerce').eq(-1).sum()) / pd.to_numeric(df.obs, errors='coerce').notna().sum()"
+    esperado: 66.7
+    escala: 100
+    decimales: 1
+
+  - id: energia_h3e_persistencia
+    readme: "persistencia (60.9 %)"
+    archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv
+    expr: "(np.sign(pd.to_numeric(df.R_base, errors='coerce') - pd.to_numeric(df.R_previo, errors='coerce')) == pd.to_numeric(df.obs, errors='coerce')).sum() / pd.to_numeric(df.obs, errors='coerce').notna().sum()"
+    esperado: 60.9
+    escala: 100
+    decimales: 1
+
+  - id: energia_h3e_panel_1985_acc
+    readme: "62.7 % de 75"
+    archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_panel_1985.csv
+    expr: "(np.sign(pd.to_numeric(df.b, errors='coerce')) == pd.to_numeric(df.obs, errors='coerce')).sum() / pd.to_numeric(df.obs, errors='coerce').notna().sum()"
+    esperado: 62.7
+    escala: 100
+    decimales: 1
+
+  - id: energia_h3e_total_acc
+    readme: "59.8 % de 194"
+    archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_total_con_entradas.csv
+    expr: "(np.sign(pd.to_numeric(df.b, errors='coerce')) == pd.to_numeric(df.obs, errors='coerce')).sum() / pd.to_numeric(df.obs, errors='coerce').notna().sum()"
+    esperado: 59.8
+    escala: 100
+    decimales: 1
+
+  - id: energia_h3e_sin_top5_acc
+    readme: "57.8 % de 187"
+    archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_sin_top5_2019.csv
+    expr: "(np.sign(pd.to_numeric(df.b, errors='coerce')) == pd.to_numeric(df.obs, errors='coerce')).sum() / pd.to_numeric(df.obs, errors='coerce').notna().sum()"
+    esperado: 57.8
+    escala: 100
+    decimales: 1
+
   # --- Postura de evidencia (auditoría de la teoría 2026-12-08) --------------
   - id: friccion_nulo_prereg_rho
     readme: "ρ = −0.131"

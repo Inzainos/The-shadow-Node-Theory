@@ -1,0 +1,8 @@
+2026-12-14 10:31:15,905 | INFO    | modo=probar script_sha256=5d8a04e676861c794bd3abea9bb1a14373902f8e662dcf2a86250ca54434050a semilla=20261210
+2026-12-14 10:31:15,912 | INFO    | OWID verificado: reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-14 10:31:16,065 | INFO    | lectura (max_anio_valores=2024): {'filas': 19494, 'fuera_rango': 8562, 'vacias': 3315, 'con_dato': 7617, 'valores_leidos': 6487, 'celdas_no_convertidas': 5, 'duplicadas': 0}
+2026-12-14 10:31:16,254 | INFO    | principal: n_pob=192 n_nulo=192 excluidas=1 sube/baja=64/128 acc_b=0.5885 balanceada=0.6094 ponderada_X_base=0.9002 base_i=0.6667 base_ii=0.6094 IC95=(0.5208333333333334, 0.65625) p_AR1=0.0 -> no concluyente — por debajo de la línea base
+2026-12-14 10:31:16,407 | INFO    | panel_1985: n_pob=75 n_nulo=75 excluidas=0 sube/baja=24/51 acc_b=0.6267 balanceada=0.6373 ponderada_X_base=0.8873 base_i=0.6800 base_ii=0.6533 IC95=(0.52, 0.7333333333333333) p_AR1=0.0 -> falsa
+2026-12-14 10:31:16,587 | INFO    | total_con_entradas: n_pob=194 n_nulo=194 excluidas=18 sube/baja=66/128 acc_b=0.5979 balanceada=0.6183 ponderada_X_base=0.9014 base_i=0.6598 base_ii=0.6031 IC95=(0.5309278350515464, 0.6701030927835051) p_AR1=0.0 -> falsa
+2026-12-14 10:31:16,766 | INFO    | sin_top5_2019: n_pob=187 n_nulo=187 excluidas=1 sube/baja=62/125 acc_b=0.5775 balanceada=0.5986 ponderada_X_base=0.7630 base_i=0.6684 base_ii=0.5989 IC95=(0.5080213903743316, 0.6470588235294118) p_AR1=0.0 -> no concluyente — por debajo de la línea base
+2026-12-14 10:31:16,769 | INFO    | veredicto de H3-E (análisis principal): no concluyente — por debajo de la línea base
