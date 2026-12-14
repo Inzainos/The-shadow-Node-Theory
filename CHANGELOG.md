@@ -6,7 +6,13 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
 Las fechas corresponden a la integración de cada versión en la rama `main`.
 
-## [2.8.0] — en preparación (2026-12-14; la fecha final es la del merge)
+## [No publicado]
+
+### Documentación
+
+- DOI de versión de 2.8.0 anotado tras su publicación en Zenodo: [10.5281/zenodo.23959201](https://doi.org/10.5281/zenodo.23959201) (versión 22 del concept DOI 10.5281/zenodo.19027089; título, versión, creador y licencia verificados contra la API de Zenodo el 2026-12-14). Va en la tabla de DOIs del README y en `identifiers` de `CITATION.cff` (paso 8 de `RELEASING.md`). La cabecera de la sección 2.8.0 lleva ya su fecha final. `MANIFIESTO_SHA256.txt` sigue siendo el de v2.8.0; se regenera en el próximo release.
+
+## [2.8.0] — 2026-12-14
 
 Release que integra los dominios nuevos y la postura de evidencia de la auditoría de la teoría, y corrige los metadatos de cita. **Las entradas fechadas del 2026-11-05 al 2026-12-10 de la sección [2.7.5] de abajo son posteriores a los tags `v2.7.5` y `v2.7.5.1` (ambos del 2026-11-04) y se publican por primera vez en 2.8.0.**
 

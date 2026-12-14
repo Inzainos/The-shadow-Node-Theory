@@ -83,7 +83,10 @@ keywords:
 identifiers:
   - type: doi
     value: "10.5281/zenodo.19027089"
-    description: "Concept DOI: all versions; resolves to the latest release. The version DOI of 2.8.0 is minted by Zenodo on publication"
+    description: "Concept DOI: all versions; resolves to the latest release"
+  - type: doi
+    value: "10.5281/zenodo.23959201"
+    description: "v2.8.0 (2026-12-14); includes MANIFIESTO_SHA256.txt of the tagged commit"
   - type: doi
     value: "10.5281/zenodo.23958082"
     description: "v2.7.5.1 (2026-11-04); the Zenodo record is titled v2.7.4 by mistake"
