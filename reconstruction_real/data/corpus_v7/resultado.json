@@ -1,0 +1,50 @@
+{
+  "protocolo": "docs/PROTOCOLO_CORPUS_V7_2026-12-14.md",
+  "estado": "EXPLORATORIO",
+  "casos": {
+    "v6": 721,
+    "v7": 3176
+  },
+  "dominios": {
+    "v6": 10,
+    "v7": 18
+  },
+  "series_no_reproducen_b": 1,
+  "finanzas_mundo": {
+    "paises_redescarga": 143,
+    "solo_publicados": [],
+    "solo_redescarga": [],
+    "b_distinto": [],
+    "n_comparables": 143,
+    "bandas_redescarga": [
+      81,
+      58,
+      4
+    ],
+    "n_distinto": 0,
+    "reproduce": true,
+    "lastupdated_wb": "2026-11-11"
+  },
+  "loo": {
+    "v6": {
+      "version": "v6",
+      "casos": 721,
+      "evaluables": 719,
+      "dominios_evaluables": 8,
+      "exactitud": 0.5340751043115438,
+      "clase_mayoritaria": "B",
+      "exactitud_mayoritaria": 0.6203059805285118,
+      "exactitud_balanceada": 0.6069442048982407
+    },
+    "v7": {
+      "version": "v7",
+      "casos": 2970,
+      "evaluables": 2968,
+      "dominios_evaluables": 15,
+      "exactitud": 0.3618598382749326,
+      "clase_mayoritaria": "A2",
+      "exactitud_mayoritaria": 0.5741239892183289,
+      "exactitud_balanceada": 0.505845824808193
+    }
+  }
+}
