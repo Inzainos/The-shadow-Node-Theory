@@ -5,3 +5,4 @@ reconstruction_real/data/bis_finanzas/*.csv -text
 reconstruction_real/data/finanzas_mundo/*.json -text
 # Bytes registrados por SHA-256 en el preregistro de Energía (no normalizar)
 reconstruction_real/data/energia/*.csv -text
+reconstruction_real/data/energia/h3e/*.csv -text

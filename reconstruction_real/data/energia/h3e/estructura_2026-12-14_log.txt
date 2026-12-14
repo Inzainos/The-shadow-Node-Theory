@@ -1,0 +1,8 @@
+2026-12-14 10:29:19,977 | INFO    | modo=estructura script_sha256=af2bbb973ed0342d9f604cb3ef04f29b9dde5459e39d142795d4af81eb27c318 semilla=20261210
+2026-12-14 10:29:19,983 | INFO    | OWID verificado: reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-14 10:29:20,141 | INFO    | lectura (max_anio_valores=None): {'filas': 19494, 'fuera_rango': 8562, 'vacias': 3315, 'con_dato': 7617, 'valores_leidos': 0, 'celdas_no_convertidas': 6492, 'duplicadas': 0}
+2026-12-14 10:29:20,143 | INFO    | columnas del archivo: 130; usadas: country, iso_code, year, electricity_generation_twh
+2026-12-14 10:29:20,143 | INFO    | entidades con código: 220 (países ISO3: 220); etiquetas sin código: 40
+2026-12-14 10:29:20,143 | INFO    | países con celda no vacía por año: {1980: 1, 1981: 1, 1982: 1, 1983: 1, 1984: 1, 1985: 76, 1986: 76, 1987: 76, 1988: 76, 1989: 76, 1990: 81, 1991: 81, 1992: 81, 1993: 81, 1994: 81, 1995: 81, 1996: 81, 1997: 81, 1998: 81, 1999: 81, 2000: 211, 2001: 211, 2002: 211, 2003: 212, 2004: 212, 2005: 213, 2006: 213, 2007: 213, 2008: 213, 2009: 213, 2010: 212, 2011: 212, 2012: 213, 2013: 213, 2014: 213, 2015: 213, 2016: 213, 2017: 213, 2018: 213, 2019: 213, 2020: 213, 2021: 213, 2022: 213, 2023: 212, 2024: 196}
+2026-12-14 10:29:20,143 | INFO    | panel 2000-2024: 193 países; panel 1985-2024: 75 países
+2026-12-14 10:29:20,143 | INFO    | entidades -> reconstruction_real/data/energia/h3e/estructura_2026-12-14_entidades.csv sha256=2dd509ddd2360ea97656ad7f23698417fd7a53edd38752e916d0a5ea58e998e6
