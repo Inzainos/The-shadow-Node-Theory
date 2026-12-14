@@ -50,8 +50,8 @@ restaurada en la v30).
   Node Theory v2.5.2» (vigente al integrar la v34) y ahora dice release 2.8.0, con
   nota de la corrección; se reemplazó en la misma línea, así que las líneas 1–178
   conservan su numeración. Nueva sección «Nota de integración 2026-12-14», aditiva:
-  fricción → b en cuatro niveles (por caso ρ = −0.68; por dominio ρ = −0.556,
-  p = 0.25; nulo preregistrado ρ = −0.131, p = 0.39; polo E3 robusto), disparadores
+  fricción → b en cuatro niveles (por caso ρ = −0.678, n = 714, y −0.116 sin E3;
+  por dominio ρ = −0.555, p = 0.252; nulo preregistrado ρ = −0.131, p = 0.39; polo E3 robusto), disparadores
   abruptos 8/8 (p = 0.0039), dominios nuevos sin anclaje de ningún axioma y lectura
   de `b` en R-análogo. Ninguna etiqueta cambia.
 

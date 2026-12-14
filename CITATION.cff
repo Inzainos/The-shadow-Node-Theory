@@ -21,10 +21,11 @@ abstract: >
   the Energy pre-registration is an unsealed draft. The figures cited for
   these domains are checked against versioned CSV files in continuous
   integration. The published arithmetic replicates; the inference does not
-  always. The friction finding keeps its direction per case (rho = -0.68,
-  n = 714) but is not significant at the domain level (rho = -0.556,
-  p = 0.25) and is not supported by a pre-registered test with new non-COVID
-  domains (rho = -0.131, p = 0.39); the friction-free (epidemic) pole is
+  always. The friction finding keeps its direction per case (rho = -0.678,
+  n = 714; -0.116 without the epidemic domain, n = 480) but is not
+  significant at the domain level (rho = -0.555, p = 0.25) and is not
+  supported by a pre-registered test with new non-COVID domains
+  (rho = -0.131, p = 0.39); the friction-free (epidemic) pole is
   robust to autocorrelation when rebuilt from raw OWID series. Domain B
   (country pairs) reproduces byte for byte from the Maddison Project
   Database 2020 but does not measure hub-node coupling. A pre-registered test

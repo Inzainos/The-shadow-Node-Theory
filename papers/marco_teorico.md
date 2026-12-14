@@ -237,8 +237,9 @@ Esta versión adopta que ciertas posiciones del morphospace permanecen como huec
 
 | Nivel | Resultado | Lectura |
 |---|---|---|
-| Por caso (n = 714) | ρ = −0.68 | Descriptivo del agrupamiento por dominio; las filas no son observaciones independientes |
-| Por dominio | ρ = −0.556, p = 0.25 | No concluyente |
+| Por caso (n = 714: los 721 sin D ni F) | ρ = −0.678 | Descriptivo del agrupamiento por dominio; las filas no son observaciones independientes |
+| Por caso sin E3 (n = 480) | ρ = −0.116 | La correlación por caso depende casi entera del polo E3 |
+| Por dominio (6: A, B, C, E1, E2, E3) | ρ = −0.555, p = 0.252 | No concluyente |
 | Nulo preregistrado con dominios nuevos sin COVID (7 dominios) | ρ = −0.131, permutación exacta p = 0.39 | No respaldada |
 | Polo sin fricción (E3, series crudas de OWID) | Robusto a la autocorrelación | Se describe; no rescata una ley general fricción → b |
 

@@ -144,8 +144,9 @@ Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12
 
 | Pregunta | Resultado | Lectura |
 |---|---|---|
-| Fricción `φ` → `b`, por caso (n = 714) | ρ = −0.68 | Descriptivo del agrupamiento por dominio; las filas no son observaciones independientes |
-| Fricción `φ` → `b`, por dominio | ρ = −0.556, p = 0.25 | No concluyente ([historia](docs/HISTORIA.md)) |
+| Fricción `φ` → `b`, por caso (n = 714: los 721 sin D ni F) | ρ = −0.678 | Descriptivo del agrupamiento por dominio; las filas no son observaciones independientes |
+| Lo mismo sin E3 (n = 480) | ρ = −0.116 | Casi toda la correlación por caso la aporta el polo E3 |
+| Fricción `φ` → `b`, por dominio (6 dominios: A, B, C, E1, E2, E3) | ρ = −0.555, p = 0.25 | No concluyente ([historia](docs/HISTORIA.md)) |
 | Fricción `φ` → `b`, nulo preregistrado con 7 dominios nuevos sin COVID | ρ = −0.131, permutación exacta p = 0.39 | No respaldada ([preregistro](reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md)) |
 | Polo sin fricción (E3, series crudas OWID) | 176 de 198 estimables significativos con la cota AR(1) conservadora | Robusto; describe un polo, no una ley general |
 | Disparadores abruptos codificados a ciegas (traslados de capital y ZEE de 1980) | 8 de 8, Wilcoxon unilateral p = 0.0039 (mínimo alcanzable con n = 8) | Respaldada, en una pregunta estrecha y con sesgo de supervivencia de la fuente |

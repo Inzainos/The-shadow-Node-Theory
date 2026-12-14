@@ -501,3 +501,32 @@ claims:
     expr: "np.corrcoef(np.log((df.dropna(subset=['R_t']).fecha.str.slice(0, 4).astype('int64') - 2024) * 12 + df.dropna(subset=['R_t']).fecha.str.slice(5, 7).astype('int64') - 1), np.log(df.R_t.dropna()))[0, 1] ** 2"
     esperado: 0.9108
     decimales: 4
+
+  # --- Fricción → b en el corpus (receta: 721 sin D ni F; revisión 2026-12-14)
+  # Mapa de fricción del corpus: A 2, B 3, C 3, E1 0, E2 3, E3 0 (D y F fuera).
+  - id: friccion_rho_caso
+    readme: "ρ = −0.678"
+    archivo: reconstruction_real/data/snt_corpus_REAL_v6.csv
+    expr: "df[~df.dominio.isin(['D', 'F1', 'F2', 'F3'])].assign(f=df.dominio.map({'A': 2, 'B': 3, 'C': 3, 'E1': 0, 'E2': 3, 'E3': 0}))[['f', 'b']].corr(method='spearman').iloc[0, 1]"
+    esperado: -0.678
+    decimales: 3
+
+  - id: friccion_rho_dominio
+    readme: "ρ = −0.555"
+    archivo: reconstruction_real/data/snt_corpus_REAL_v6.csv
+    expr: "df[~df.dominio.isin(['D', 'F1', 'F2', 'F3'])].assign(f=df.dominio.map({'A': 2, 'B': 3, 'C': 3, 'E1': 0, 'E2': 3, 'E3': 0})).groupby('dominio')[['f', 'b']].mean().corr(method='spearman').iloc[0, 1]"
+    esperado: -0.555
+    decimales: 3
+
+  - id: friccion_rho_caso_sin_e3
+    readme: "ρ = −0.116"
+    archivo: reconstruction_real/data/snt_corpus_REAL_v6.csv
+    expr: "df[~df.dominio.isin(['D', 'F1', 'F2', 'F3', 'E3'])].assign(f=df.dominio.map({'A': 2, 'B': 3, 'C': 3, 'E1': 0, 'E2': 3}))[['f', 'b']].corr(method='spearman').iloc[0, 1]"
+    esperado: -0.116
+    decimales: 3
+
+  - id: friccion_n_caso
+    readme: "n = 714: los 721 sin D ni F"
+    archivo: reconstruction_real/data/snt_corpus_REAL_v6.csv
+    expr: "(~df.dominio.isin(['D', 'F1', 'F2', 'F3'])).sum()"
+    esperado: 714
