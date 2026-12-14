@@ -151,7 +151,7 @@ Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12
 | Polo sin fricción (E3, series crudas OWID) | 176 de 198 estimables significativos con la cota AR(1) conservadora | Robusto; describe un polo, no una ley general |
 | Disparadores abruptos codificados a ciegas (traslados de capital y ZEE de 1980) | 8 de 8, Wilcoxon unilateral p = 0.0039 (mínimo alcanzable con n = 8) | Respaldada, en una pregunta estrecha y con sesgo de supervivencia de la fuente |
 | El signo de `b` predice la dirección futura (H3-BIS retro) | 44.2 % de 206, por debajo de la mayoría (66.5 %) y de la persistencia (51.5 %) | No concluyente; Estado H3 y H3-BIS-P pendientes |
-| El signo de `b` predice la dirección futura (H3-E, generación eléctrica, panel 2000–2024) | 58.9 % de 192, por debajo de la mayoría (66.7 %) e igual que la persistencia (60.9 %) | No concluyente — por debajo de la línea base; H3-E-P pendiente (2027-06-30) |
+| El signo de `b` predice la dirección futura (H3-E, generación eléctrica, 192 países, panel 2000–2024) | 58.9 % de 192; mayoría 66.7 %; persistencia (60.9 %) | **H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6)**. H3-E-P pendiente (2027-06-30) |
 
 En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota contra el resto del sistema): ahí `b < 0` aparece por construcción cuando el total se ensancha y no se lee como «el nodo gana terreno». El marco v34 registra esta postura en su [nota de integración del 2026-12-14](papers/marco_teorico.md#nota-de-integración-2026-12-14--dominios-nuevos-y-postura-de-evidencia-release-280); ningún axioma cambia de etiqueta.
 
@@ -215,7 +215,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 | Finanzas — BIS (flujos entre países) | país o jurisdicción contraparte | H3-BIS retro corrida una vez: no concluyente (resultado arriba). H3-BIS-P pendiente de la publicación del BIS 2026-Q4 |
 | Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro: R-análogo de morosidad en 143 países (81 con `b < 0`, 58 con `0 ≤ b < 1`, 4 en la banda `b ≥ 1`). Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
 | Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1: 31 meses con `R(t)`, b = 0.8234 (R² = 0.9108) en la serie completa. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
-| Energía (generación eléctrica, OWID) | país | Preregistro sellado el 2026-12-14. H3-E corrida una vez sobre el panel 2000–2024 (193 países): no concluyente — por debajo de la línea base (resultado arriba). H3-E-P pendiente (datos de 2026; fecha límite 2027-06-30). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) es exploratoria y pendiente del dato |
+| Energía (generación eléctrica, OWID) | país | Preregistro sellado el 2026-12-14. H3-E corrida una vez sobre el panel 2000–2024 (193 países): H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6). H3-E-P pendiente (datos de 2026; fecha límite 2027-06-30). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) es exploratoria y pendiente del dato |
 | Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
 
 ## Zenodo y SSRN
@@ -273,11 +273,11 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
   congelado sobre 2000–2019, el signo acertó la dirección de ΔR 2019→2025 en
   44.2 % de 206 contrapartes, frente a
   66.5 % de la clase mayoritaria y
-  51.5 % de la persistencia (veredicto de la regla: no concluyente). H3-E
-  (dominio Energía, preregistrado y corrido una vez, 2026-12-14): con `b`
-  congelado sobre 2000–2019, el signo acertó la dirección de R 2019→2024 en
-  58.9 % de 192 países, por debajo de la mayoría (66.7 %) e igual que la
-  persistencia (60.9 %): no concluyente — por debajo de la línea base
+  51.5 % de la persistencia (veredicto de la regla: no concluyente).
+  **H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6)**:
+  con `b` congelado sobre 2000–2019 (dominio Energía, preregistrado y corrido
+  una vez, 2026-12-14), el signo acertó la dirección de R 2019→2024 en
+  58.9 % de 192 países, y la persistencia acierta el 60.9 %
   ([adenda 3 de Energía](reconstruction_real/preregistro/ADENDA3_ENERGIA_RESULTADO_2026-12-14.md)).
   Las pruebas prospectivas (H3 de Estado, H3-BIS-P y H3-E-P) siguen pendientes
   ([adenda 3 del BIS](reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md)).
@@ -392,12 +392,12 @@ Figura: `figures/campo_phi.png`
 5-Event Wall: afirmación de trabajo, no umbral demostrado. La medición con la población honesta de HackerEarth muestra un gradiente suave, sin acantilado en 5 (ver la salvedad en «Hallazgos integrados»).
 
 **Dataset EFIPEM 1989-2025 (Fuente: INEGI, Estadística de Finanzas Públicas Estatales y Municipales)**
-R = total de los 31 gobiernos estatales / estado (hub/nodo), para Ingresos y Egresos; descriptivo, sin preregistro. Reproducible desde el repo: crudo de INEGI, script y salidas en [`reconstruction_real/data/efipem/`](reconstruction_real/data/efipem/LEEME.md) (`efipem_ajuste.py`).
-- Receta original (las cifras citadas desde 2026-11): 62 ajustes, media b = −0.049, mediana −0.074; b < 0: 43 casos, 0 ≤ b < 1: 19, b ≥ 1: 0. Ingresos media −0.054, Egresos media −0.045.
-- **Corrección declarada:** la receta original suma todos los niveles de desglose de INEGI (Tema, Capítulo, Concepto, Partida), así que cuenta cada peso varias veces. Con solo el nivel «Tema» (el total de cada estado): media −0.063, mediana −0.094; 46 / 16 / 0 en las mismas bandas. Pero en ese nivel el total de ingresos es igual al de egresos en los 1 147 entidad-años, así que esos 62 ajustes son 31 series distintas duplicadas: 23 / 8 / 0 de 31.
-- **Control de autocorrelación** (el del corpus): receta original, ρ mediana 0.483 y n_eff mediano 12.91; significativos 49 de 62 sin corregir, 35 a 46 con la cota AR(1) y 44 con Newey-West. Solo «Tema»: 54 de 62 sin corregir, 40 a 52 con la cota AR(1) y 48 con Newey-West (la mitad en series distintas: 27 de 31, 20 a 26 y 24).
+**31 estados (sin la Ciudad de México): 23 convergencia leve / 8 satelización leve / 0 superlineal; con control de autocorrelación, 20 a 26 de 31 significativos (cota AR(1)) y 24 de 31 con Newey-West.**
+R = total de los 31 gobiernos estatales / estado (hub/nodo), una serie por estado (el total de ingresos es igual al de egresos en los 1 147 entidad-años, así que Ingresos y Egresos dan la misma serie); bandas: convergencia leve −1 < b < 0, satelización leve 0 ≤ b < 1, superlineal b ≥ 1; b va de −0.361 a 0.370, media −0.063, mediana −0.094; 27 de 31 significativos sin corregir. Descriptivo sobre años ya vistos, sin preregistro. Reproducible desde el repo: crudo de INEGI, script y salidas en [`reconstruction_real/data/efipem/`](reconstruction_real/data/efipem/LEEME.md) (`efipem_ajuste.py`).
 - **Nota de cuota (auditoría 2026-12-08, fila 26):** el total incluye al propio estado (R = 1 / cuota del estado) y no incluye a la Ciudad de México.
-- Lectura: convergencia fiscal relativa dominante (b < 0 en la mayoría, en ambas recetas), sin superlinealidad ni ACO calificable. Es descriptivo sobre años ya vistos.
+- **Reproducción de lo publicado (cifras de 62, desde 2026-11):** la receta original suma todos los niveles de desglose de INEGI (Tema, Capítulo, Concepto, Partida), así que cuenta cada peso varias veces, y trata Ingresos y Egresos como 62 ajustes. Reproduce exactamente: 62 ajustes, media b = −0.049, mediana −0.074; b < 0: 43 casos, 0 ≤ b < 1: 19, b ≥ 1: 0. Ingresos media −0.054, Egresos media −0.045. Control de autocorrelación (el del corpus): ρ mediana 0.483 y n_eff mediano 12.91; significativos 49 de 62 sin corregir, 35 a 46 con la cota AR(1) y 44 con Newey-West.
+- Con solo el nivel «Tema» y contando las dos series duplicadas: media −0.063, mediana −0.094; 46 / 16 / 0 en las mismas bandas; 54 de 62 sin corregir, 40 a 52 con la cota AR(1) y 48 con Newey-West. Son las mismas 31 series del titular, contadas dos veces.
+- Lectura: convergencia fiscal relativa dominante (b < 0 en la mayoría), sin superlinealidad ni ACO calificable.
 
 ### Módulo 1 – ACO-A
 

@@ -250,15 +250,13 @@ Estos dominios se aplicaron después de cerrar el corpus. **No suman a los 721 c
 
 - Preregistro sellado el 2026-12-14 ([`PREREGISTRO_ENERGIA_2026-12-14.md`](../reconstruction_real/preregistro/PREREGISTRO_ENERGIA_2026-12-14.md)) con sus adendas 0–3. Dato: `electricity_generation_twh` de la compilación OWID (CC BY 4.0), versionado en [`reconstruction_real/data/energia/`](../reconstruction_real/data/energia/) con su SHA-256. `R_c(t)` = generación del país / generación del resto del panel (R-análogo).
 - **Panel (adenda 0):** el panel sellado (1980–2024) tenía 1 país, porque la variable solo tiene dato desde 1985 o 2000. El principal pasó a ser el panel 2000–2024, con 193 países (Paraguay incluido) y ajuste 2000–2019. La sensibilidad es el panel 1985–2024, con 75 países. Ambos se fijaron solo con la disponibilidad de celdas.
-- **Resultado (corrida única, [adenda 3](../reconstruction_real/preregistro/ADENDA3_ENERGIA_RESULTADO_2026-12-14.md)): no concluyente — por debajo de la línea base.**
-  - El signo de `b` congelado acertó la dirección de R 2019→2024 en el 58.9 % de 192 países (IC95 52.1–65.6 %).
-  - La clase mayoritaria acierta el 66.7 % («R baja»), y la persistencia el 60.9 %.
+- **Resultado (corrida única, [adenda 3](../reconstruction_real/preregistro/ADENDA3_ENERGIA_RESULTADO_2026-12-14.md)): H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6).** Veredicto de la regla: no concluyente — por debajo de la línea base.
+  - El signo de `b` congelado acertó la dirección de R 2019→2024 en el 58.9 % de 192 países; la clase mayoritaria («R baja») acierta el 66.7 % y la persistencia el 60.9 %.
   - Sí supera al nulo AR(1), con p < 0.0005, pero ese nulo revierte a la media.
-  - Sensibilidades: panel 1985, 62.7 % de 75 (falsa: el IC95 incluye la mayoría, 68.0 %); total con entradas, 59.8 % de 194 (falsa); sin el top-5 de 2019, 57.8 % de 187 (por debajo de la línea base).
-  - Ponderado por la generación de 2019, el acierto sube a 0.90: acierta en los grandes generadores, pero no decide.
+  - Sensibilidades (no deciden): panel 1985, 62.7 % de 75 (falsa: el IC95 incluye la mayoría, 68.0 %); total con entradas, 59.8 % de 194 (falsa); sin el top-5 de 2019, 57.8 % de 187 (por debajo de la línea base). La ponderada por generación de 2019 está en la adenda 3.
   - El hindcast exploratorio (b hasta 2014) acierta entre 68 % y 73 %, sin separarse de la persistencia.
 - **Incidente declarado:** en la corrida 1 una clave del JSON pisó el bloque de resultados del panel 1985. Se corrigió el nombre de la clave y la corrida 2 reprodujo byte a byte los CSV de detalle (adenda 3 §3).
-- **Pendiente:** H3-E-P (b de 2000–2025 congelados antes de los datos de 2026; fecha límite 2027-06-30). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) sigue exploratoria y PENDIENTE DEL DATO.
+- **Pendiente:** H3-E-P (b de 2000–2025 congelados y archivados en Zenodo antes de que OWID o Ember publiquen los datos de 2026; fecha límite 2027-06-30). El sellado, las adendas y la corrida de H3-E ocurrieron el mismo día en commits locales: su orden se acredita solo con la historia de git (adenda 3 §5). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) sigue exploratoria y PENDIENTE DEL DATO.
 
 ### Medios y Salud (y el inventario de Energía)
 

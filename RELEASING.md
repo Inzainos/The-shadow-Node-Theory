@@ -15,7 +15,7 @@ impide.
    `README.md` (`# Shadow Node Theory (SNT) · vX.Y.Z …`). La prueba
    `test_release_metadatos.py` falla en cualquier PR si no coinciden.
 2. **CHANGELOG** con la sección de la versión y su fecha real.
-3. **Rebase sobre `main`** y, como **último commit** de la rama:
+3. **Poner la rama al día con `main`** y, como **último commit** de la rama:
 
    ```bash
    python code/manifiesto_release.py --generar   # escribe MANIFIESTO_SHA256.txt de HEAD
@@ -27,9 +27,19 @@ impide.
    el commit del manifiesto solo agrega ese archivo, así que el árbol del
    commit final queda cubierto entero (salvo el propio manifiesto).
    Si después cambia cualquier archivo, hay que regenerarlo.
-4. **Merge** del PR (con la rama al día con `main`, para que el árbol fusionado
-   sea idéntico al verificado).
-5. **Tag sobre el commit ya fusionado** en `main`:
+   Si la rama contiene preregistros o adendas, se pone al día **fusionando
+   `main` en la rama** (`git merge main`), nunca con rebase: el rebase cambia los
+   hashes de los commits que las adendas citan (sello, congelamiento, corrida).
+4. **Merge** del PR, con la rama al día con `main`, para que el árbol fusionado
+   sea idéntico al verificado. **Los PR que contienen preregistros, adendas o
+   corridas confirmatorias se fusionan con merge commit, no con squash**: el
+   squash junta sello, congelamiento y corrida en un solo commit y borra de
+   `main` el orden sello → corrida, que es lo único que lo acredita cuando no hubo
+   sello externo previo (ver `reconstruction_real/preregistro/`
+   `ADENDA3_ENERGIA_RESULTADO_2026-12-14.md` §5). Con la rama al día, el árbol del
+   merge commit es idéntico al del último commit de la rama y el manifiesto sigue
+   valiendo.
+5. **Tag sobre el commit ya fusionado** en `main` (el merge commit):
    `git tag -a vX.Y.Z <commit-de-main> -m "vX.Y.Z"` y `git push origin vX.Y.Z`.
 6. **Esperar la CI del tag.** El paso «Release gate» corre
    `manifiesto_release.py --verificar`: falla si el tag no coincide con la

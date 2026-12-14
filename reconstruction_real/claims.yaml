@@ -369,7 +369,7 @@ claims:
     decimales: 1
 
   - id: energia_h3e_mayoria
-    readme: "por debajo de la mayoría (66.7 %)"
+    readme: "58.9 % vs 66.7 %, IC95 52.1–65.6"
     archivo: reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv
     expr: "np.maximum(pd.to_numeric(df.obs, errors='coerce').eq(1).sum(), pd.to_numeric(df.obs, errors='coerce').eq(-1).sum()) / pd.to_numeric(df.obs, errors='coerce').notna().sum()"
     esperado: 66.7
@@ -494,13 +494,13 @@ claims:
     esperado: 0
 
   - id: efipem_tema_series_distintas
-    readme: "23 / 8 / 0 de 31"
+    readme: "23 convergencia leve / 8 satelización leve / 0 superlineal"
     archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
     expr: "int(df.b.round(12).nunique())"
     esperado: 31
 
   - id: efipem_tema_neg_31
-    readme: "23 / 8 / 0 de 31"
+    readme: "23 convergencia leve / 8 satelización leve / 0 superlineal"
     archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
     expr: "int(df[df.TEMA.eq('Ingresos')].b.lt(0).sum())"
     esperado: 23
@@ -566,6 +566,56 @@ claims:
     archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
     expr: "int(df.sig_newey_west.sum())"
     esperado: 48
+
+  - id: efipem_31_sat_leve
+    readme: "23 convergencia leve / 8 satelización leve / 0 superlineal"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "int((df[df.TEMA.eq('Ingresos')].b.ge(0) & df[df.TEMA.eq('Ingresos')].b.lt(1)).sum())"
+    esperado: 8
+
+  - id: efipem_31_superlineal
+    readme: "23 convergencia leve / 8 satelización leve / 0 superlineal"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "int(df[df.TEMA.eq('Ingresos')].b.ge(1).sum())"
+    esperado: 0
+
+  - id: efipem_31_b_min
+    readme: "b va de −0.361 a 0.370"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "df[df.TEMA.eq('Ingresos')].b.min()"
+    esperado: -0.361
+    decimales: 3
+
+  - id: efipem_31_b_max
+    readme: "b va de −0.361 a 0.370"
+    archivo: reconstruction_real/data/efipem/efipem_snt_fit_solo_tema.csv
+    expr: "df[df.TEMA.eq('Ingresos')].b.max()"
+    esperado: 0.37
+    decimales: 3
+
+  - id: efipem_31_nominal
+    readme: "27 de 31 significativos sin corregir"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df[df.TEMA.eq('Ingresos')].sig_nominal.sum())"
+    esperado: 27
+
+  - id: efipem_31_ar1_inf
+    readme: "20 a 26 de 31 significativos (cota AR(1))"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df[df.TEMA.eq('Ingresos')].sig_ar1.sum())"
+    esperado: 20
+
+  - id: efipem_31_ar1_sup
+    readme: "20 a 26 de 31 significativos (cota AR(1))"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df[df.TEMA.eq('Ingresos')].sig_ar1_solo_gl.sum())"
+    esperado: 26
+
+  - id: efipem_31_nw
+    readme: "24 de 31 con Newey-West"
+    archivo: reconstruction_real/data/efipem/efipem_autocorrelacion_solo_tema.csv
+    expr: "int(df[df.TEMA.eq('Ingresos')].sig_newey_west.sum())"
+    esperado: 24
 
   # --- Postura de evidencia (auditoría de la teoría 2026-12-08) --------------
   - id: friccion_nulo_prereg_rho
