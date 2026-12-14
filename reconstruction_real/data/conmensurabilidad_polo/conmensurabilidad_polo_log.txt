@@ -1,0 +1,83 @@
+2026-12-14 17:52:13,228 | INFO    | ==============================================================================
+2026-12-14 17:52:13,228 | INFO    | CONMENSURABILIDAD DEL POLO (EXPLORATORIO) — docs/PROTOCOLO_CONMENSURABILIDAD_POLO_2026-12-14.md
+2026-12-14 17:52:13,230 | INFO    | insumo covid        data/owid_covid_casos_totales.csv.gz sha256=21869b75d0e466f3e4a7d1bfc370fa1705e64e51bfb8739d561efaaa62e1473d
+2026-12-14 17:52:13,230 | INFO    | insumo mpox         data/owid_mpox_casos_totales.csv.gz sha256=bc7d9ca5476448d62fd201e07a2af5e7519cda227730e38c0c0f2bd41b3c41c0
+2026-12-14 17:52:13,230 | INFO    | insumo e3           reconstruction_real/data/dominio_E3_series_crudas.csv sha256=d3d1100c55d57b44810871c4461efeae70a338bf8e6c8401233db70b7c806177
+2026-12-14 17:52:13,230 | INFO    | insumo sep27        reconstruction_real/data/friccion_dominios_nuevos_casos.csv sha256=a6577637b9e9187ee286c64d0dcf1eace817f3065ad443170c53c2a91cdccedf
+2026-12-14 17:52:13,236 | INFO    | insumo owid_energy  reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-14 17:52:13,236 | INFO    | insumo energia_b    reconstruction_real/data/energia/h3e/congelar_2026-12-14_b_congelados.csv sha256=5e9667e98dc2672919184e1cdb8f1b22c3f2d367713983c56a55e4547aedcab6
+2026-12-14 17:52:13,236 | INFO    | insumo energia_det  reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv sha256=cf55a8841bd870e95178b53fb36bd65cda86fcf771099abd347e6ad00f081338
+2026-12-14 17:52:13,239 | INFO    | insumo efipem_zip   reconstruction_real/data/efipem/efipem_estatal_anual_1989_2025.zip sha256=c1d00984c1eb244805f2f3af20be291c90a4076ca3bd5f4302b96ab4e61a4cac
+2026-12-14 17:52:13,239 | INFO    | insumo finanzas     reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv sha256=7b8d843d0ba96b215b1f0e626cb81f66f9b516428bbb8fdf4eb26879f897e18b
+2026-12-14 17:52:13,239 | INFO    | insumo wb_npl       reconstruction_real/data/corpus_v7/wb_FB.AST.NPER.ZS_2010_2024_2026-12-14.json.gz sha256=13451cb8bc22d843060c98f681d3756ef8172969649dd857edf2272b9eac7c23
+2026-12-14 17:52:13,239 | INFO    | insumo wb_paises    reconstruction_real/data/corpus_v7/wb_paises_2026-12-14.json.gz sha256=44ac615da80ab54c5b0bbbba5bf9a5320cfc472bcf318fcfcb4c0510cac1cba7
+2026-12-14 17:52:13,240 | INFO    | insumo maddison     data/maddison_mpd2020.csv sha256=1c0b15ae4b78d54134d3c781e361784ee06c8519762ca6ceb45ef65fc31d54c0
+2026-12-14 17:52:13,240 | INFO    | insumo b_pares      reconstruction_real/data/dominio_B_corregido_ar1_v32.csv sha256=28f76810af93962790449a180402009251bcbc285b3d386f2d83d2f4c63c642d
+2026-12-14 17:52:13,241 | INFO    | insumo wup          data/wup2018_aglomeraciones_1950_2018.csv.gz sha256=8eb47691607e7e9a3cafb0c3049d3dff51b4c6bd8c1927c8eb11398baf2d0665
+2026-12-14 17:52:13,242 | INFO    | insumo inpc         reconstruction_real/data/conmensurabilidad_polo/inegi_inpc_indicador_mensual_csv_2026-12-14.zip sha256=dc1aeb86aed8bfcbbc4661a3da385b67fb074f8d5c62bd53df22752d54ae24af
+2026-12-14 17:52:13,422 | WARNING | covid: East Timor tiene fechas no consecutivas
+2026-12-14 17:52:13,428 | WARNING | covid: European Union (27) tiene fechas no consecutivas
+2026-12-14 17:52:13,429 | WARNING | covid: Faroe Islands tiene fechas no consecutivas
+2026-12-14 17:52:13,442 | WARNING | covid: High-income countries tiene fechas no consecutivas
+2026-12-14 17:52:13,459 | WARNING | covid: Low-income countries tiene fechas no consecutivas
+2026-12-14 17:52:13,460 | WARNING | covid: Lower-middle-income countries tiene fechas no consecutivas
+2026-12-14 17:52:13,480 | WARNING | covid: Northern Cyprus tiene fechas no consecutivas
+2026-12-14 17:52:13,520 | WARNING | covid: Upper-middle-income countries tiene fechas no consecutivas
+2026-12-14 17:52:13,676 | INFO    | hub E3 umbral 100: China (2020-01-19), confirmado; segundo Japan (2020-02-23)
+2026-12-14 17:52:13,824 | INFO    | hub E3 umbral 1000: China (2020-01-26), confirmado; segundo Italy (2020-03-01)
+2026-12-14 17:52:36,824 | INFO    | E3 umbral 100 (hub China): 228 nodos candidatos, 228 con los 60 días
+2026-12-14 17:52:37,335 | INFO    | E3 umbral 1000 (hub China): 228 nodos candidatos, 228 con los 60 días
+2026-12-14 17:52:37,381 | WARNING | mpox: Burundi tiene fechas no consecutivas
+2026-12-14 17:52:37,501 | INFO    | hub E4 umbral 100: Canada (2022-05-23), confirmado; segundo United Kingdom (2022-05-27)
+2026-12-14 17:52:37,556 | INFO    | hub E4 umbral 1000: United States (2022-06-27), confirmado; segundo United Kingdom (2022-06-28)
+2026-12-14 17:52:40,806 | INFO    | E4 umbral 100 (hub Canada): 57 nodos candidatos, 57 con los 60 días
+2026-12-14 17:52:40,863 | INFO    | E4 umbral 1000 (hub United States): 57 nodos candidatos, 26 con los 60 días
+2026-12-14 17:52:42,199 | INFO    | Energía: 192 nodos
+2026-12-14 17:52:42,416 | INFO    | INPC: 259 meses (2003-01-01 a 2024-07-01); años completos 2003-2023
+2026-12-14 17:52:42,529 | INFO    | EFIPEM: 31 estados
+2026-12-14 17:52:43,164 | INFO    | Finanzas-mundo: 143 nodos
+2026-12-14 17:52:43,167 | INFO    | Maddison: data/maddison_mpd2020.csv | SHA-256 1c0b15ae4b78d54134d3c781e361784ee06c8519762ca6ceb45ef65fc31d54c0
+2026-12-14 17:52:43,171 | INFO    | PIB per cápita <= 0 descartado (no admite log): 2 filas (United Arab Emirates)
+2026-12-14 17:52:47,522 | INFO    | B: 446 pares
+2026-12-14 17:52:55,174 | INFO    | A2: 1704 de 1704 pares del corpus
+2026-12-14 17:52:57,838 | INFO    | E3              C1          arranque_100      ajustes   228 nodos  228 | mediana -0.785 b<0  97.8% b>=1   0.0% | DW 0.41 rho 0.79 | nominal 227 AR1 [164, 185] de 188 NW 224 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E3              R_original  arranque_100      ajustes   228 nodos  228 | mediana +0.820 b<0   0.0% b>=1  36.8% | DW 0.43 rho 0.78 | nominal 228 AR1 [171, 191] de 193 NW 227 | firma=True
+2026-12-14 17:52:57,838 | INFO    | E3              C3          arranque_100      ajustes   223 nodos  223 | mediana +0.281 b<0  36.3% b>=1  17.0% | DW 0.22 rho 0.89 | nominal 197 AR1 [48, 102] de 129 NW 176 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E3              C3          ventanas          ajustes  8640 nodos  228 | mediana -0.037 b<0  52.7% b>=1   5.2% | DW 0.22 rho 0.89 | nominal 7376 AR1 [1466, 3462] de 4838 NW 6605 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E3              C1          ventanas          ajustes 11047 nodos  228 | mediana -0.000 b<0  50.3% b>=1   0.0% | DW 0.19 rho 0.90 | nominal 10762 AR1 [4021, 5342] de 5568 NW 10443 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E3              R_original  ventanas          ajustes 11047 nodos  228 | mediana +0.006 b<0   0.1% b>=1   1.0% | DW 0.18 rho 0.91 | nominal 9332 AR1 [3907, 4998] de 5132 NW 9268 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E3              C1          arranque_1000     ajustes   228 nodos  228 | mediana -0.453 b<0  96.5% b>=1   0.0% | DW 0.32 rho 0.84 | nominal 226 AR1 [138, 174] de 175 NW 226 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E3              R_original  arranque_1000     ajustes   228 nodos  228 | mediana +0.474 b<0   0.0% b>=1  12.7% | DW 0.34 rho 0.83 | nominal 226 AR1 [147, 178] de 178 NW 226 | firma=True
+2026-12-14 17:52:57,838 | INFO    | E3              C3          arranque_1000     ajustes   225 nodos  225 | mediana +0.081 b<0  43.1% b>=1   4.9% | DW 0.22 rho 0.89 | nominal 195 AR1 [39, 93] de 125 NW 174 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E4              C1          arranque_100      ajustes    57 nodos   57 | mediana -0.200 b<0  94.7% b>=1   0.0% | DW 0.30 rho 0.85 | nominal 57 AR1 [34, 44] de 44 NW 57 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E4              R_original  arranque_100      ajustes    57 nodos   57 | mediana +0.292 b<0   0.0% b>=1   8.8% | DW 0.26 rho 0.87 | nominal 56 AR1 [33, 40] de 40 NW 56 | firma=True
+2026-12-14 17:52:57,838 | INFO    | E4              C3          arranque_100      ajustes    49 nodos   49 | mediana +0.083 b<0  40.8% b>=1   4.1% | DW 0.39 rho 0.81 | nominal 35 AR1 [12, 30] de 42 NW 32 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E4              C3          ventanas          ajustes   606 nodos   51 | mediana -0.087 b<0  61.4% b>=1   1.7% | DW 0.35 rho 0.82 | nominal 416 AR1 [73, 259] de 519 NW 345 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E4              C1          ventanas          ajustes  1800 nodos   57 | mediana +0.001 b<0  39.4% b>=1   0.0% | DW 0.26 rho 0.87 | nominal 1697 AR1 [601, 1085] de 1257 NW 1630 | firma=False
+2026-12-14 17:52:57,838 | INFO    | E4              R_original  ventanas          ajustes  1800 nodos   57 | mediana +0.003 b<0   0.0% b>=1   0.3% | DW 0.20 rho 0.90 | nominal 1441 AR1 [543, 860] de 914 NW 1395 | firma=False
+2026-12-14 17:52:57,839 | INFO    | E4              C1          arranque_1000     ajustes    26 nodos   26 | mediana -0.041 b<0  76.9% b>=1   0.0% | DW 0.29 rho 0.86 | nominal 25 AR1 [14, 18] de 20 NW 24 | firma=False
+2026-12-14 17:52:57,839 | INFO    | E4              R_original  arranque_1000     ajustes    26 nodos   26 | mediana +0.142 b<0   0.0% b>=1   0.0% | DW 0.27 rho 0.87 | nominal 26 AR1 [14, 18] de 18 NW 26 | firma=False
+2026-12-14 17:52:57,839 | INFO    | E4              C3          arranque_1000     ajustes    23 nodos   23 | mediana -0.221 b<0  78.3% b>=1   0.0% | DW 0.26 rho 0.87 | nominal 20 AR1 [3, 10] de 16 NW 16 | firma=False
+2026-12-14 17:52:57,839 | INFO    | Energia         C2          ventanas          ajustes   768 nodos  192 | mediana +0.105 b<0  16.9% b>=1   0.4% | DW 1.19 rho 0.41 | nominal 546 AR1 [221, 263] de 519 NW 577 | firma=False
+2026-12-14 17:52:57,839 | INFO    | Energia         R_original  ventanas          ajustes   768 nodos  192 | mediana -0.010 b<0  52.5% b>=1   0.1% | DW 1.29 rho 0.36 | nominal 514 AR1 [248, 295] de 553 NW 576 | firma=False
+2026-12-14 17:52:57,839 | INFO    | Energia         C2          periodo_completo  ajustes   192 nodos  192 | mediana +0.226 b<0  12.5% b>=1   2.1% | DW 0.49 rho 0.76 | nominal 165 AR1 [60, 82] de 111 NW 163 | firma=False
+2026-12-14 17:52:57,839 | INFO    | EFIPEM          C2          ventanas          ajustes    93 nodos   31 | mediana +0.142 b<0   8.6% b>=1   0.0% | DW 1.54 rho 0.23 | nominal 60 AR1 [46, 49] de 79 NW 65 | firma=False
+2026-12-14 17:52:57,839 | INFO    | EFIPEM          C2          periodo_completo  ajustes    31 nodos   31 | mediana +0.265 b<0   0.0% b>=1   0.0% | DW 1.10 rho 0.45 | nominal 31 AR1 [29, 30] de 30 NW 31 | firma=True
+2026-12-14 17:52:57,839 | INFO    | EFIPEM          C2_nominal  periodo_completo  ajustes    31 nodos   31 | mediana +1.735 b<0   0.0% b>=1 100.0% | DW 0.53 rho 0.73 | nominal 31 AR1 [31, 31] de 31 NW 31 | firma=True
+2026-12-14 17:52:57,839 | INFO    | Finanzas-mundo  C2          ventanas          ajustes   396 nodos  143 | mediana -0.069 b<0  59.3% b>=1   2.0% | DW 1.37 rho 0.32 | nominal 207 AR1 [109, 117] de 258 NW 261 | firma=False
+2026-12-14 17:52:57,839 | INFO    | Finanzas-mundo  R_original  ventanas          ajustes   396 nodos  143 | mediana -0.074 b<0  59.3% b>=1   2.5% | DW 1.38 rho 0.31 | nominal 206 AR1 [109, 116] de 260 NW 261 | firma=False
+2026-12-14 17:52:57,839 | INFO    | Finanzas-mundo  C2          periodo_completo  ajustes   143 nodos  143 | mediana -0.102 b<0  56.6% b>=1   2.1% | DW 0.75 rho 0.63 | nominal 84 AR1 [30, 39] de 80 NW 85 | firma=False
+2026-12-14 17:52:57,839 | INFO    | B               C2          ventanas          ajustes  2874 nodos  446 | mediana +0.134 b<0  14.5% b>=1   0.0% | DW 0.40 rho 0.80 | nominal 2411 AR1 [376, 591] de 885 NW 2330 | firma=False
+2026-12-14 17:52:57,839 | INFO    | B               R_original  ventanas          ajustes  2823 nodos  446 | mediana +0.011 b<0  45.9% b>=1   0.0% | DW 0.57 rho 0.71 | nominal 2013 AR1 [450, 792] de 1537 NW 1882 | firma=False
+2026-12-14 17:52:57,839 | INFO    | B               C2          periodo_completo  ajustes   446 nodos  446 | mediana +0.449 b<0   4.5% b>=1   1.6% | DW 0.06 rho 0.97 | nominal 426 AR1 [15, 43] de 55 NW 408 | firma=True
+2026-12-14 17:52:57,839 | INFO    | A2              C2          ventanas          ajustes  8520 nodos 1704 | mediana +0.240 b<0   3.0% b>=1   0.3% | DW 0.24 rho 0.88 | nominal 8411 AR1 [130, 176] de 183 NW 8363 | firma=False
+2026-12-14 17:52:57,839 | INFO    | A2              C2          periodo_completo  ajustes  1704 nodos 1704 | mediana +0.730 b<0   1.0% b>=1  26.9% | DW 0.07 rho 0.97 | nominal 1695 AR1 [46, 69] de 69 NW 1685 | firma=True
+2026-12-14 17:52:57,842 | INFO    | regla E3              C3 mediana -0.037 %b<0 52.7 firma=False (8640 ajustes)
+2026-12-14 17:52:57,842 | INFO    | regla E4              C3 mediana -0.087 %b<0 61.4 firma=False (606 ajustes)
+2026-12-14 17:52:57,842 | INFO    | regla Energia         C2 mediana +0.105 %b<0 16.9 firma=False (768 ajustes)
+2026-12-14 17:52:57,842 | INFO    | regla EFIPEM          C2 mediana +0.142 %b<0 8.6 firma=False (93 ajustes)
+2026-12-14 17:52:57,842 | INFO    | regla Finanzas-mundo  C2 mediana -0.069 %b<0 59.3 firma=False (396 ajustes)
+2026-12-14 17:52:57,842 | INFO    | regla B               C2 mediana +0.134 %b<0 14.5 firma=False (2874 ajustes)
+2026-12-14 17:52:57,842 | INFO    | regla A2              C2 mediana +0.240 %b<0 3.0 firma=False (8520 ajustes)
+2026-12-14 17:52:57,842 | INFO    | condición 1 (C3, E3 y E4 con firma): False | condición 2 (C2, ningún institucional con firma): True -> VEREDICTO: MIXTO
+2026-12-14 17:52:57,843 | INFO    | salidas en reconstruction_real/data/conmensurabilidad_polo
