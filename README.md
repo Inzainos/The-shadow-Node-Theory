@@ -222,9 +222,8 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 
 - **Cita recomendada (todas las versiones):** concept DOI
   [10.5281/zenodo.19027089](https://doi.org/10.5281/zenodo.19027089). Siempre
-  resuelve a la última versión publicada. El DOI propio de v2.8.0 lo asigna
-  Zenodo al publicar el release y se anota aquí y en `CITATION.cff` en el
-  release siguiente (no se puede conocer antes).
+  resuelve a la última versión publicada. El DOI propio de v2.8.0 es
+  [10.5281/zenodo.23959201](https://doi.org/10.5281/zenodo.23959201).
 - **DOIs por versión** (verificados contra la API de Zenodo el 2026-12-14; el
   título es el que quedó registrado en Zenodo):
 
@@ -240,6 +239,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 | 2.7.4 | [10.5281/zenodo.23684731](https://doi.org/10.5281/zenodo.23684731) | 2026-10-27 | Sello del protocolo con la ADENDA 5; el hash de la ventana futura aún no existe |
 | v2.7.5 | [10.5281/zenodo.23955730](https://doi.org/10.5281/zenodo.23955730) | 2026-11-04 | Título registrado «v2.7.4» (el tag se cortó antes de actualizar README y `CITATION.cff`) |
 | v2.7.5.1 | [10.5281/zenodo.23958082](https://doi.org/10.5281/zenodo.23958082) | 2026-11-04 | Mismo error de título («v2.7.4»); manifiesto `zenodo_manifest_v2.7.5.1.md` |
+| v2.8.0 | [10.5281/zenodo.23959201](https://doi.org/10.5281/zenodo.23959201) | 2026-12-14 | Título y versión desde `.zenodo.json`; incluye `MANIFIESTO_SHA256.txt` del tag |
 
   Desde v2.8.0 el título y la versión de Zenodo salen de
   [`.zenodo.json`](.zenodo.json), y una prueba de CI exige que `.zenodo.json`,
