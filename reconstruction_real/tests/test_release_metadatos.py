@@ -41,6 +41,10 @@ def test_detecta_tag_distinto():
 
 
 def test_manifiesto_bien_formado():
+    if not os.path.exists(os.path.join(RAIZ, mr.MANIFIESTO)):
+        if ESTRICTO:
+            pytest.fail(f"falta {mr.MANIFIESTO} en modo estricto")
+        pytest.skip(f"{mr.MANIFIESTO} se genera como último commit del release")
     version, hashes = mr.leer_manifiesto()
     assert version
     assert hashes and all(len(h) == 64 for h in hashes.values())
