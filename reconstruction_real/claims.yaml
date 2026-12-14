@@ -340,3 +340,164 @@ claims:
     esperado: 51.5
     escala: 100
     decimales: 1
+
+  # --- Postura de evidencia (auditoría de la teoría 2026-12-08) --------------
+  - id: friccion_nulo_prereg_rho
+    readme: "ρ = −0.131"
+    archivo: reconstruction_real/data/friccion_dominios_nuevos_casos.csv
+    expr: "df[df.dominio.isin(['A', 'A2', 'B-comercio', 'C', 'D2', 'E2', 'E4'])].groupby('dominio').agg(b=('b', 'mean'), f=('friccion', 'first')).corr(method='spearman').iloc[0, 1]"
+    esperado: -0.131
+    decimales: 3
+
+  - id: disparadores_abruptos_8de8
+    readme: "8 de 8"
+    archivo: reconstruction_real/data/disparadores_ciudades_casos.csv
+    expr: "(df[df.base_anio == 'efectivo'].d > 0).sum()"
+    esperado: 8
+
+  # --- Estado (Paraguay): H1/H2 EXPLORATORIAS, sin valor de contraste --------
+  # Tablas regeneradas byte a byte por test_estado_h1_h2_real.py desde la
+  # tabla DNCP versionada. Se excluye el par/año 2026 (corte parcial).
+  - id: estado_entidades
+    readme: "372 entidades compradoras"
+    archivo: docs/estado-snt-valores.csv
+    expr: "df.entidad_id.nunique()"
+    esperado: 372
+
+  - id: estado_h1_tau_min
+    readme: "va de 0.34 a 0.56"
+    archivo: reconstruction_real/data/estado_paraguay/estado_exploratorio_h1.csv
+    expr: "df[df.par != '2025-2026'].tau.min()"
+    esperado: 0.34
+    decimales: 2
+
+  - id: estado_h1_tau_max
+    readme: "va de 0.34 a 0.56"
+    archivo: reconstruction_real/data/estado_paraguay/estado_exploratorio_h1.csv
+    expr: "df[df.par != '2025-2026'].tau.max()"
+    esperado: 0.56
+    decimales: 2
+
+  - id: estado_h1_top3_pares
+    readme: "en 8 pares consecutivos (2017-2018 a 2024-2025)"
+    archivo: reconstruction_real/data/estado_paraguay/estado_exploratorio_h1.csv
+    expr: "df[df.par != '2025-2026'].mismo_top3.eq(True).sum()"
+    esperado: 8
+
+  - id: estado_h2_2025
+    readme: "5.73 % en 2025"
+    archivo: reconstruction_real/data/estado_paraguay/estado_exploratorio_h2.csv
+    expr: "df[df.anio == 2025].porcion_municipal_pct.iloc[0]"
+    esperado: 5.73
+    decimales: 2
+
+  - id: estado_h2_municipalidades_2025
+    readme: "232 municipalidades con licitado"
+    archivo: reconstruction_real/data/estado_paraguay/estado_exploratorio_h2.csv
+    expr: "df[df.anio == 2025].n_municipalidades.iloc[0]"
+    esperado: 232
+
+  - id: estado_h2_max
+    readme: "18.05 % en 2013"
+    archivo: reconstruction_real/data/estado_paraguay/estado_exploratorio_h2.csv
+    expr: "df[df.anio <= 2025].porcion_municipal_pct.max()"
+    esperado: 18.05
+    decimales: 2
+
+  - id: estado_h2_min
+    readme: "0.06 % en 2012"
+    archivo: reconstruction_real/data/estado_paraguay/estado_exploratorio_h2.csv
+    expr: "df[df.anio <= 2025].porcion_municipal_pct.min()"
+    esperado: 0.06
+    decimales: 2
+
+  # --- Finanzas-mundo (Banco Mundial): descriptivo, todo «ya visto» ----------
+  - id: fm_paises
+    readme: "en 143 países con serie suficiente"
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "df.pais_iso3.nunique()"
+    esperado: 143
+
+  - id: fm_b_negativo
+    readme: "81 con `b < 0`"
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "(df.b_R_analogo < 0).sum()"
+    esperado: 81
+
+  - id: fm_deriva
+    readme: "58 con `0 ≤ b < 1`"
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "((df.b_R_analogo >= 0) & (df.b_R_analogo < 1)).sum()"
+    esperado: 58
+
+  - id: fm_banda_b_mayor_1
+    readme: "4 en la banda descriptiva `b ≥ 1`"
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "(df.b_R_analogo >= 1).sum()"
+    esperado: 4
+
+  - id: fm_b_maximo
+    readme: "máximo 1.597, Congo Rep."
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "df.b_R_analogo.max()"
+    esperado: 1.597
+    decimales: 3
+
+  - id: fm_cruce_alerta
+    readme: "66 países cruzan la banda de alerta"
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "df.cruce_alerta_R01_anio.notna().sum()"
+    esperado: 66
+
+  - id: fm_cruce_crisis
+    readme: "25 la de crisis"
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "df.cruce_crisis_R025_anio.notna().sum()"
+    esperado: 25
+
+  - id: fm_paraguay_b
+    readme: "Paraguay: `b_R = 0.217`"
+    archivo: reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv
+    expr: "df[df.pais_iso3 == 'PRY'].b_R_analogo.iloc[0]"
+    esperado: 0.217
+    decimales: 3
+
+  # --- Ueno (caso, n = 1, descriptivo) ---------------------------------------
+  - id: ueno_meses_pdf
+    readme: "39 de 45 meses con PDF del MEF"
+    archivo: docs/ueno-2026-11-07/tabla-maestra-ueno-mef.csv
+    expr: "(df.fuente == 'MEF PDF').sum()"
+    esperado: 39
+
+  - id: ueno_meses_total
+    readme: "39 de 45 meses con PDF del MEF"
+    archivo: docs/ueno-2026-11-07/tabla-maestra-ueno-mef.csv
+    expr: "len(df)"
+    esperado: 45
+
+  - id: ueno_meses_R
+    readme: "31 meses con `R(t)`"
+    archivo: docs/ueno-2026-11-07/tabla-maestra-ueno-mef.csv
+    expr: "df.R_t.notna().sum()"
+    esperado: 31
+
+  - id: ueno_roche_R_cruce
+    readme: "diciembre de 2024, R = 0.1021"
+    archivo: docs/ueno-2026-11-07/tabla-maestra-ueno-mef.csv
+    expr: "df[df.R_t >= 0.10].R_t.iloc[0]"
+    esperado: 0.1021
+    decimales: 4
+
+  - id: ueno_b_serie
+    readme: "b = 0.8234, R² = 0.9108, n = 31"
+    archivo: docs/ueno-2026-11-07/tabla-maestra-ueno-mef.csv
+    expr: "np.polyfit(np.log((df.dropna(subset=['R_t']).fecha.str.slice(0, 4).astype('int64') - 2024) * 12 + df.dropna(subset=['R_t']).fecha.str.slice(5, 7).astype('int64') - 1), np.log(df.R_t.dropna()), 1)[0]"
+    esperado: 0.8234
+    decimales: 4
+
+  - id: ueno_r2_serie
+    readme: "b = 0.8234, R² = 0.9108, n = 31"
+    archivo: docs/ueno-2026-11-07/tabla-maestra-ueno-mef.csv
+    expr: "np.corrcoef(np.log((df.dropna(subset=['R_t']).fecha.str.slice(0, 4).astype('int64') - 2024) * 12 + df.dropna(subset=['R_t']).fecha.str.slice(5, 7).astype('int64') - 1), np.log(df.R_t.dropna()))[0, 1] ** 2"
+    esperado: 0.9108
+    decimales: 4

@@ -58,3 +58,12 @@ Comprobaciones hechas aquí sobre esas tablas: los hashes coinciden con los de l
 ## Prueba de humo de H3 (sin 2026)
 
 Se corrió `estado_h3_prueba.py` con las series truncadas a 2025, solo para verificar que el script lee las tablas reales. Resultado esperado y correcto: población primaria n = 0 con 232 excluidas («sin tenders en el release 2026»). La sensibilidad (que cuenta los ausentes como R₂₀₂₆ = 0) da cifras sin sentido porque no hay 2026; **no son un resultado y no se registran**. No se usó ningún dato de 2026.
+
+## Fe de erratas (2026-12-14)
+
+Al anclar estas cifras en `reconstruction_real/claims.yaml` se regeneraron las dos tablas desde `reconstruction_real/data/estado_paraguay/estado_licitado_por_entidad_anio.csv` (SHA-256 sin cambios) y coinciden con las de arriba. Dos frases del texto no coinciden con sus propias tablas; las tablas son las correctas y el texto original se conserva como registro:
+
+- **H1:** «siete pares seguidos» → son **8** pares con el mismo top-3, de 2017-2018 a 2024-2025 (la tabla marca `True` en los ocho).
+- **H2:** «2025: 5.73 % (262 municipalidades)» → son **232** municipalidades con licitado en 2025 (columna «Municipalidades con licitado» de la tabla y `estado_exploratorio_h2.csv`).
+
+Las tablas quedan versionadas en `reconstruction_real/data/estado_paraguay/estado_exploratorio_h1.csv` y `_h2.csv` (incluyen la fila 2026 que produce el script; no se usa) y `reconstruction_real/tests/test_estado_h1_h2_real.py` exige que se regeneren byte a byte.
