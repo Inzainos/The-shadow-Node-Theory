@@ -6,6 +6,34 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
 Las fechas corresponden a la integración de cada versión en la rama `main`.
 
+## [2.8.0] — en preparación (2026-12-14; la fecha final es la del merge)
+
+Release que integra los dominios nuevos y la postura de evidencia de la auditoría de la teoría, y corrige los metadatos de cita. **Las entradas fechadas del 2026-11-05 al 2026-12-10 de la sección [2.7.5] de abajo son posteriores a los tags `v2.7.5` y `v2.7.5.1` (ambos del 2026-11-04) y se publican por primera vez en 2.8.0.**
+
+### Claims (Paso 1)
+
+- `reconstruction_real/claims.yaml`: 24 claims nuevos (43 → 67), cada uno verificado contra su CSV versionado. Estado (Paraguay): 372 entidades; H1 τ de Kendall 0.34–0.56 y mismo top-3 en 8 pares consecutivos; H2 porción municipal 5.73 % en 2025 (232 municipalidades), máximo 18.05 % (2013), mínimo 0.06 % (2012). Finanzas-mundo: 143 países; 81 / 58 / 4 por banda de `b`; máximo 1.597; 66 cruces de alerta y 25 de crisis; Paraguay `b_R = 0.217`. Ueno: 39 de 45 meses con PDF del MEF; 31 meses con `R(t)`; primer `R ≥ 0.10` en dic 2024 (0.1021); serie completa b = 0.8234, R² = 0.9108. Postura de evidencia: nulo preregistrado de fricción ρ = −0.131 y disparadores abruptos 8 de 8, ambos desde sus CSV.
+- `reconstruction_real/data/estado_paraguay/estado_exploratorio_h1.csv` y `_h2.csv` (nuevos): salidas de `estado_exploratorio_h1_h2.py` sobre la tabla DNCP versionada (SHA-256 sin cambios). `reconstruction_real/tests/test_estado_h1_h2_real.py` exige que se regeneren byte a byte. Siguen siendo **exploratorias** (preregistro de Estado §4).
+- `docs/ESTADO_EXPLORATORIO_H1_H2_2026-12-05.md`: fe de erratas al final (el texto decía «siete pares seguidos» y «262 municipalidades»; las tablas dan 8 y 232). El texto original se conserva.
+- No se agregó claim para ρ = −0.68 (por caso) ni ρ = −0.556 (por dominio): con `snt_corpus_REAL_v6.csv` y el mapa de fricción del corpus salen −0.668 (n = 717) y −0.356; la receta exacta de esas dos cifras históricas no está en un CSV versionado. Se citan con su auditoría.
+
+### Teoría y README (Paso 2)
+
+- `papers/marco_teorico.md` (v34, sin subir versión): la cabecera decía «corpus Shadow Node Theory v2.5.2»; ahora dice release 2.8.0, con nota de la corrección. Nueva «Nota de integración 2026-12-14» (aditiva): postura de fricción en cuatro niveles, disparadores 8/8, dominios nuevos y lectura de `b` en R-análogo. Ningún axioma cambia de texto ni de etiqueta.
+- `README.md`: cabecera v2.8.0 con el concept DOI; nueva tabla «Postura de evidencia»; cifras en la tabla de dominios nuevos; las filas de la tabla «Afirmación | Estado» que habían quedado sueltas tras el párrafo «Conclusiones» vuelven a su tabla; sección Zenodo con la tabla de DOIs verificada contra la API de Zenodo el 2026-12-14.
+- `docs/DOMINIOS.md`: cifras de Estado H1/H2, Finanzas-mundo y Ueno, con su CSV.
+
+### Energía (Paso 3)
+
+- Sin cambios: `PREREGISTRO_ENERGIA_BORRADOR_2026-12-10.md` sigue **sin sellar** (pendientes D-02, D-LIC-2, D-LIC-3, D-LIC-4, marcas «(elección)» y alcance subnacional, §11).
+
+### Metadatos y release (Paso 4)
+
+- `pyproject.toml` y `CITATION.cff`: 2.7.4 → 2.8.0. `CITATION.cff`: `doi` = concept DOI `10.5281/zenodo.19027089`; resumen actualizado; `identifiers` corregidos con la tabla verificada (19446521 es 2.3.1, no la línea de 721 casos; 19131327 es V2.2, no v2.0; se agregan 20939219 = 2.5.0, 23675319 = 2.7.2, 23955730 = v2.7.5 y 23958082 = v2.7.5.1).
+- `.zenodo.json` (nuevo): título y versión 2.8.0; licencia MIT en el campo único de Zenodo, con CC BY 4.0 (datos) y CC BY-NC 4.0 (papers) en la descripción y las notas.
+- `sources.md` y `dashboard/app.py`: el DOI 19446521 ya no se presenta como «721-case corpus / v2.5.0»; cita con el concept DOI.
+- `code/manifiesto_release.py`, `MANIFIESTO_SHA256.txt`, `reconstruction_real/tests/test_release_metadatos.py`, `RELEASING.md` (nuevos) y paso «Release gate» en la CI: la versión debe coincidir en pyproject, CITATION, `.zenodo.json` y README (siempre) y con el tag (en CI sobre un tag); en tags, el manifiesto debe coincidir con el SHA-256 de todos los archivos del commit etiquetado.
+
 ## [2.7.5] — 2026-11-04 (en desarrollo)
 
 ### 2026-12-09 — Marco: axiomas 4, 5 y 10 reclasificados; axiomas conceptuales separados; README sin capa simática

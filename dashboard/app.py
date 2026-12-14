@@ -89,7 +89,7 @@ st.sidebar.markdown(
     "Tlaxcala, Mexico  \n"
     "[GitHub](https://github.com/Inzainos/The-shadow-Node-Theory) · "
     "[SSRN](https://ssrn.com/abstract=6418778) · "
-    "[Zenodo](https://doi.org/10.5281/zenodo.19446521)"
+    "[Zenodo](https://doi.org/10.5281/zenodo.19027089)"
 )
 
 # ── Page: Overview ───────────────────────────────────────────────────────────
@@ -508,9 +508,9 @@ decree-driven cities, p = 0.004), so RC3 stays NOT REFUTED; RC4 direction holds 
 ### Citation
 
 ```
-Zainos Corona, E. (2026). Shadow Node Theory v2.6.1:
-Scale-Invariant Satellization and Coupled Orbital Collapse Across Empirical Domains.
-Zenodo. doi:10.5281/zenodo.19446521
+Zainos Corona, E. (2026). Shadow Node Theory (all versions).
+Zenodo. doi:10.5281/zenodo.19027089
+(concept DOI; this dashboard shows the v2.6.1 results; per-version DOIs in the repository README)
 ```
 
 ### Contact
