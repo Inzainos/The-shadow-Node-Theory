@@ -1,6 +1,6 @@
-# Shadow Node Theory (SNT) · v2.7.5.1 https://doi.org/10.5281/zenodo.23958082
+# Shadow Node Theory (SNT) · v2.8.0 · DOI (todas las versiones) https://doi.org/10.5281/zenodo.19027089
 
-[![Release](https://img.shields.io/badge/release-v2.7.5.1-6f42c1)](CHANGELOG.md)
+[![Release](https://img.shields.io/badge/release-v2.8.0-6f42c1)](CHANGELOG.md)
 [![Marco teórico](https://img.shields.io/badge/marco-v34-0e8a8a)](papers/marco_teorico.md)
 [![Python CI](https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml)
 
@@ -71,7 +71,7 @@ Cymatic representation of resonance patterns
 
 **Utility:** descriptive diagnosis of relative drift, regime change detection, and uncertainty quantification.
 
-## Números clave v2.7.5.1
+## Números clave v2.8.0
 
 | Métrica | Valor |
 |---|---|
@@ -106,8 +106,14 @@ EN: Domain comparison table above.
 | Las pendientes de B y E3 se reconstruyen desde fuentes versionadas | Reproducible (E3: 233/234) |
 | Inferencia sobre `b` en B | Indecidible: 290/446 series no estimables |
 | `b` de B como estimación de equilibrio de largo plazo | No confirmado: 93,3% componentes I(1), 12,3% cointegrado detectado — apenas 2–4 pp sobre el tamaño del test (EG sobre-rechaza 8–10% bajo la nula en series cortas, M=3000 versionado). Corregida por tamaño por-n y potencia, la tasa verdadera es ~4–15% (≈9% a la mediana de B con 45,9% de potencia y 9,0% de tamaño a n=69; ponderada por n: 4,2–7,4%). `b` queda como descriptor de deriva ([cointegración](reconstruction_real/audits/COINTEGRACION_HUB_NODO_2026-10-26.md)) |
+| `b ≥ 1` como régimen superlineal | No respaldada (error de selección AIC de 22,6% a 96,8%) |
+| Relación general fricción `φ` → `b` | No respaldada en tres vías: agrupamiento de dominios (p_perm = 0,053; MixedLM p = 0,57), dominios nuevos pre-registrados (p = 0,39), y por caso dentro de npm (ρ = +0,09, dirección contraria) |
+| La forma de la trayectoria identifica el dominio | Sí, en exactitud balanceada; no frente a la línea base cruda |
+| La forma de la trayectoria identifica el tono `φ` | No distinguible de asignar tonos al azar entre dominios |
+| ACO-A: convergencia descriptiva de `\|log₁₀ m\|` hacia 0 | Más cerrada que la dinámica AR(1) propia (p = 0,013) pero ligada a ventanas acabadas en evento (las de B no convergen) — no interpretada como firma del colapso ([nulos AR(1)](reconstruction_real/audits/NULOS_AR1_ACO_2026-10-26.md)) |
+| Prueba prospectiva ACO-A | Cohorte v2 y ventana 2026-09-30 → 2027-09-30. La ADENDA 5 fija la censura de pares sin seguimiento completo y el manifiesto/hash previo al análisis; es posterior al DOI 23678033 y se sellará en un release nuevo antes de evaluar. El backcast histórico fue actualizado bajo esta regla: P1a/P2 respaldadas, P3 inconcluso ([ADENDA 5](reconstruction_real/preregistro/ADENDA5_PROSPECTIVA_DELISTADOS_Y_HASH_2026-10-27.md); [backcast](reconstruction_real/audits/BACKCAST_PROSPECTIVA_2026-10-26.md)) |
 
-## Hallazgos integrados v2.7.5.1
+## Hallazgos integrados v2.8.0
 
 **Corpus global:** 721 casos, 740 trayectorias, 699 reales + 41 sombras.
 
@@ -130,13 +136,22 @@ Afirmación de trabajo (no umbral demostrado) en dominios digital y genómico: u
 Aplicación funcional de SNT en genómica: diagnóstico topológico hub-satélite, no mutacional. 51 pares hub-satélite, 976 casos TCGA validados, nivel 1 O(K) y nivel 2 escaneo por cromosoma. Repo independiente `/home/deamon/genomic_agent`. Ver README del agente para arquitectura Docker, guardrails y validación real.
 
 **Conclusiones**
-SNT funciona como marco descriptivo con incertidumbre cuantificada. No hay evidencia de régimen superlineal general. ACO-A muestra convergencia descriptiva condicionada a ventana de evento. |
-| `b ≥ 1` como régimen superlineal | No respaldada (error de selección AIC de 22,6% a 96,8%) |
-| Relación general fricción `φ` → `b` | No respaldada en tres vías: agrupamiento de dominios (p_perm = 0,053; MixedLM p = 0,57), dominios nuevos pre-registrados (p = 0,39), y por caso dentro de npm (ρ = +0,09, dirección contraria) |
-| La forma de la trayectoria identifica el dominio | Sí, en exactitud balanceada; no frente a la línea base cruda |
-| La forma de la trayectoria identifica el tono `φ` | No distinguible de asignar tonos al azar entre dominios |
-| ACO-A: convergencia descriptiva de `\|log₁₀ m\|` hacia 0 | Más cerrada que la dinámica AR(1) propia (p = 0,013) pero ligada a ventanas acabadas en evento (las de B no convergen) — no interpretada como firma del colapso ([nulos AR(1)](reconstruction_real/audits/NULOS_AR1_ACO_2026-10-26.md)) |
-| Prueba prospectiva ACO-A | Cohorte v2 y ventana 2026-09-30 → 2027-09-30. La ADENDA 5 fija la censura de pares sin seguimiento completo y el manifiesto/hash previo al análisis; es posterior al DOI 23678033 y se sellará en un release nuevo antes de evaluar. El backcast histórico fue actualizado bajo esta regla: P1a/P2 respaldadas, P3 inconcluso ([ADENDA 5](reconstruction_real/preregistro/ADENDA5_PROSPECTIVA_DELISTADOS_Y_HASH_2026-10-27.md); [backcast](reconstruction_real/audits/BACKCAST_PROSPECTIVA_2026-10-26.md)) |
+SNT funciona como marco descriptivo con incertidumbre cuantificada. No hay evidencia de régimen superlineal general. ACO-A muestra convergencia descriptiva condicionada a ventana de evento.
+
+### Postura de evidencia (auditoría de la teoría, 2026-12-08)
+
+Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12-08.md) y de las decisiones del autor que la ejecutaron. Se cita completa o no se cita.
+
+| Pregunta | Resultado | Lectura |
+|---|---|---|
+| Fricción `φ` → `b`, por caso (n = 714) | ρ = −0.68 | Descriptivo del agrupamiento por dominio; las filas no son observaciones independientes |
+| Fricción `φ` → `b`, por dominio | ρ = −0.556, p = 0.25 | No concluyente ([historia](docs/HISTORIA.md)) |
+| Fricción `φ` → `b`, nulo preregistrado con 7 dominios nuevos sin COVID | ρ = −0.131, permutación exacta p = 0.39 | No respaldada ([preregistro](reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md)) |
+| Polo sin fricción (E3, series crudas OWID) | 176 de 198 estimables significativos con la cota AR(1) conservadora | Robusto; describe un polo, no una ley general |
+| Disparadores abruptos codificados a ciegas (traslados de capital y ZEE de 1980) | 8 de 8, Wilcoxon unilateral p = 0.0039 (mínimo alcanzable con n = 8) | Respaldada, en una pregunta estrecha y con sesgo de supervivencia de la fuente |
+| El signo de `b` predice la dirección futura (H3-BIS retro) | 44.2 % de 206, por debajo de la mayoría (66.5 %) y de la persistencia (51.5 %) | No concluyente; Estado H3 y H3-BIS-P pendientes |
+
+En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota contra el resto del sistema): ahí `b < 0` aparece por construcción cuando el total se ensancha y no se lee como «el nodo gana terreno». El marco v34 registra esta postura en su [nota de integración del 2026-12-14](papers/marco_teorico.md#nota-de-integración-2026-12-14--dominios-nuevos-y-postura-de-evidencia-release-280); ningún axioma cambia de etiqueta.
 
 ## La idea y sus límites
 
@@ -194,28 +209,39 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 
 | Dominio | Unidad | Estado en una frase |
 |---|---|---|
-| Estado (Paraguay; DNCP + MEF) | entidad compradora | H1 y H2 exploratorias (años ya vistos, sin veredicto). H3 confirmatoria preregistrada y congelada; se prueba con el release completo de 2026 posterior al 2027-01-31 |
+| Estado (Paraguay; DNCP + MEF) | entidad compradora | 372 entidades. H1 y H2 exploratorias (años ya vistos, sin veredicto): τ de Kendall 0.34–0.56 entre años; porción municipal del licitado 5.73 % en 2025 con una serie inestable (0.06 %–18.05 %). H3 confirmatoria preregistrada y congelada; se prueba con el release completo de 2026 posterior al 2027-01-31 |
 | Finanzas — BIS (flujos entre países) | país o jurisdicción contraparte | H3-BIS retro corrida una vez: no concluyente (resultado arriba). H3-BIS-P pendiente de la publicación del BIS 2026-Q4 |
-| Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro. Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
-| Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
+| Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro: R-análogo de morosidad en 143 países (81 con `b < 0`, 58 con `0 ≤ b < 1`, 4 en la banda `b ≥ 1`). Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
+| Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1: 31 meses con `R(t)`, b = 0.8234 (R² = 0.9108) en la serie completa. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
 | Energía, Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Energía tiene un borrador de preregistro sin sellar; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
 
 ## Zenodo y SSRN
 
-- **Release v2.7.5.1:** [DOI 10.5281/zenodo.23958082](https://doi.org/10.5281/zenodo.23958082) — manifiesto `zenodo_manifest_v2.7.5.1.md`, eje u con integración macro, catálogo crypto 60 pares.
-- **Archivo versionado de v2.7.1 (histórico):**
-  [DOI 10.5281/zenodo.23661819](https://doi.org/10.5281/zenodo.23661819) —
-  snapshot del release 2.7.1 (2026-10-26), contiene los preregistros de la
-  ronda 2026-10-26. El primer archivo del mismo día
-  ([10.5281/zenodo.23653089](https://doi.org/10.5281/zenodo.23653089)) quedó
-  antes de los preregistros y no los incluye. La línea del corpus de 721
-  casos sigue en
-  [10.5281/zenodo.19446521](https://doi.org/10.5281/zenodo.19446521).
-- **Sello del protocolo v2.7.4:** [DOI
-  10.5281/zenodo.23684731](https://doi.org/10.5281/zenodo.23684731). Es
-  posterior al DOI [10.5281/zenodo.23678033](https://doi.org/10.5281/zenodo.23678033)
-  de v2.7.3 e incorpora la ADENDA 5. El hash de los datos de la ventana futura
-  aún no existe y deberá sellarse antes de ejecutar la evaluación.
+- **Cita recomendada (todas las versiones):** concept DOI
+  [10.5281/zenodo.19027089](https://doi.org/10.5281/zenodo.19027089). Siempre
+  resuelve a la última versión publicada. El DOI propio de v2.8.0 lo asigna
+  Zenodo al publicar el release y se anota aquí y en `CITATION.cff` en el
+  release siguiente (no se puede conocer antes).
+- **DOIs por versión** (verificados contra la API de Zenodo el 2026-12-14; el
+  título es el que quedó registrado en Zenodo):
+
+| Versión | DOI | Fecha | Nota |
+|---|---|---|---|
+| V2.2 | [10.5281/zenodo.19131327](https://doi.org/10.5281/zenodo.19131327) | 2026-03-20 | |
+| 2.3.1 | [10.5281/zenodo.19446521](https://doi.org/10.5281/zenodo.19446521) | 2026-04-07 | Anterior a la línea de 721 casos; no es el DOI de ese corpus |
+| 2.5.0 | [10.5281/zenodo.20939219](https://doi.org/10.5281/zenodo.20939219) | 2026-06-28 | |
+| v2.7.1 (primer archivo) | [10.5281/zenodo.23653089](https://doi.org/10.5281/zenodo.23653089) | 2026-10-26 | Sin los preregistros de la ronda 2026-10-26 |
+| 2.7.1 | [10.5281/zenodo.23661819](https://doi.org/10.5281/zenodo.23661819) | 2026-10-26 | Con los preregistros; sin las ADENDAS 2–3 tardías |
+| 2.7.2 | [10.5281/zenodo.23675319](https://doi.org/10.5281/zenodo.23675319) | 2026-10-26 | Título registrado «v2.7.1» (error de metadatos) |
+| 2.7.3 | [10.5281/zenodo.23678033](https://doi.org/10.5281/zenodo.23678033) | 2026-10-26 | Sello previo a la ADENDA 5; título registrado «v2.7.1» |
+| 2.7.4 | [10.5281/zenodo.23684731](https://doi.org/10.5281/zenodo.23684731) | 2026-10-27 | Sello del protocolo con la ADENDA 5; el hash de la ventana futura aún no existe |
+| v2.7.5 | [10.5281/zenodo.23955730](https://doi.org/10.5281/zenodo.23955730) | 2026-11-04 | Título registrado «v2.7.4» (el tag se cortó antes de actualizar README y `CITATION.cff`) |
+| v2.7.5.1 | [10.5281/zenodo.23958082](https://doi.org/10.5281/zenodo.23958082) | 2026-11-04 | Mismo error de título («v2.7.4»); manifiesto `zenodo_manifest_v2.7.5.1.md` |
+
+  Desde v2.8.0 el título y la versión de Zenodo salen de
+  [`.zenodo.json`](.zenodo.json), y una prueba de CI exige que `.zenodo.json`,
+  `CITATION.cff`, `pyproject.toml` y el README declaren la misma versión
+  (y que coincida con el tag cuando lo hay).
 - **Preprint en SSRN:** [abstract 6418778](https://ssrn.com/abstract=6418778).
   El manuscrito vigente es la **r33** (2026-10-26, base v2.7.1, subida por el
   autor): añade la tela de incertidumbre integrada y los dos controles
@@ -225,7 +251,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
   [español](papers/snt_ssrn_v33.md); r32 (histórico):
   [inglés (PDF)](papers/snt_ssrn_v32_EN.pdf) ·
   [español (PDF)](papers/snt_ssrn_v32.pdf).
-- **Cita del software:** [`CITATION.cff`](CITATION.cff), con el DOI de v2.7.4
+- **Cita del software:** [`CITATION.cff`](CITATION.cff), con el concept DOI
   y el historial de identificadores publicados.
 
 ### Lo que no se presenta como hallazgo establecido

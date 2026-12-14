@@ -6,7 +6,7 @@
 > **Alcance:** este documento es el marco teórico, no el marco *de* la Shadow Node Theory. SNT es uno de sus anclajes empíricos — el que da cifras a los Axiomas 4, 5 y 10 (desde la Enmienda 2026-12-09: cifras descriptivas en 4 y 5, y un caso en 10) — y es parte del marco, no al revés. Los Axiomas 1, 2, 3, 6, 7, 8, 9 y 11 viven fuera del alcance de SNT y ahí seguirían aunque SNT no existiera.
 > **Origen:** v33 íntegra + capa de proyección (Axiomas 0.1 y 0.2) + fricción como campo sobre el volumen + cimática del colapso como extensión del Axioma 12.
 > **Linaje:** v33 = `archive/marco_teorico_v33.md` (activa hasta esta fecha; archivada al integrar v34). v34 = este archivo (`papers/marco_teorico.md`).
-> **Numeraciones independientes:** marco teórico **v34**; corpus Shadow Node Theory **v2.5.2**. No hay correspondencia entre ambas y ninguna se deriva de la otra. Una versión del marco puede avanzar sin que avance el corpus, y al revés.
+> **Numeraciones independientes:** marco teórico **v34**; release de Shadow Node Theory (software, datos y corpus de 721 casos) **2.8.0**. No hay correspondencia entre ambas y ninguna se deriva de la otra. Una versión del marco puede avanzar sin que avance el corpus, y al revés. *(Corrección 2026-12-14: esta línea decía «corpus Shadow Node Theory v2.5.2», el número vigente al integrar la v34 el 2026-09-14; no se actualizó en los releases 2.6.0 a 2.7.5.1. El cruce de la v34 contra SNT v2.5.2 queda registrado en `CHANGELOG_marco.md`.)*
 > **Tipo de cambio:** aditivo. El Axioma 0 no se toca. Ninguna cifra, dominio ni etiqueta de la v33 cambia de valor. *(Al integrar v34. Ver la Enmienda 2026-12-09, que reclasifica los Axiomas 4, 5 y 10 y mueve los conceptuales al Anexo conceptual.)*
 
 ---
@@ -228,6 +228,32 @@ Esta versión adopta que ciertas posiciones del morphospace permanecen como huec
 5. **Separación:** los axiomas CONCEPTUALES (2, 3, 4, 5, 6, 7, 9, 11 y 12) y la extensión «cimática del colapso» del Axioma 12 pasan, con su texto íntegro, a [`marco_axiomas_conceptuales.md`](marco_axiomas_conceptuales.md) (el Anexo conceptual). En este documento quedan el Axioma 0 y sus corolarios 0.1 y 0.2, los Axiomas 1 y 8 (INFRAESTRUCTURA) y el 10 (CASO). El Anexo conceptual es parte del marco, no un documento distinto en el sentido de la cláusula 4, que separa el marco del paper empírico de SNT.
 6. **Lectura de los cierres.** Las líneas de encabezado («Tipo de cambio: aditivo»), los «Cierre de versión» de la v33 y la v34 y el párrafo «En términos de SNT» de la estructura operativa describen el estado al integrar cada versión. El estado vigente de las etiquetas es el de la tabla de estatus y el de esta Enmienda.
 7. **Cláusula 1.** Donde dice que la correspondencia con SNT «solo aplica hoy a los Axiomas 4, 5 y 10», hoy aplica solo al Axioma 10, como caso.
+
+## Nota de integración 2026-12-14 — dominios nuevos y postura de evidencia (release 2.8.0)
+
+**Tipo de cambio: aditivo.** Ningún axioma cambia de texto ni de etiqueta; la versión del marco sigue siendo v34. Esta nota registra qué aporta al marco la evidencia que entra en el release 2.8.0. Las cifras empíricas viven en el repositorio de SNT y se verifican contra sus CSV con `reconstruction_real/claims.yaml`; aquí solo se citan.
+
+**1. Fricción → b (Axioma 5, en el Anexo conceptual).** La postura vigente tiene cuatro piezas y se cita completa o no se cita:
+
+| Nivel | Resultado | Lectura |
+|---|---|---|
+| Por caso (n = 714) | ρ = −0.68 | Descriptivo del agrupamiento por dominio; las filas no son observaciones independientes |
+| Por dominio | ρ = −0.556, p = 0.25 | No concluyente |
+| Nulo preregistrado con dominios nuevos sin COVID (7 dominios) | ρ = −0.131, permutación exacta p = 0.39 | No respaldada |
+| Polo sin fricción (E3, series crudas de OWID) | Robusto a la autocorrelación | Se describe; no rescata una ley general fricción → b |
+
+Fuentes: `reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md`, `MODELO_JERARQUICO_B_2026-10-26.md`, `FRICCION_POR_CASO_NPM_2026-10-26.md`. Fricción → b sigue **NO MEDIDA**; `φ` sigue postulado por dominio.
+
+**2. Disparadores abruptos.** La prueba preregistrada con disparadores codificados a ciegas (traslados de capital y Zonas Económicas Especiales de 1980) dio que el retador abrupto gana terreno más rápido que ciudades con la misma razón inicial en 8 de 8 casos (Wilcoxon unilateral p = 0.0039, que es el mínimo alcanzable con n = 8). En el mismo bloque preregistrado (2026-09-27) también se respaldaron la ortogonalidad b ⊥ Δ y el hazard positivo; no se respaldaron el hub variable ni la fricción con dominios nuevos. El resultado de disparadores es estrecho (ciudades ≥ 300 000 habitantes, sesgo de supervivencia de la fuente) y no ancla ningún axioma.
+
+**3. Dominios nuevos.** Estado (Paraguay), Finanzas—BIS, Finanzas-mundo (Banco Mundial) y Ueno (un caso) se aplicaron después de cerrar el corpus; Energía, Medios y Salud no tienen análisis. **Ninguno ancla un axioma ni cambia una etiqueta:**
+
+- Ninguno tiene resultado confirmatorio. La única hipótesis predictiva corrida (H3-BIS retro: el signo de `b` congelado frente a la dirección futura) dio 44.2 % de acierto en 206 contrapartes, por debajo de la clase mayoritaria (66.5 %) y de la persistencia (51.5 %): no concluyente. Estado H3 (release DNCP 2026 completo) y H3-BIS-P (BIS 2026-Q4) siguen pendientes.
+- Estado H1/H2 son exploratorias sobre años ya vistos; Finanzas-mundo es descriptivo y todo «visto»; Ueno es n = 1 y su umbral Roche-R es circular. Equivalen, en la convención de este marco, a infraestructura o caso, no a anclaje.
+- En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota de una unidad contra el resto del sistema). Ahí `b < 0` aparece por construcción cuando el total se ensancha o pocas unidades crecen; no se lee como «el nodo gana terreno» ni como leapfrog. Cualquier lectura de compatibilidad con los Axiomas 4, 5 o 10 que use esos `b` debe declararlo.
+- El borrador de preregistro de Energía no está sellado; mientras no lo esté, Energía no aporta ni infraestructura.
+
+**4. Qué no cambia.** El Axioma 10 sigue como CASO (n = 1); los Axiomas 1 y 8 siguen en INFRAESTRUCTURA; ANCLADO sigue sin axiomas. El siguiente paso concreto sigue siendo poblar, no proponer.
 
 ## Regla metodológica
 La versión 33 conserva la regla de v32: el marco crece por agregación estructurada y no por sustitución impulsiva. En modelado de sistemas complejos y ecológicos, los marcos útiles suelen fortalecerse integrando nuevas capas causales, no eliminando su arquitectura central cada vez que aparece una nueva observación.[cite:386][cite:387][cite:394]

@@ -45,6 +45,15 @@ restaurada en la v30).
   se borra ni se reescribe (cláusula 9). Las líneas 1–178 del marco no cambian de
   numeración. Origen: filas 17, 18, 19 y 28 de `docs/AUDITORIA_TEORIA_2026-12-08.md`.
   Si el autor quiere numerar esta enmienda como v35, el texto sirve sin cambios.
+- **2026-12-14 — Cabecera corregida y nota de integración (release 2.8.0)**, sin
+  subir la versión. La línea «Numeraciones independientes» decía «corpus Shadow
+  Node Theory v2.5.2» (vigente al integrar la v34) y ahora dice release 2.8.0, con
+  nota de la corrección; se reemplazó en la misma línea, así que las líneas 1–178
+  conservan su numeración. Nueva sección «Nota de integración 2026-12-14», aditiva:
+  fricción → b en cuatro niveles (por caso ρ = −0.68; por dominio ρ = −0.556,
+  p = 0.25; nulo preregistrado ρ = −0.131, p = 0.39; polo E3 robusto), disparadores
+  abruptos 8/8 (p = 0.0039), dominios nuevos sin anclaje de ningún axioma y lectura
+  de `b` en R-análogo. Ninguna etiqueta cambia.
 
 ## Auditoría de continuidad (junio 2026)
 
