@@ -25,7 +25,9 @@ Release que integra los dominios nuevos y la postura de evidencia de la auditor�
 
 ### Energía (Paso 3)
 
-- Sin cambios: `PREREGISTRO_ENERGIA_BORRADOR_2026-12-10.md` sigue **sin sellar** (pendientes D-02, D-LIC-2, D-LIC-3, D-LIC-4, marcas «(elección)» y alcance subnacional, §11).
+- `reconstruction_real/data/energia/owid_energy.csv` (nuevo, CC BY 4.0, 9.081.888 B, SHA-256 `9d8efc4a…6de`, igual al registrado el 2026-12-10), con `LEEME.md` y `PROCEDENCIA-owid-energy.md`; SHA-256 también en el manifiesto de evidencia. Versionado antes del sellado, sin leer valores. `.gitattributes`: `-text` para los CSV de energía (el SHA no depende del checkout).
+- `reconstruction_real/preregistro/PREREGISTRO_ENERGIA_2026-12-14.md` (nuevo): **preregistro del dominio Energía sellado** con las decisiones del Capitán del 2026-12-14 (D-02 opción (a), D-LIC-2, D-LIC-3, D-LIC-4; ventana 2019→2024, semilla 20261210, `electricity_generation_twh`, n ≥ 10; panel constante 1980–2024 como análisis principal y total con entradas como sensibilidad; orden sellado → adenda 1 → adenda 2 → una corrida → resultado; criterio de BIS/Estado más la etiqueta «no concluyente — por debajo de la línea base»). Commit de sellado sin cálculo previo. El borrador del 2026-12-10 queda como histórico, con una línea que apunta al sellado.
+- `ADENDA6_BIS_LAGUNA_CRITERIO_2026-12-14.md` y `ADENDA3_ESTADO_LAGUNA_CRITERIO_2026-12-14.md` (nuevas, informativas): el criterio de BIS y Estado junta en «no concluyente» el caso «IC95 entero por debajo de la mejor línea base»; el retro de H3-BIS ya cae ahí (IC95 0.374–0.510 frente a 0.665). Sin tocar textos sellados, veredictos ni scripts.
 
 ### Metadatos y release (Paso 4)
 
