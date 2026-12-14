@@ -966,3 +966,112 @@ claims:
     archivo: reconstruction_real/data/corpus_v7/bandas.csv
     expr: "df[(df.version == 'v7') & (df.dominio == 'E4')].estimables_ar1.iloc[0]"
     esperado: 41
+
+  # Lado a lado: cifras de v6 recalculadas por corpus_v7.py (los claims
+  # originales de v6 de arriba no cambian).
+
+  - id: corpus_v7_v6_banda_negativa
+    readme: "(v6: 187 / 432 / 102)"
+    archivo: reconstruction_real/data/snt_corpus_v7.csv
+    expr: "int((df[df.componente == 'v6'].b < 0).sum())"
+    esperado: 187
+
+  - id: corpus_v7_v6_banda_media
+    readme: "(v6: 187 / 432 / 102)"
+    archivo: reconstruction_real/data/snt_corpus_v7.csv
+    expr: "int(((df[df.componente == 'v6'].b >= 0) & (df[df.componente == 'v6'].b < 1)).sum())"
+    esperado: 432
+
+  - id: corpus_v7_v6_banda_alta
+    readme: "(v6: 187 / 432 / 102)"
+    archivo: reconstruction_real/data/snt_corpus_v7.csv
+    expr: "int((df[df.componente == 'v6'].b >= 1).sum())"
+    esperado: 102
+
+  - id: corpus_v7_v6_friccion_dominios
+    readme: "en v6 (7 dominios), ρ = −0.356, p = 0.21"
+    archivo: reconstruction_real/data/corpus_v7/friccion_dominio.csv
+    expr: "df[(df.version == 'v6') & (df.variante == 'principal (media)')].dominios.iloc[0]"
+    esperado: 7
+
+  - id: corpus_v7_v6_friccion_rho
+    readme: "en v6 (7 dominios), ρ = −0.356, p = 0.21"
+    archivo: reconstruction_real/data/corpus_v7/friccion_dominio.csv
+    expr: "df[(df.version == 'v6') & (df.variante == 'principal (media)')].rho.iloc[0]"
+    esperado: -0.356
+    decimales: 3
+
+  - id: corpus_v7_v6_friccion_p
+    readme: "en v6 (7 dominios), ρ = −0.356, p = 0.21"
+    archivo: reconstruction_real/data/corpus_v7/friccion_dominio.csv
+    expr: "df[(df.version == 'v6') & (df.variante == 'principal (media)')].p_una_cola.iloc[0]"
+    esperado: 0.21
+    decimales: 2
+
+  - id: corpus_v7_v6_friccion_rho_mediana
+    readme: "con la mediana ρ = −0.505, p = 0.13"
+    archivo: reconstruction_real/data/corpus_v7/friccion_dominio.csv
+    expr: "df[(df.version == 'v6') & (df.variante == '(a) mediana')].rho.iloc[0]"
+    esperado: -0.505
+    decimales: 3
+
+  - id: corpus_v7_v6_friccion_p_mediana
+    readme: "con la mediana ρ = −0.505, p = 0.13"
+    archivo: reconstruction_real/data/corpus_v7/friccion_dominio.csv
+    expr: "df[(df.version == 'v6') & (df.variante == '(a) mediana')].p_una_cola.iloc[0]"
+    esperado: 0.13
+    decimales: 2
+
+  - id: corpus_v7_v6_caso_rho
+    readme: "frente a −0.668 en v6 (n = 717)"
+    archivo: reconstruction_real/data/corpus_v7/friccion_caso.csv
+    expr: "df[(df.version == 'v6') & (df.variante == 'todos con fricción')].rho.iloc[0]"
+    esperado: -0.668
+    decimales: 3
+
+  - id: corpus_v7_v6_caso_n
+    readme: "frente a −0.668 en v6 (n = 717)"
+    archivo: reconstruction_real/data/corpus_v7/friccion_caso.csv
+    expr: "df[(df.version == 'v6') & (df.variante == 'todos con fricción')].n.iloc[0]"
+    esperado: 717
+
+  - id: corpus_v7_v6_caso_rho_sin_e3
+    readme: "(sin E3 en v6, −0.029)"
+    archivo: reconstruction_real/data/corpus_v7/friccion_caso.csv
+    expr: "df[(df.version == 'v6') & (df.variante == 'sin polo E3')].rho.iloc[0]"
+    esperado: -0.029
+    decimales: 3
+
+  - id: corpus_v7_v6_loo_exactitud
+    readme: "en v6, 53.4 % frente a 62.0 %"
+    archivo: reconstruction_real/data/corpus_v7/loo_forma.csv
+    expr: "df[df.version == 'v6'].exactitud.iloc[0]"
+    esperado: 53.4
+    escala: 100
+    decimales: 1
+
+  - id: corpus_v7_v6_loo_mayoritaria
+    readme: "en v6, 53.4 % frente a 62.0 %"
+    archivo: reconstruction_real/data/corpus_v7/loo_forma.csv
+    expr: "df[df.version == 'v6'].exactitud_mayoritaria.iloc[0]"
+    esperado: 62.0
+    escala: 100
+    decimales: 1
+
+  - id: corpus_v7_v6_e3_ar1_inf
+    readme: "E3: 176 a 196 de 197 estimables"
+    archivo: reconstruction_real/data/corpus_v7/bandas.csv
+    expr: "df[(df.version == 'v6') & (df.dominio == 'E3')].sig_ar1_cota_inf.iloc[0]"
+    esperado: 176
+
+  - id: corpus_v7_v6_e3_ar1_sup
+    readme: "E3: 176 a 196 de 197 estimables"
+    archivo: reconstruction_real/data/corpus_v7/bandas.csv
+    expr: "df[(df.version == 'v6') & (df.dominio == 'E3')].sig_ar1_cota_sup.iloc[0]"
+    esperado: 196
+
+  - id: corpus_v7_v6_e3_estimables
+    readme: "E3: 176 a 196 de 197 estimables"
+    archivo: reconstruction_real/data/corpus_v7/bandas.csv
+    expr: "df[(df.version == 'v6') & (df.dominio == 'E3')].estimables_ar1.iloc[0]"
+    esperado: 197
