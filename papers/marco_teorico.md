@@ -266,7 +266,7 @@ La prueba exploratoria de conmensurabilidad ([resultados](../reconstruction_real
 - Medidas con su incidencia en ventanas sobre toda la serie, las epidemias no tienen la firma.
 - La firma aparece en cualquier nivel medido en su tramo de crecimiento (B, A2, EFIPEM deflactado).
 
-**Lectura:** el polo es un efecto de medición, no un régimen. Para el Axioma 5 (Anexo conceptual) esto significa que la fricción `φ` queda **sin soporte empírico**: el polo E3 era su único apoyo. `φ` sigue postulado por dominio y fricción → b sigue **NO MEDIDA**; ninguna etiqueta cambia porque `φ` nunca estuvo anclado.
+**Lectura:** el polo es un efecto de medición, no un régimen. Para el Axioma 5 (Anexo conceptual) esto significa que la fricción `φ` queda **sin soporte empírico**: el polo E3 era casi todo su apoyo (sin E3, la correlación por caso cae a ρ = −0.116). `φ` sigue postulado por dominio y fricción → b sigue **NO MEDIDA**; ninguna etiqueta cambia porque `φ` nunca estuvo anclado.
 
 ## Regla metodológica
 La versión 33 conserva la regla de v32: el marco crece por agregación estructurada y no por sustitución impulsiva. En modelado de sistemas complejos y ecológicos, los marcos útiles suelen fortalecerse integrando nuevas capas causales, no eliminando su arquitectura central cada vez que aparece una nueva observación.[cite:386][cite:387][cite:394]

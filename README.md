@@ -156,7 +156,7 @@ Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12
 
 En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota contra el resto del sistema): ahí `b < 0` aparece por construcción cuando el total se ensancha y no se lee como «el nodo gana terreno». El marco v34 registra esta postura en su [nota de integración del 2026-12-14](papers/marco_teorico.md#nota-de-integración-2026-12-14--dominios-nuevos-y-postura-de-evidencia-release-280); ningún axioma cambia de etiqueta.
 
-**Postura de `φ` tras la prueba de conmensurabilidad (2026-12-14):** la fricción `φ` queda **sin soporte empírico**. Su único apoyo era el polo E3, y ese polo es efecto de medición: aparece solo con casos acumulados en la ventana de arranque, desaparece con la incidencia en ventanas sobre toda la serie, y la misma firma aparece en cualquier nivel medido en su tramo de crecimiento (B, A2, EFIPEM). Veredicto de la regla: mixto ([conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)).
+**Postura de `φ` tras la prueba de conmensurabilidad (2026-12-14):** la fricción `φ` queda **sin soporte empírico**. Casi todo su apoyo venía del polo E3 (sin E3, la correlación por caso cae a ρ = −0.116), y ese polo es efecto de medición: aparece solo con casos acumulados en la ventana de arranque, desaparece con la incidencia en ventanas sobre toda la serie, y la misma firma aparece en cualquier nivel medido en su tramo de crecimiento (B, A2, EFIPEM). Veredicto de la regla: mixto ([conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)).
 
 ## La idea y sus límites
 
@@ -266,7 +266,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
   temporal y agrupación por dominio.
 - `b ≥ 1` no identifica por sí solo superlinealidad ni aceleración.
 - La fricción `φ` está postulada por dominio, no medida como campo continuo, y
-  queda sin soporte empírico: su único apoyo era el polo E3, que la prueba de
+  queda sin soporte empírico: casi todo su apoyo venía del polo E3, que la prueba de
   conmensurabilidad atribuye a la medición ([conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)).
 - El eje `u` no tiene definición operativa y no se rellena con un proxy.
 - Las sombras generadas a partir de ajustes no son series observadas ni nuevas
