@@ -268,6 +268,19 @@ Estos dominios se aplicaron después de cerrar el corpus. **No suman a los 721 c
   - **Decisiones del autor, 2026-12-14:** Energía se sella sobre la maquinaria R/b/Roche sin nombrar hub (D-02, opción a); ANDE, Itaipú, EBY y el reporte OLADE, uso interno con cita y fecha de consulta, sin redistribuir (D-LIC-2); solo se declara la compilación OWID (D-LIC-3).
   - **Sigue abierto:** falta el criterio de licencia para DIGIES (dominio Salud); la sombra de Salud sigue sin dato medible. Ni la base OLADE ni los 6 CSV de SICIAP están en Drive (el autor lo confirmó el 2026-12-10; comprobado por título, contra el manifiesto de los zips y, el mismo día, abriendo `snt-datasets-salud-2026-12-04.zip`, que trae los datasets de Banco Mundial, GHO, OWID y UNICEF, el PDF de DIGIES y `siciap-alternativo/`, sin los 6 CSV; `snt-part1-core.zip`, de 21,6 MB, no se pudo abrir porque supera el límite de descarga del conector). El `informe-salud.md` de Drive concluye «datos insuficientes» ([actualización del 2026-12-10](DOMINIOS_NUEVOS_VISTO_SIN_VER_2026-12-07.md#actualización-2026-12-10--qué-hay-en-drive)).
 
+### b(t) — `b` como variable de estado (7 dominios de prueba)
+
+- **Pregunta:** si `b`, medido en ventanas sobre el nivel del nodo y con `t` absoluto, decae con la madurez (H-bt1), y si su ritmo `d` distingue dominios mejor que `b` (H-bt2). No usa `R(t)` ni mide fricción.
+- **Sello:** [preregistro](../reconstruction_real/preregistro/PREREGISTRO_BT_2026-12-14.md) y adendas 0, 1, 1b y 1c, archivados en Zenodo con v2.9.0 ([10.5281/zenodo.25228211](https://doi.org/10.5281/zenodo.25228211)) 12 minutos antes de la corrida única del 2026-12-15. La segunda corrida salió idéntica ([adenda 2](../reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md)).
+- **H-bt1: respaldada.** 6 de 7 dominios con `p` menor que su umbral calibrado α\*, y 446 de 588 nodos con `d < 0`. Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064. EE.UU. no pasa: ahí `b` sube. Brasil pasa por poco.
+- **H-bt2: no respaldada.** `d` clasifica mejor que el azar, pero peor que `b`.
+- **Exploratorio (no cambia el veredicto):**
+  - En los dominios ya vistos, `b` sube en B (mediana de `d` +0.159), A2 (+0.101) y Energía (+0.086), y baja en E3 (−0.236), E4 (−0.325) y EFIPEM (−0.127). **El decaimiento no es una propiedad general.**
+  - Donde es fuerte, bastan explicaciones simples: la ola termina (epidemias) o la adopción se satura (el 82.2 % de los países prefiere la logística en móvil).
+  - Con los nodos reales y autocorrelación de 0.8 a 0.95, 5 de 7 dominios siguen bajo 0.05, varios muy cerca del límite.
+- **Desviación declarada:** 2 de 75 ventanas de ébola terminan después del último informe. Con el corte del texto sellado ningún veredicto cambia.
+- **Salvedad principal:** los nodos comparten olas y crisis, y tanto la prueba de signos como la calibración los tratan como independientes.
+
 ## Corpus v7 (exploratorio, 2026-12-14)
 
 **Exploratorio de punta a punta:** todos los `b` ya se habían visto y la fricción de Energía, EFIPEM, Finanzas-mundo y BIS se asignó después de verlos ([protocolo](PROTOCOLO_CORPUS_V7_2026-12-14.md), commiteado antes de calcular; [resultados](../reconstruction_real/audits/RESULTADOS_CORPUS_V7_2026-12-14.md)). El corpus de 721 casos sigue siendo la referencia publicada; v7 no lo reemplaza.

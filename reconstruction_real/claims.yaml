@@ -1226,3 +1226,119 @@ claims:
     archivo: reconstruction_real/data/conmensurabilidad_polo/nodos_por_umbral.csv
     expr: "df[(df.dominio == 'E4') & (df.umbral == 1000)].nodos_candidatos.iloc[0]"
     esperado: 57
+
+  # --- b(t): resultado (adenda 2) y exploratorio -----------------------------
+  - id: bt_dominios_sig
+    readme: "6 de 7 dominios bajo su umbral calibrado"
+    archivo: reconstruction_real/data/bt/corrida/resumen_dominios.csv
+    expr: "df.sig.sum()"
+    esperado: 6
+
+  - id: bt_nodos_con_d
+    readme: "446 de 588 nodos con `d < 0`"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df.d.notna().sum()"
+    esperado: 588
+
+  - id: bt_nodos_d_neg
+    readme: "446 de 588 nodos con `d < 0`"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "(df.d < 0).sum()"
+    esperado: 446
+
+  - id: bt_mediana_d_gripe_h1n1
+    readme: "Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df[df.dominio == 'gripe_h1n1'].d.median()"
+    esperado: -0.729
+    decimales: 3
+
+  - id: bt_mediana_d_ebola
+    readme: "Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df[df.dominio == 'ebola'].d.median()"
+    esperado: -0.688
+    decimales: 3
+
+  - id: bt_mediana_d_colera_yemen
+    readme: "Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df[df.dominio == 'colera_yemen'].d.median()"
+    esperado: -0.499
+    decimales: 3
+
+  - id: bt_mediana_d_internet
+    readme: "Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df[df.dominio == 'internet'].d.median()"
+    esperado: -0.295
+    decimales: 3
+
+  - id: bt_mediana_d_movil
+    readme: "Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df[df.dominio == 'movil'].d.median()"
+    esperado: -0.642
+    decimales: 3
+
+  - id: bt_mediana_d_pib_brasil
+    readme: "Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df[df.dominio == 'pib_brasil'].d.median()"
+    esperado: -0.059
+    decimales: 3
+
+  - id: bt_mediana_d_pib_eeuu
+    readme: "Medianas de `d`: gripe −0.729, ébola −0.688, cólera −0.499, internet −0.295, móvil −0.642, PIB de Brasil −0.059 y PIB de EE.UU. +0.064"
+    archivo: reconstruction_real/data/bt/corrida/por_nodo.csv
+    expr: "df[df.dominio == 'pib_eeuu'].d.median()"
+    esperado: 0.064
+    decimales: 3
+
+  - id: bt_movil_logistica
+    readme: "el 82.2 % de los países prefiere la logística en móvil"
+    archivo: reconstruction_real/data/bt/corrida/resumen_dominios.csv
+    expr: "df[df.dominio == 'movil'].pct_prefiere_logistica.iloc[0]"
+    esperado: 82.2
+    decimales: 1
+
+  - id: bt_entrenamiento_b
+    readme: "`b` sube en B (mediana de `d` +0.159), A2 (+0.101) y Energía (+0.086)"
+    archivo: reconstruction_real/data/bt/exploratorio/entrenamiento.csv
+    expr: "df[df.dominio == 'B'].mediana_d.iloc[0]"
+    esperado: 0.159
+    decimales: 3
+
+  - id: bt_entrenamiento_a2
+    readme: "`b` sube en B (mediana de `d` +0.159), A2 (+0.101) y Energía (+0.086)"
+    archivo: reconstruction_real/data/bt/exploratorio/entrenamiento.csv
+    expr: "df[df.dominio == 'A2'].mediana_d.iloc[0]"
+    esperado: 0.101
+    decimales: 3
+
+  - id: bt_entrenamiento_energia
+    readme: "`b` sube en B (mediana de `d` +0.159), A2 (+0.101) y Energía (+0.086)"
+    archivo: reconstruction_real/data/bt/exploratorio/entrenamiento.csv
+    expr: "df[df.dominio == 'Energia'].mediana_d.iloc[0]"
+    esperado: 0.086
+    decimales: 3
+
+  - id: bt_entrenamiento_e3
+    readme: "baja en E3 (−0.236), E4 (−0.325) y EFIPEM (−0.127)"
+    archivo: reconstruction_real/data/bt/exploratorio/entrenamiento.csv
+    expr: "df[df.dominio == 'E3'].mediana_d.iloc[0]"
+    esperado: -0.236
+    decimales: 3
+
+  - id: bt_entrenamiento_efipem
+    readme: "baja en E3 (−0.236), E4 (−0.325) y EFIPEM (−0.127)"
+    archivo: reconstruction_real/data/bt/exploratorio/entrenamiento.csv
+    expr: "df[df.dominio == 'EFIPEM'].mediana_d.iloc[0]"
+    esperado: -0.127
+    decimales: 3
+
+  - id: bt_calibracion_posterior
+    readme: "Con los nodos reales y autocorrelación de 0.8 a 0.95, 5 de 7 dominios siguen bajo 0.05"
+    archivo: reconstruction_real/data/bt/exploratorio/calibracion_posterior.csv
+    expr: "df[(df.phi >= 0.8) & (df.p_calibrada < 0.05)].groupby('phi').size().min()"
+    esperado: 5

@@ -8,6 +8,17 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Resultado del preregistro b(t) (corrida única, 2026-12-15)
+
+- `reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md`. La corrida usó el script sellado (`4aa22941…`) y el DOI de v2.9.0; la segunda corrida salió idéntica byte a byte.
+  - **H-bt1 (`b` decae): respaldada**, con 6 de 7 dominios bajo su α* y 446 de 588 nodos con `d < 0`. En PIB de EE.UU. `b` sube.
+  - **H-bt2 (`d` distingue dominios mejor que `b`): no respaldada**: 26.9 % de exactitud balanceada con `d` frente a 44.4 % con `b`.
+- Desviación declarada: 2 de 75 ventanas de ébola terminan después del último informe. Con el corte del texto sellado ningún veredicto cambia.
+- Exploratorio aparte (`reconstruction_real/code/bt_exploratorio.py`): entrenamiento, logística, ruido de los residuos y calibración con los nodos reales. `b` sube en B, A2 y Energía: el decaimiento no es general.
+- Datos en `reconstruction_real/data/bt/corrida/` y `exploratorio/`. Claims `bt_*` (17, 175 → 192). Prueba `test_bt_resultado.py`, que recalcula los dos veredictos desde los CSV.
+- README (tabla de evidencia y dominios nuevos) y `docs/DOMINIOS.md`.
+- DOI de versión de 2.9.0 anotado en el README y en `CITATION.cff`: [10.5281/zenodo.25228211](https://doi.org/10.5281/zenodo.25228211). La versión sigue en 2.9.0; sin tag.
+
 ## [2.9.0] — 2026-12-15
 
 Este release incluye:

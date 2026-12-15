@@ -1,0 +1,111 @@
+{
+ "H_bt1": {
+  "alfa_calibrado": {
+   "colera_yemen": 0.004,
+   "ebola": 0.0035,
+   "gripe_h1n1": 0.013,
+   "internet": 0.0015,
+   "movil": 0.004,
+   "pib_brasil": 0.0015,
+   "pib_eeuu": 0.001
+  },
+  "crecimiento_que_acelera": false,
+  "dominios_mediana_d_pos": 1,
+  "dominios_sig": 6,
+  "regla_dominios": ">= 5 de 7 con p < alfa calibrado del dominio (adenda 1c)",
+  "respaldada": true,
+  "signos": {
+   "d_neg": 446,
+   "n": 588,
+   "p": 8.120830855170673e-38
+  }
+ },
+ "H_bt2": {
+  "azar": 0.14285714285714285,
+  "confusion_d": {
+   "colera_yemen": {
+    "colera_yemen": 0,
+    "ebola": 6,
+    "gripe_h1n1": 6,
+    "internet": 6,
+    "movil": 2,
+    "pib_brasil": 0,
+    "pib_eeuu": 0
+   },
+   "ebola": {
+    "colera_yemen": 7,
+    "ebola": 3,
+    "gripe_h1n1": 1,
+    "internet": 2,
+    "movil": 1,
+    "pib_brasil": 0,
+    "pib_eeuu": 4
+   },
+   "gripe_h1n1": {
+    "colera_yemen": 31,
+    "ebola": 3,
+    "gripe_h1n1": 3,
+    "internet": 8,
+    "movil": 2,
+    "pib_brasil": 5,
+    "pib_eeuu": 18
+   },
+   "internet": {
+    "colera_yemen": 1,
+    "ebola": 54,
+    "gripe_h1n1": 9,
+    "internet": 40,
+    "movil": 18,
+    "pib_brasil": 20,
+    "pib_eeuu": 58
+   },
+   "movil": {
+    "colera_yemen": 34,
+    "ebola": 54,
+    "gripe_h1n1": 30,
+    "internet": 31,
+    "movil": 39,
+    "pib_brasil": 5,
+    "pib_eeuu": 9
+   },
+   "pib_brasil": {
+    "colera_yemen": 0,
+    "ebola": 0,
+    "gripe_h1n1": 0,
+    "internet": 9,
+    "movil": 0,
+    "pib_brasil": 10,
+    "pib_eeuu": 8
+   },
+   "pib_eeuu": {
+    "colera_yemen": 0,
+    "ebola": 0,
+    "gripe_h1n1": 0,
+    "internet": 1,
+    "movil": 0,
+    "pib_brasil": 6,
+    "pib_eeuu": 44
+   }
+  },
+  "exactitud_balanceada_beta": 0.4440905823275405,
+  "exactitud_balanceada_d": 0.2622440835520127,
+  "p_permutacion": 0.0,
+  "respaldada": false
+ },
+ "celdas_no_numericas": 0,
+ "doi_release": "10.5281/zenodo.25228211",
+ "entradas": {
+  "bea": "e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b",
+  "colera_yemen": "c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13",
+  "ebola": "2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2",
+  "flunet": "1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7",
+  "ibge_deflactor": "e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710",
+  "ibge_pib": "aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d",
+  "wb_internet": "48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095",
+  "wb_movil": "38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3",
+  "wb_paises": "eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a"
+ },
+ "permutaciones": 2000,
+ "replicas": 2000,
+ "semilla": 20261214
+}

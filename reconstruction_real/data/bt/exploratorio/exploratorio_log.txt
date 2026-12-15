@@ -1,0 +1,99 @@
+2026-12-15 02:19:13,459 | INFO    | bt_prueba.py sha256 4aa229417874002e639673a6cb9ab835ee5af7d2a8962e76f740345cdb52f0e2
+2026-12-15 02:19:13,460 | INFO    | bt_calibracion_alfa.py sha256 4e4c74fb48c32c2cf0a94013893ba2d43107d8a84859142bbeeaff53ddf45347
+2026-12-15 02:19:13,460 | INFO    | bt_exploratorio.py sha256 6cd17f9dfea2c23b5c7a0db01cbdae86ed37b732e5088ea545baaa14ad74ec83
+2026-12-15 02:19:13,460 | INFO    | DOI del release sellado: 10.5281/zenodo.25228211
+2026-12-15 02:19:13,461 | INFO    | script sha256 4aa229417874002e639673a6cb9ab835ee5af7d2a8962e76f740345cdb52f0e2
+2026-12-15 02:19:13,461 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 02:19:13,461 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 02:19:13,464 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 02:19:13,466 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 02:19:13,466 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 02:19:13,466 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 02:19:13,466 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 02:19:13,466 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 02:19:13,466 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 02:19:13,871 | INFO    | gripe_h1n1: nodos con d 70, mediana d -0.7288, p 0.0000
+2026-12-15 02:19:15,498 | INFO    | ebola: nodos con d 18, mediana d -0.6877, p 0.0000
+2026-12-15 02:19:15,528 | INFO    | colera_yemen: nodos con d 20, mediana d -0.4993, p 0.0010
+2026-12-15 02:19:15,747 | INFO    | internet: nodos con d 200, mediana d -0.2952, p 0.0000
+2026-12-15 02:19:15,949 | INFO    | movil: nodos con d 202, mediana d -0.6418, p 0.0000
+2026-12-15 02:19:16,024 | INFO    | pib_eeuu: nodos con d 51, mediana d 0.0641, p 1.0000
+2026-12-15 02:19:16,043 | INFO    | pib_brasil: nodos con d 27, mediana d -0.0594, p 0.0010
+2026-12-15 02:19:18,424 | INFO    | H-bt1 respaldada: True; H-bt2 respaldada: False
+2026-12-15 02:19:18,557 | INFO    | residuos {'num': 1, 'dominio': 'gripe_h1n1', 'nodos_con_d': 70, 'mediana_d': -0.7288049771991992, 'p': 0.0, 'puntos_mediana': 43.0, 'sd_residuos_mediana': 1.4604535423594984, 'phi_residuos_mediana': 0.6352919649576294, 'sd_innovacion_mediana': 1.0311601110824369, 'pct_nodos_phi_mayor_08': 7.142857142857142}
+2026-12-15 02:19:20,055 | INFO    | residuos {'num': 2, 'dominio': 'ebola', 'nodos_con_d': 18, 'mediana_d': -0.687730993489065, 'p': 0.0, 'puntos_mediana': 22.0, 'sd_residuos_mediana': 1.010770170025847, 'phi_residuos_mediana': 0.09417456218138337, 'sd_innovacion_mediana': 0.957501332479395, 'pct_nodos_phi_mayor_08': 0.0}
+2026-12-15 02:19:20,083 | INFO    | residuos {'num': 3, 'dominio': 'colera_yemen', 'nodos_con_d': 20, 'mediana_d': -0.49925737460562153, 'p': 0.001, 'puntos_mediana': 33.0, 'sd_residuos_mediana': 0.8717827976455368, 'phi_residuos_mediana': 0.5403434015574442, 'sd_innovacion_mediana': 0.6283428472791581, 'pct_nodos_phi_mayor_08': 0.0}
+2026-12-15 02:19:20,274 | INFO    | residuos {'num': 4, 'dominio': 'internet', 'nodos_con_d': 200, 'mediana_d': -0.2952266991869846, 'p': 0.0, 'puntos_mediana': 30.0, 'sd_residuos_mediana': 0.4308920407186432, 'phi_residuos_mediana': 0.6998109727160191, 'sd_innovacion_mediana': 0.2791683980832751, 'pct_nodos_phi_mayor_08': 25.5}
+2026-12-15 02:19:20,464 | INFO    | residuos {'num': 5, 'dominio': 'movil', 'nodos_con_d': 202, 'mediana_d': -0.6418128824200944, 'p': 0.0, 'puntos_mediana': 32.0, 'sd_residuos_mediana': 0.6371898126877693, 'phi_residuos_mediana': 0.7688614620085501, 'sd_innovacion_mediana': 0.3866807345980189, 'pct_nodos_phi_mayor_08': 38.11881188118812}
+2026-12-15 02:19:20,538 | INFO    | residuos {'num': 6, 'dominio': 'pib_eeuu', 'nodos_con_d': 51, 'mediana_d': 0.06411801354187627, 'p': 1.0, 'puntos_mediana': 29.0, 'sd_residuos_mediana': 0.05457079904665916, 'phi_residuos_mediana': 0.6914839698678559, 'sd_innovacion_mediana': 0.041315020386021785, 'pct_nodos_phi_mayor_08': 9.803921568627452}
+2026-12-15 02:19:20,557 | INFO    | residuos {'num': 7, 'dominio': 'pib_brasil', 'nodos_con_d': 27, 'mediana_d': -0.05941706416972492, 'p': 0.001, 'puntos_mediana': 22.0, 'sd_residuos_mediana': 0.060162811130428456, 'phi_residuos_mediana': 0.5592181005296468, 'sd_innovacion_mediana': 0.05228201490382056, 'pct_nodos_phi_mayor_08': 0.0}
+2026-12-15 02:19:20,883 | INFO    | insumo covid        data/owid_covid_casos_totales.csv.gz sha256=21869b75d0e466f3e4a7d1bfc370fa1705e64e51bfb8739d561efaaa62e1473d
+2026-12-15 02:19:20,883 | INFO    | insumo mpox         data/owid_mpox_casos_totales.csv.gz sha256=bc7d9ca5476448d62fd201e07a2af5e7519cda227730e38c0c0f2bd41b3c41c0
+2026-12-15 02:19:20,883 | INFO    | insumo e3           reconstruction_real/data/dominio_E3_series_crudas.csv sha256=d3d1100c55d57b44810871c4461efeae70a338bf8e6c8401233db70b7c806177
+2026-12-15 02:19:20,883 | INFO    | insumo sep27        reconstruction_real/data/friccion_dominios_nuevos_casos.csv sha256=a6577637b9e9187ee286c64d0dcf1eace817f3065ad443170c53c2a91cdccedf
+2026-12-15 02:19:20,890 | INFO    | insumo owid_energy  reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-15 02:19:20,890 | INFO    | insumo energia_b    reconstruction_real/data/energia/h3e/congelar_2026-12-14_b_congelados.csv sha256=5e9667e98dc2672919184e1cdb8f1b22c3f2d367713983c56a55e4547aedcab6
+2026-12-15 02:19:20,890 | INFO    | insumo energia_det  reconstruction_real/data/energia/h3e/resultado_2026-12-14_detalle_principal.csv sha256=cf55a8841bd870e95178b53fb36bd65cda86fcf771099abd347e6ad00f081338
+2026-12-15 02:19:20,893 | INFO    | insumo efipem_zip   reconstruction_real/data/efipem/efipem_estatal_anual_1989_2025.zip sha256=c1d00984c1eb244805f2f3af20be291c90a4076ca3bd5f4302b96ab4e61a4cac
+2026-12-15 02:19:20,893 | INFO    | insumo finanzas     reconstruction_real/data/finanzas_mundo/finanzas-mundo-snt-valores.csv sha256=7b8d843d0ba96b215b1f0e626cb81f66f9b516428bbb8fdf4eb26879f897e18b
+2026-12-15 02:19:20,893 | INFO    | insumo wb_npl       reconstruction_real/data/corpus_v7/wb_FB.AST.NPER.ZS_2010_2024_2026-12-14.json.gz sha256=13451cb8bc22d843060c98f681d3756ef8172969649dd857edf2272b9eac7c23
+2026-12-15 02:19:20,893 | INFO    | insumo wb_paises    reconstruction_real/data/corpus_v7/wb_paises_2026-12-14.json.gz sha256=44ac615da80ab54c5b0bbbba5bf9a5320cfc472bcf318fcfcb4c0510cac1cba7
+2026-12-15 02:19:20,894 | INFO    | insumo maddison     data/maddison_mpd2020.csv sha256=1c0b15ae4b78d54134d3c781e361784ee06c8519762ca6ceb45ef65fc31d54c0
+2026-12-15 02:19:20,894 | INFO    | insumo b_pares      reconstruction_real/data/dominio_B_corregido_ar1_v32.csv sha256=28f76810af93962790449a180402009251bcbc285b3d386f2d83d2f4c63c642d
+2026-12-15 02:19:20,895 | INFO    | insumo wup          data/wup2018_aglomeraciones_1950_2018.csv.gz sha256=8eb47691607e7e9a3cafb0c3049d3dff51b4c6bd8c1927c8eb11398baf2d0665
+2026-12-15 02:19:20,895 | INFO    | insumo inpc         reconstruction_real/data/conmensurabilidad_polo/inegi_inpc_indicador_mensual_csv_2026-12-14.zip sha256=dc1aeb86aed8bfcbbc4661a3da385b67fb074f8d5c62bd53df22752d54ae24af
+2026-12-15 02:19:20,904 | INFO    | OWID verificado: /home/deamon/snt-integracion/reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de
+2026-12-15 02:19:21,070 | INFO    | lectura (max_anio_valores=2024): {'filas': 19494, 'fuera_rango': 8562, 'vacias': 3315, 'con_dato': 7617, 'valores_leidos': 6487, 'celdas_no_convertidas': 5, 'duplicadas': 0}
+2026-12-15 02:19:21,073 | INFO    | Energía: 192 nodos
+2026-12-15 02:19:21,076 | INFO    | zip verificado: /home/deamon/snt-integracion/reconstruction_real/data/efipem/efipem_estatal_anual_1989_2025.zip sha256=c1d00984c1eb244805f2f3af20be291c90a4076ca3bd5f4302b96ab4e61a4cac
+2026-12-15 02:19:21,236 | INFO    | archivos de cifras: 37; filas: 260055; años 1989-2025; entidades: 31
+2026-12-15 02:19:21,252 | INFO    | filas por CATEGORIA: {'Partida Genérica': 137590, 'Concepto': 52842, 'Subpartida Genérica': 47885, 'Capítulo': 19444, 'Tema': 2294}
+2026-12-15 02:19:21,266 | INFO    | nivel Tema: Total de ingresos == Total de egresos en 1147 de 1147 entidad-años
+2026-12-15 02:19:21,289 | INFO    | INPC: 259 meses (2003-01-01 a 2024-07-01); años completos 2003-2023
+2026-12-15 02:19:21,292 | INFO    | EFIPEM: 31 estados
+2026-12-15 02:19:21,301 | INFO    | Finanzas-mundo: 143 nodos
+2026-12-15 02:19:21,752 | INFO    | A2: 1704 de 1704 pares del corpus
+2026-12-15 02:19:21,755 | INFO    | Maddison: data/maddison_mpd2020.csv | SHA-256 1c0b15ae4b78d54134d3c781e361784ee06c8519762ca6ceb45ef65fc31d54c0
+2026-12-15 02:19:21,758 | INFO    | PIB per cápita <= 0 descartado (no admite log): 2 filas (United Arab Emirates)
+2026-12-15 02:19:24,298 | INFO    | entrenamiento {'dominio': 'E3', 'tipo': 'semanal', 'calendario': '2020-SE01 a 2024-SE33', 'nodos_leidos': 238, 'nodos_con_d': 222, 'mediana_d': -0.2360315402392825, 'pct_d_neg': 87.38738738738738, 'p_sin_calibrar': 0.0, 'mediana_beta': -0.38868149672763963, 'pct_prefiere_logistica': 48.1981981981982}
+2026-12-15 02:19:24,366 | INFO    | entrenamiento {'dominio': 'E4', 'tipo': 'semanal', 'calendario': '2022-SE17 a 2026-SE18', 'nodos_leidos': 144, 'nodos_con_d': 43, 'mediana_d': -0.3253029155545502, 'pct_d_neg': 74.4186046511628, 'p_sin_calibrar': 0.0, 'mediana_beta': -0.4977257422808552, 'pct_prefiere_logistica': 23.25581395348837}
+2026-12-15 02:19:24,491 | INFO    | entrenamiento {'dominio': 'B', 'tipo': 'anual', 'calendario': '1950 a 2018', 'nodos_leidos': 89, 'nodos_con_d': 89, 'mediana_d': 0.15861302131975485, 'pct_d_neg': 6.741573033707865, 'p_sin_calibrar': 1.0, 'mediana_beta': 0.43822086022208195, 'pct_prefiere_logistica': 91.01123595505618}
+2026-12-15 02:19:26,689 | INFO    | entrenamiento {'dominio': 'A2', 'tipo': 'anual', 'calendario': '1950 a 2018', 'nodos_leidos': 1704, 'nodos_con_d': 1704, 'mediana_d': 0.10099192834107446, 'pct_d_neg': 12.969483568075118, 'p_sin_calibrar': 1.0, 'mediana_beta': 0.7298924095871886, 'pct_prefiere_logistica': 98.70892018779342}
+2026-12-15 02:19:26,872 | INFO    | entrenamiento {'dominio': 'Energia', 'tipo': 'anual', 'calendario': '2000 a 2024', 'nodos_leidos': 192, 'nodos_con_d': 192, 'mediana_d': 0.08607629560746237, 'pct_d_neg': 28.645833333333332, 'p_sin_calibrar': 1.0, 'mediana_beta': 0.2255340525245961, 'pct_prefiere_logistica': 82.29166666666666}
+2026-12-15 02:19:26,892 | INFO    | entrenamiento {'dominio': 'EFIPEM', 'tipo': 'anual', 'calendario': '2003 a 2023', 'nodos_leidos': 31, 'nodos_con_d': 31, 'mediana_d': -0.12679372630453467, 'pct_d_neg': 96.7741935483871, 'p_sin_calibrar': 0.0, 'mediana_beta': 0.2648662031922573, 'pct_prefiere_logistica': 96.7741935483871}
+2026-12-15 02:19:26,895 | INFO    | entrenamiento {'dominio': 'Finanzas-mundo', 'tipo': 'anual', 'calendario': '2010 a 2024', 'nodos_leidos': 143, 'nodos_con_d': 0, 'mediana_d': nan, 'pct_d_neg': nan, 'p_sin_calibrar': nan, 'mediana_beta': nan, 'pct_prefiere_logistica': nan}
+2026-12-15 02:36:52,909 | INFO    | calibración {"num": 1, "dominio": "gripe_h1n1", "phi": 0.3, "nodos": 70, "sim": 2000, "rechazo_alfa_estrella": 0.0255, "alfa_estrella": 0.013, "p_observada": 0.0, "p_calibrada": 0.002}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 1, "dominio": "gripe_h1n1", "phi": 0.5, "nodos": 70, "sim": 2000, "rechazo_alfa_estrella": 0.038, "alfa_estrella": 0.013, "p_observada": 0.0, "p_calibrada": 0.0005}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 1, "dominio": "gripe_h1n1", "phi": 0.8, "nodos": 70, "sim": 2000, "rechazo_alfa_estrella": 0.0665, "alfa_estrella": 0.013, "p_observada": 0.0, "p_calibrada": 0.015}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 1, "dominio": "gripe_h1n1", "phi": 0.9, "nodos": 70, "sim": 2000, "rechazo_alfa_estrella": 0.0715, "alfa_estrella": 0.013, "p_observada": 0.0, "p_calibrada": 0.012}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 1, "dominio": "gripe_h1n1", "phi": 0.95, "nodos": 70, "sim": 2000, "rechazo_alfa_estrella": 0.086, "alfa_estrella": 0.013, "p_observada": 0.0, "p_calibrada": 0.0155}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 2, "dominio": "ebola", "phi": 0.3, "nodos": 18, "sim": 2000, "rechazo_alfa_estrella": 0.017, "alfa_estrella": 0.0035, "p_observada": 0.0, "p_calibrada": 0.003}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 2, "dominio": "ebola", "phi": 0.5, "nodos": 18, "sim": 2000, "rechazo_alfa_estrella": 0.0275, "alfa_estrella": 0.0035, "p_observada": 0.0, "p_calibrada": 0.003}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 2, "dominio": "ebola", "phi": 0.8, "nodos": 18, "sim": 2000, "rechazo_alfa_estrella": 0.055, "alfa_estrella": 0.0035, "p_observada": 0.0, "p_calibrada": 0.02}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 2, "dominio": "ebola", "phi": 0.9, "nodos": 18, "sim": 2000, "rechazo_alfa_estrella": 0.06, "alfa_estrella": 0.0035, "p_observada": 0.0, "p_calibrada": 0.022}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 2, "dominio": "ebola", "phi": 0.95, "nodos": 18, "sim": 2000, "rechazo_alfa_estrella": 0.079, "alfa_estrella": 0.0035, "p_observada": 0.0, "p_calibrada": 0.0355}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 3, "dominio": "colera_yemen", "phi": 0.3, "nodos": 20, "sim": 2000, "rechazo_alfa_estrella": 0.015, "alfa_estrella": 0.004, "p_observada": 0.001, "p_calibrada": 0.0065}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 3, "dominio": "colera_yemen", "phi": 0.5, "nodos": 20, "sim": 2000, "rechazo_alfa_estrella": 0.0235, "alfa_estrella": 0.004, "p_observada": 0.001, "p_calibrada": 0.0105}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 3, "dominio": "colera_yemen", "phi": 0.8, "nodos": 20, "sim": 2000, "rechazo_alfa_estrella": 0.058, "alfa_estrella": 0.004, "p_observada": 0.001, "p_calibrada": 0.0375}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 3, "dominio": "colera_yemen", "phi": 0.9, "nodos": 20, "sim": 2000, "rechazo_alfa_estrella": 0.067, "alfa_estrella": 0.004, "p_observada": 0.001, "p_calibrada": 0.0465}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 3, "dominio": "colera_yemen", "phi": 0.95, "nodos": 20, "sim": 2000, "rechazo_alfa_estrella": 0.064, "alfa_estrella": 0.004, "p_observada": 0.001, "p_calibrada": 0.043}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 4, "dominio": "internet", "phi": 0.3, "nodos": 200, "sim": 2000, "rechazo_alfa_estrella": 0.0055, "alfa_estrella": 0.0015, "p_observada": 0.0, "p_calibrada": 0.0015}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 4, "dominio": "internet", "phi": 0.5, "nodos": 200, "sim": 2000, "rechazo_alfa_estrella": 0.018, "alfa_estrella": 0.0015, "p_observada": 0.0, "p_calibrada": 0.006}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 4, "dominio": "internet", "phi": 0.8, "nodos": 200, "sim": 2000, "rechazo_alfa_estrella": 0.043, "alfa_estrella": 0.0015, "p_observada": 0.0, "p_calibrada": 0.027}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 4, "dominio": "internet", "phi": 0.9, "nodos": 200, "sim": 2000, "rechazo_alfa_estrella": 0.0715, "alfa_estrella": 0.0015, "p_observada": 0.0, "p_calibrada": 0.047}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 4, "dominio": "internet", "phi": 0.95, "nodos": 200, "sim": 2000, "rechazo_alfa_estrella": 0.0725, "alfa_estrella": 0.0015, "p_observada": 0.0, "p_calibrada": 0.048}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 5, "dominio": "movil", "phi": 0.3, "nodos": 202, "sim": 2000, "rechazo_alfa_estrella": 0.0135, "alfa_estrella": 0.004, "p_observada": 0.0, "p_calibrada": 0.0005}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 5, "dominio": "movil", "phi": 0.5, "nodos": 202, "sim": 2000, "rechazo_alfa_estrella": 0.0225, "alfa_estrella": 0.004, "p_observada": 0.0, "p_calibrada": 0.0075}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 5, "dominio": "movil", "phi": 0.8, "nodos": 202, "sim": 2000, "rechazo_alfa_estrella": 0.068, "alfa_estrella": 0.004, "p_observada": 0.0, "p_calibrada": 0.0265}
+2026-12-15 02:36:52,910 | INFO    | calibración {"num": 5, "dominio": "movil", "phi": 0.9, "nodos": 202, "sim": 2000, "rechazo_alfa_estrella": 0.0895, "alfa_estrella": 0.004, "p_observada": 0.0, "p_calibrada": 0.049}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 5, "dominio": "movil", "phi": 0.95, "nodos": 202, "sim": 2000, "rechazo_alfa_estrella": 0.095, "alfa_estrella": 0.004, "p_observada": 0.0, "p_calibrada": 0.0475}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 6, "dominio": "pib_eeuu", "phi": 0.3, "nodos": 51, "sim": 2000, "rechazo_alfa_estrella": 0.0055, "alfa_estrella": 0.001, "p_observada": 1.0, "p_calibrada": 1.0}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 6, "dominio": "pib_eeuu", "phi": 0.5, "nodos": 51, "sim": 2000, "rechazo_alfa_estrella": 0.014, "alfa_estrella": 0.001, "p_observada": 1.0, "p_calibrada": 1.0}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 6, "dominio": "pib_eeuu", "phi": 0.8, "nodos": 51, "sim": 2000, "rechazo_alfa_estrella": 0.0395, "alfa_estrella": 0.001, "p_observada": 1.0, "p_calibrada": 1.0}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 6, "dominio": "pib_eeuu", "phi": 0.9, "nodos": 51, "sim": 2000, "rechazo_alfa_estrella": 0.059, "alfa_estrella": 0.001, "p_observada": 1.0, "p_calibrada": 1.0}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 6, "dominio": "pib_eeuu", "phi": 0.95, "nodos": 51, "sim": 2000, "rechazo_alfa_estrella": 0.053, "alfa_estrella": 0.001, "p_observada": 1.0, "p_calibrada": 1.0}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 7, "dominio": "pib_brasil", "phi": 0.3, "nodos": 27, "sim": 2000, "rechazo_alfa_estrella": 0.0115, "alfa_estrella": 0.0015, "p_observada": 0.001, "p_calibrada": 0.0115}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 7, "dominio": "pib_brasil", "phi": 0.5, "nodos": 27, "sim": 2000, "rechazo_alfa_estrella": 0.0245, "alfa_estrella": 0.0015, "p_observada": 0.001, "p_calibrada": 0.0245}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 7, "dominio": "pib_brasil", "phi": 0.8, "nodos": 27, "sim": 2000, "rechazo_alfa_estrella": 0.05, "alfa_estrella": 0.0015, "p_observada": 0.001, "p_calibrada": 0.05}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 7, "dominio": "pib_brasil", "phi": 0.9, "nodos": 27, "sim": 2000, "rechazo_alfa_estrella": 0.056, "alfa_estrella": 0.0015, "p_observada": 0.001, "p_calibrada": 0.056}
+2026-12-15 02:36:52,911 | INFO    | calibración {"num": 7, "dominio": "pib_brasil", "phi": 0.95, "nodos": 27, "sim": 2000, "rechazo_alfa_estrella": 0.0765, "alfa_estrella": 0.0015, "p_observada": 0.001, "p_calibrada": 0.0765}
