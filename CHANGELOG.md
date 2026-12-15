@@ -14,7 +14,7 @@ Este release incluye:
 
 - el corpus v7, exploratorio;
 - la prueba de conmensurabilidad del polo (el polo es efecto de medición; `φ` queda sin soporte empírico) y la corrección de texto correspondiente;
-- el preregistro b(t), sellado con sus adendas 0 y 1 y **sin ningún resultado**.
+- el preregistro b(t), sellado con sus adendas 0, 1 y 1b y **sin ningún resultado**.
 
 El release existe para que el sello del preregistro b(t) tenga un DOI de Zenodo antes de calcular nada en los dominios de prueba (preregistro §7). La corrida única exige ese DOI (`bt_prueba.py correr --doi`).
 
@@ -51,7 +51,20 @@ El release existe para que el sello del preregistro b(t) tenga un DOI de Zenodo 
 - Datos en `reconstruction_real/data/bt/` (`fuentes/`, `estructura/`, `LEEME.md`).
 - Pruebas:
   - `test_bt_prueba.py`, sobre los archivos reales: el modo estructura no convierte ningún valor (guardia sobre `Celda.valor()`, con un control); también comprueba los SHA y que la corrida exige el DOI.
-  - `test_bt_maquinaria.py`, con series construidas: comprueba la aritmética y corre `correr` de punta a punta, dos veces, con el mismo resultado.
+  - `test_bt_maquinaria.py`, con **datos reales de entrenamiento ya vistos** (E3 de OWID por semana ISO; B de Maddison 1950–2018): corre `correr` de punta a punta dos veces con el mismo resultado y comprueba en nodos reales el nacimiento, las ventanas, que `b_k` es la pendiente OLS y que el nulo está centrado. No reporta ningún `d` de entrenamiento. Las demás pruebas usan solo vectores explícitos.
+- `ADENDA1B_BT_PRUEBAS_Y_CALIBRACION_2026-12-14.md`, a pedido del Capitán antes del push:
+  - la prueba de punta a punta pasa de series construidas a datos reales de entrenamiento;
+  - registra el SHA nuevo de la prueba y su diff (`ADENDA1B_BT_diff_pruebas_2026-12-14.patch`);
+  - el script sellado no cambió (SHA `4404600f…`, diff vacío).
+- `docs/SIMULACION_CALIBRACION_BT_2026-12-14.md` y `reconstruction_real/code/bt_calibracion_simulada.py`: **simulación de calibración del método, con series construidas. No es dato ni resultado** y está fuera de claims.
+  - El nulo de bloques de H-bt1 está cerca de lo nominal en series semanales (6 %).
+  - Es liberal en series anuales cortas con autocorrelación (≈ 14 % a nivel 0.05 con 22–30 puntos y φ = 0.5).
+  - Se declara como limitación antes de la corrida; el método sellado no cambia.
+- Adenda 0, §5 añadido:
+  - el Capitán pidió el cambio porque los datos de la OPS no se podían descargar;
+  - Claude eligió los sustitutos por disponibilidad, sin ver valores;
+  - FluNet cuenta muestras confirmadas por laboratorio, que dependen del esfuerzo de prueba de cada país;
+  - ébola y cólera son nodos subnacionales.
 - Todavía no hay ningún resultado de b(t). La corrida va después del release v2.9.0 (§7).
 
 ### Corrección tras la prueba de conmensurabilidad del polo (solo texto)

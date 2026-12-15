@@ -1,12 +1,30 @@
 #!/usr/bin/env python3
-"""Aritmética de bt_prueba con series construidas (preregistro b(t), adenda 1 §5).
+"""Maquinaria de bt_prueba sobre datos REALES de entrenamiento ya vistos
+(preregistro b(t) §2; adenda 1b).
 
-Estas series no son datos ni sostienen ningún claim. Sirven para comprobar,
-antes de sellar el script, que las ventanas, `d`, el bootstrap, la prueba de
-signos y el clasificador hacen lo que dice el preregistro, y que el modo
-`correr` llega al final sin leer ningún archivo de los dominios de prueba
-(los lectores se sustituyen por dominios construidos aquí).
+La corrida de punta a punta usa dos dominios de entrenamiento versionados:
+- E3: COVID-19, OWID, casos totales por país, acumulado diario. Se lleva a
+  semanas ISO 2020-SE01 a 2022-SE52 con la regla de fuentes acumuladas.
+- B: PIB per cápita de Maddison 2020 por país, 1950–2018.
+
+Ninguno es un dominio de prueba. Esta prueba comprueba solo la mecánica:
+- reproducibilidad;
+- exclusiones y conteos;
+- nacimiento;
+- que `b_k` es la pendiente OLS de su ventana;
+- que el nulo del bootstrap está centrado en `d = 0`.
+
+No guarda ni reporta ningún `d` ni ningún veredicto de entrenamiento. Eso es
+§5.3, exploratorio, y va en la Adenda 2.
+
+Las únicas otras pruebas usan vectores explícitos de pocos elementos (prueba
+de signos, desempate del centroide, índices de bloque, celdas), no series. La
+simulación de calibración del método está aparte, en
+`docs/SIMULACION_CALIBRACION_BT_2026-12-14.md`, y no es dato ni resultado.
 """
+import csv
+import gzip
+import io
 import json
 import math
 import os
@@ -16,46 +34,19 @@ import numpy as np
 import pytest
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
 sys.path.insert(0, os.path.join(AQUI, "..", "code"))
 import bt_prueba as bt  # noqa: E402
 
-
-def test_ventanas_completas_y_minimo_de_puntos():
-    t = np.arange(1, 21, dtype=float)
-    logy = np.log(t)
-    pos, ks, W = bt.disenio(t, logy, "semanal")  # ancho 9, paso 4: [0,9) [4,13) [8,17)
-    assert list(ks) == [0, 1, 2]
-    logy[[4, 5, 6]] = np.nan  # la ventana 0 queda con 6 < 7 puntos; la 1 también
-    pos, ks, W = bt.disenio(t, logy, "semanal")
-    assert list(ks) == [2]
+E3_OWID = ("data/owid_covid_casos_totales.csv.gz",
+           "21869b75d0e466f3e4a7d1bfc370fa1705e64e51bfb8739d561efaaa62e1473d")
+B_MADDISON = ("data/maddison_mpd2020.csv",
+              "1c0b15ae4b78d54134d3c781e361784ee06c8519762ca6ceb45ef65fc31d54c0")
+E3_PERIODO = ((2020, 1), (2022, 52))
+B_ANIOS = (1950, 2018)
 
 
-def test_d_es_cero_en_una_ley_de_potencia_y_negativo_si_b_decae():
-    t = np.arange(1, 41, dtype=float)
-    d0, n0 = bt.d_de(t, 0.3 + 1.7 * np.log(t), "semanal")
-    assert n0 == 8 and abs(d0) < 1e-10
-    d1, _ = bt.d_de(t, 3.0 * np.log(t) - 0.03 * t * np.log(t), "semanal")
-    assert d1 < 0
-
-
-def test_b_k_es_la_pendiente_ols_de_la_ventana():
-    t = np.arange(1, 31, dtype=float)
-    logy = np.sqrt(t)
-    pos, ks, W = bt.disenio(t, logy, "semanal")
-    b = W @ logy[pos]
-    for k, bk in zip(ks, b):
-        lo = int(k) * 4
-        sel = slice(lo, lo + 9)
-        assert bk == pytest.approx(np.polyfit(np.log(t[sel]), logy[sel], 1)[0])
-
-
-def test_bloques_moviles():
-    idx, L = bt.bloques(np.random.default_rng(1), 27, 5)
-    assert L == 3 and idx.shape == (5, 27)
-    for fila in idx:
-        for j in range(0, 27, L):  # cada bloque son L índices consecutivos
-            assert list(np.diff(fila[j:j + L])) == [1] * (L - 1)
-
+# ------------------------------------------------- vectores explícitos
 
 def test_prueba_de_signos_exacta():
     assert bt.prueba_signos([-1, -2, -3]) == (3, 3, 1 / 8)
@@ -73,88 +64,154 @@ def test_centroide_empate_al_dominio_de_menor_numero():
                             ["a", "b", "x"])[0] == "a"
 
 
+def test_bloques_moviles():
+    idx, L = bt.bloques(np.random.default_rng(1), 27, 5)
+    assert L == 3 and idx.shape == (5, 27)
+    for fila in idx:
+        for j in range(0, 27, L):  # cada bloque son L índices consecutivos
+            assert list(np.diff(fila[j:j + L])) == [1] * (L - 1)
+
+
 def test_celda_no_numerica_es_faltante():
     bt.Celda.no_numericas = 0
     assert math.isnan(bt.Celda("n/d").valor()) and bt.Celda.no_numericas == 1
     assert bt.Celda("1,250").valor() == 1250.0
 
 
-# ------------------------------------------------- corrida de punta a punta
+# ------------------------------------------------- datos reales de entrenamiento
 
-def _nodo(nombre, celdas, acumulado=False):
-    n = {"nombre": nombre, "celdas": {p: bt.Celda(v) for p, v in celdas.items()}}
-    if acumulado:
-        n["acumulado"] = True
-    return n
+def _ruta(rel_sha):
+    return os.path.join(RAIZ, rel_sha[0])
 
 
-def _dominios_construidos():
-    cal_s = bt.calendario_iso((2020, 1), (2020, 40))
-    cal_a = list(range(1990, 2030))
-    t = np.arange(1, 41, dtype=float)
+def _verificar(rel_sha):
+    assert bt.sha256(_ruta(rel_sha)) == rel_sha[1], rel_sha[0]
 
-    def txt(v):
-        return "%.6f" % v
 
-    semanal = {
-        "P": _nodo("potencia", {p: txt(200 * t[i] ** 1.5) for i, p in enumerate(cal_s)}),
-        "D": _nodo("decae", {p: txt(150 * math.exp(3 * math.log(t[i]) - 0.03 * t[i] * math.log(t[i])))
-                             for i, p in enumerate(cal_s)}),
-        "V": _nodo("vacío", {p: "" for p in cal_s}),
-    }
-    semanal["D"]["celdas"][cal_s[20]] = bt.Celda("n/d")
-    acum = {
-        "A": _nodo("acumulado", {p: txt(100 * t[i] ** 2.2) for i, p in enumerate(cal_s) if i != 7},
-                   acumulado=True),
-        "B": _nodo("acumulado 2", {p: txt(120 * t[i] ** 2.0) for i, p in enumerate(cal_s)},
-                   acumulado=True),
-    }
-    anual = {
-        "X": _nodo("x", {a: txt(5 * t[i] ** 0.8) for i, a in enumerate(cal_a)}),
-        "Y": _nodo("y", {a: txt(7 * t[i] ** 1.1) for i, a in enumerate(cal_a)}),
-    }
-    return {"s": (semanal, {"Z": "agregado"}), "c": (acum, {}), "a": (anual, {})}
+def leer_e3():
+    """OWID: acumulado diario por país -> último informe de cada semana ISO.
+    Los agregados de OWID (código OWID_…) y las filas sin código quedan fuera."""
+    _verificar(E3_OWID)
+    with gzip.open(_ruta(E3_OWID), "rt", encoding="utf-8") as fh:
+        r = csv.DictReader(fh)
+        reg, nombres, excluidos = {}, {}, {}
+        for i, f in enumerate(r):
+            iso = f["iso_code"].strip()
+            if not iso or iso.startswith("OWID_"):
+                excluidos[iso or f["location"]] = "agregado de OWID"
+                continue
+            nombres[iso] = f["location"]
+            fecha = bt.dt.date.fromisoformat(f["date"])
+            reg.setdefault(iso, []).append((fecha, i, bt.Celda(f["total_cases"])))
+    nodos = {c: {"nombre": nombres[c], "celdas": bt._acumulado_semanal(r), "acumulado": True}
+             for c, r in reg.items()}
+    return nodos, excluidos
+
+
+def leer_b():
+    """Maddison 2020: PIB per cápita por país, años 1950–2018."""
+    _verificar(B_MADDISON)
+    with open(_ruta(B_MADDISON), encoding="utf-8") as fh:
+        texto = fh.read()
+    nodos = {}
+    for f in csv.DictReader(io.StringIO(texto)):
+        a = int(f["Year"])
+        if not (B_ANIOS[0] <= a <= B_ANIOS[1]):
+            continue
+        n = nodos.setdefault(f["Code"].strip(), {"nombre": f["Entity"], "celdas": {}})
+        n["celdas"][a] = bt.Celda(f["GDP per capita"])
+    return nodos, {}
+
+
+@pytest.fixture(scope="module")
+def entrenamiento():
+    return {"e3": leer_e3(), "b": leer_b()}
 
 
 @pytest.fixture
-def construidos(monkeypatch):
-    doms = _dominios_construidos()
-    monkeypatch.setattr(bt, "DOMINIOS", [(1, "s", "s", "semanal"), (2, "c", "c", "semanal"),
-                                         (3, "a", "a", "anual")])
-    monkeypatch.setattr(bt, "PERIODO_SEMANAL", {"s": ((2020, 1), (2020, 40)),
-                                                "c": ((2020, 1), (2020, 40))})
-    monkeypatch.setattr(bt, "LECTORES", {k: (lambda v=v: v) for k, v in doms.items()})
-    monkeypatch.setattr(bt, "ENTRADAS_DOMINIO", {k: [] for k in doms})
+def dominios_entrenamiento(monkeypatch, entrenamiento):
+    monkeypatch.setattr(bt, "DOMINIOS", [(1, "e3", "E3 COVID-19 (OWID)", "semanal"),
+                                         (2, "b", "B PIB per cápita (Maddison)", "anual")])
+    monkeypatch.setattr(bt, "PERIODO_SEMANAL", {"e3": E3_PERIODO})
+    monkeypatch.setattr(bt, "LECTORES", {k: (lambda v=v: v) for k, v in entrenamiento.items()})
+    monkeypatch.setattr(bt, "ENTRADAS_DOMINIO", {k: [] for k in entrenamiento})
     monkeypatch.setattr(bt, "leer_deflactor_ibge", lambda: {})
-    monkeypatch.setattr(bt, "REPLICAS", 50)
-    monkeypatch.setattr(bt, "PERMUTACIONES", 50)
+    monkeypatch.setattr(bt, "REPLICAS", 100)
+    monkeypatch.setattr(bt, "PERMUTACIONES", 100)
 
 
 def _correr(salida):
     assert bt.main(["correr", "--salida", str(salida), "--doi", "10.5281/zenodo.0"]) == 0
-    for f in ("por_nodo.csv", "por_ventana.csv", "resumen_dominios.csv", "corrida_log.txt"):
-        assert (salida / f).exists()
     with open(salida / "resultado.json", encoding="utf-8") as fh:
-        return json.load(fh)
+        res = json.load(fh)
+    filas = {}
+    for nombre in ("por_nodo", "por_ventana", "resumen_dominios"):
+        with open(salida / (nombre + ".csv"), encoding="utf-8") as fh:
+            filas[nombre] = list(csv.DictReader(fh))
+    return res, filas
 
 
-def test_correr_de_punta_a_punta_y_reproducible(construidos, tmp_path):
-    r1 = _correr(tmp_path / "c1")
-    r2 = _correr(tmp_path / "c2")
-    assert r1 == r2
-    assert r1["celdas_no_numericas"] == 1
-    assert set(r1["H_bt2"]["confusion_d"]) == {"s", "c", "a"}
-    import csv
-    with open(tmp_path / "c1" / "por_nodo.csv", encoding="utf-8") as fh:
-        filas = {(f["dominio"], f["nodo"]): f for f in csv.DictReader(fh)}
-    assert abs(float(filas[("s", "P")]["d"])) < 1e-10
-    assert float(filas[("s", "D")]["d"]) < 0
-    assert filas[("s", "V")]["excluido"] == "sin nacimiento"
-    assert filas[("s", "Z")]["excluido"] == "agregado"
-    assert filas[("s", "D")]["es_hub"] == "1"  # mayor suma del nivel en el periodo
-    # acumulado: la incidencia de la semana 1 y las vecinas del hueco faltan
-    assert filas[("c", "A")]["nacimiento"] == "2020-SE02"
-    with open(tmp_path / "c1" / "resumen_dominios.csv", encoding="utf-8") as fh:
-        res = {f["dominio"]: f for f in csv.DictReader(fh)}
-    assert res["s"]["nodos_con_dato"] == "2" and res["s"]["nodos_con_d"] == "2"
-    assert res["s"]["celdas_no_numericas"] == "1"
+def test_correr_con_entrenamiento_real(dominios_entrenamiento, entrenamiento, tmp_path):
+    r1, f1 = _correr(tmp_path / "c1")
+    r2, f2 = _correr(tmp_path / "c2")
+    # reproducible: mismos resultados y mismas tablas en dos corridas
+    assert r1 == r2 and f1 == f2
+    assert set(r1["H_bt2"]["confusion_d"]) == {"e3", "b"}
+
+    nodos = {(f["dominio"], f["nodo"]): f for f in f1["por_nodo"]}
+    resumen = {f["dominio"]: f for f in f1["resumen_dominios"]}
+    for dom, (lect, excl) in entrenamiento.items():
+        s = resumen[dom]
+        # conteos coherentes: incluidos + excluidos = leídos (+ los que el lector saca)
+        assert int(s["nodos_leidos"]) == len(lect)
+        assert int(s["excluidos_lector"]) == len(excl)
+        assert (int(s["nodos_con_d"]) + int(s["excluidos_sin_nacimiento"])
+                + int(s["excluidos_ventanas"])) == len(lect)
+        assert int(s["nodos_con_d"]) > 0
+        assert sum(int(f["es_hub"] or 0) for f in f1["por_nodo"] if f["dominio"] == dom) == 1
+    assert nodos[("e3", "OWID_WRL")]["excluido"] == "agregado de OWID"
+
+    # todo nodo incluido tiene ≥ 3 ventanas válidas y d, β finitos
+    for f in f1["por_nodo"]:
+        if f.get("excluido"):
+            continue
+        assert int(f["ventanas_validas"]) >= bt.MIN_VENTANAS
+        assert math.isfinite(float(f["d"])) and math.isfinite(float(f["beta"]))
+
+
+def _serie(dom, cod, entrenamiento):
+    n = entrenamiento[dom][0][cod]
+    if dom == "e3":
+        cal = bt.calendario_iso(*E3_PERIODO)
+        x, acum = bt.serie_semanal(n, cal, acumulado=True)
+        return cal, x, acum, bt.nacimiento_semanal(x, acum), "semanal"
+    cal = list(range(B_ANIOS[0], B_ANIOS[1] + 1))
+    x = bt.serie_anual(n, cal)
+    return cal, x, None, bt.nacimiento_anual(x), "anual"
+
+
+@pytest.mark.parametrize("dom,cod", [("e3", "MEX"), ("e3", "ITA"), ("b", "MEX"), ("b", "BRA")])
+def test_ventanas_nacimiento_y_b_k_en_nodos_reales(entrenamiento, dom, cod):
+    cal, x, acum, i0, tipo = _serie(dom, cod, entrenamiento)
+    assert i0 is not None
+    if dom == "e3":  # nacimiento: primera semana con incidencia > 0 y acumulado ≥ 100
+        assert acum[i0] >= bt.UMBRAL_CASOS and x[i0] > 0
+        antes = [i for i in range(i0) if np.isfinite(x[i]) and x[i] > 0 and acum[i] >= 100]
+        assert antes == []
+    t, logy, _ = bt.recortar(x, i0)
+    pos, ks, W = bt.disenio(t, logy, tipo)
+    ancho, paso, minimo = bt.VENTANAS[tipo]
+    # recuento independiente de ventanas válidas: completas y con ≥ mínimo de puntos
+    esperadas = [k for k in range(len(t)) if k * paso + ancho <= len(t)
+                 and np.sum(np.isfinite(logy[k * paso:k * paso + ancho])) >= minimo]
+    assert list(ks.astype(int)) == esperadas and len(esperadas) >= bt.MIN_VENTANAS
+    # b_k = pendiente OLS de log(nivel) contra log(t) en los puntos válidos de la ventana
+    b = W @ logy[pos]
+    for k, bk in zip(ks.astype(int), b):
+        sel = slice(k * paso, k * paso + ancho)
+        v = np.isfinite(logy[sel])
+        assert bk == pytest.approx(np.polyfit(np.log(t[sel][v]), logy[sel][v], 1)[0], abs=1e-9)
+    # el nulo del bootstrap está centrado: d del ajuste de potencia constante = 0
+    c = bt.pesos_pendiente(ks)
+    _, _, res = bt.ajuste_completo(t, logy)
+    assert abs((c @ W) @ (logy[pos] - res)) < 1e-9

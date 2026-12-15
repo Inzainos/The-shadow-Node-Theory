@@ -3,6 +3,7 @@
 - **Preregistro:** [`PREREGISTRO_BT_2026-12-14.md`](../../preregistro/PREREGISTRO_BT_2026-12-14.md).
 - **Adenda 0:** [`ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md`](../../preregistro/ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md), que sustituye los dominios epidémicos.
 - **Adenda 1:** [`ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md`](../../preregistro/ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md), con la estructura, las licencias y el SHA del script.
+- **Adenda 1b:** [`ADENDA1B_BT_PRUEBAS_Y_CALIBRACION_2026-12-14.md`](../../preregistro/ADENDA1B_BT_PRUEBAS_Y_CALIBRACION_2026-12-14.md), con las pruebas sobre datos reales de entrenamiento y la simulación de calibración aparte.
 - **Script:** `reconstruction_real/code/bt_prueba.py`.
 
 ## Contenido
