@@ -8,6 +8,23 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+## [2.9.0] — 2026-12-14
+
+Este release incluye:
+
+- el corpus v7, exploratorio;
+- la prueba de conmensurabilidad del polo (el polo es efecto de medición; `φ` queda sin soporte empírico) y la corrección de texto correspondiente;
+- el preregistro b(t), sellado con sus adendas 0 y 1 y **sin ningún resultado**.
+
+El release existe para que el sello del preregistro b(t) tenga un DOI de Zenodo antes de calcular nada en los dominios de prueba (preregistro §7). La corrida única exige ese DOI (`bt_prueba.py correr --doi`).
+
+### Release
+
+- Versión 2.9.0 en `pyproject.toml`, `CITATION.cff` (título, versión, fecha), `.zenodo.json` y la cabecera del README.
+- El resumen de `CITATION.cff` y `.zenodo.json` añade el corpus v7 y el preregistro b(t) sellado sin resultados. La descripción de Zenodo dice que los archivos de fuentes de terceros conservan su licencia y que FluNet no se redistribuye.
+- README: nueva fila b(t) en «Dominios nuevos».
+- `MANIFIESTO_SHA256.txt` regenerado como último commit de la rama.
+
 ### Preregistro b(t) «b como variable de estado» (sellado, sin resultados)
 
 - `reconstruction_real/preregistro/PREREGISTRO_BT_2026-12-14.md` (commit propio `d6d5290`, antes de leer ningún valor de los dominios de prueba):
