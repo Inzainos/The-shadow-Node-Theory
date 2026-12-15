@@ -1,6 +1,6 @@
-# Shadow Node Theory (SNT) · v2.8.0 · DOI (todas las versiones) https://doi.org/10.5281/zenodo.19027089
+# Shadow Node Theory (SNT) · v2.9.0 · DOI (todas las versiones) https://doi.org/10.5281/zenodo.19027089
 
-[![Release](https://img.shields.io/badge/release-v2.8.0-6f42c1)](CHANGELOG.md)
+[![Release](https://img.shields.io/badge/release-v2.9.0-6f42c1)](CHANGELOG.md)
 [![Marco teórico](https://img.shields.io/badge/marco-v34-0e8a8a)](papers/marco_teorico.md)
 [![Python CI](https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml)
 
@@ -219,6 +219,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 | Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro: R-análogo de morosidad en 143 países (81 con `b < 0`, 58 con `0 ≤ b < 1`, 4 en la banda `b ≥ 1`). Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
 | Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1: 31 meses con `R(t)`, b = 0.8234 (R² = 0.9108) en la serie completa. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
 | Energía (generación eléctrica, OWID) | país | Preregistro sellado el 2026-12-14. H3-E corrida una vez sobre el panel 2000–2024 (193 países): H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6). H3-E-P pendiente (datos de 2026; fecha límite 2027-06-30). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) es exploratoria y pendiente del dato |
+| b(t) — `b` como variable de estado (gripe A(H1N1)pdm09, ébola, cólera en Yemen, internet, móvil, PIB real de EE.UU. y de Brasil) | nodo, en 7 dominios de prueba | Preregistro sellado el 2026-12-14 ([preregistro](reconstruction_real/preregistro/PREREGISTRO_BT_2026-12-14.md); [adenda 0](reconstruction_real/preregistro/ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md), dominios epidémicos sustituidos; [adenda 1](reconstruction_real/preregistro/ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md), fuentes, estructura y SHA del script; [adenda 1b](reconstruction_real/preregistro/ADENDA1B_BT_PRUEBAS_Y_CALIBRACION_2026-12-14.md), pruebas con datos reales de entrenamiento; [adenda 1c](reconstruction_real/preregistro/ADENDA1C_BT_UMBRAL_CALIBRADO_2026-12-15.md), umbral calibrado por dominio). H-bt1: `b` decae con el tiempo; H-bt2 (confirmatoria): la tasa de decaimiento identifica el dominio. **Sin resultado:** la corrida única va después del release v2.9.0 |
 | Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
 
 ## Zenodo y SSRN

@@ -1,0 +1,67 @@
+{
+ "alfa_estrella": {
+  "colera_yemen": 0.004,
+  "ebola": 0.0035,
+  "gripe_h1n1": 0.013,
+  "internet": 0.0015,
+  "movil": 0.004,
+  "pib_brasil": 0.0015,
+  "pib_eeuu": 0.001
+ },
+ "aviso": "calibración del método; no es dato ni resultado",
+ "nodos": {
+  "colera_yemen": {
+   "largo_max": 33,
+   "largo_mediano": 33.0,
+   "largo_min": 24,
+   "nodos_simulados": 22
+  },
+  "ebola": {
+   "largo_max": 37,
+   "largo_mediano": 28.0,
+   "largo_min": 15,
+   "nodos_simulados": 54
+  },
+  "gripe_h1n1": {
+   "largo_max": 105,
+   "largo_mediano": 79.5,
+   "largo_min": 21,
+   "nodos_simulados": 110
+  },
+  "internet": {
+   "largo_max": 36,
+   "largo_mediano": 31.0,
+   "largo_min": 18,
+   "nodos_simulados": 201
+  },
+  "movil": {
+   "largo_max": 53,
+   "largo_mediano": 53.0,
+   "largo_min": 19,
+   "nodos_simulados": 210
+  },
+  "pib_brasil": {
+   "largo_max": 22,
+   "largo_mediano": 22.0,
+   "largo_min": 22,
+   "nodos_simulados": 27
+  },
+  "pib_eeuu": {
+   "largo_max": 29,
+   "largo_mediano": 29.0,
+   "largo_min": 29,
+   "nodos_simulados": 51
+  }
+ },
+ "phis": [
+  0.3,
+  0.5,
+  0.8
+ ],
+ "rechazo_max": 0.05,
+ "replicas_bootstrap": 2000,
+ "semilla": 20261214,
+ "sim_nulo": 2000,
+ "sim_potencia": 200,
+ "valores_leidos": 0
+}

@@ -96,3 +96,6 @@ data/raw_fdic/
 data/raw_statcounter/
 data/raw_npm/
 data/raw_rango_tamano/
+
+# b(t): FluNet (OMS) solo por SHA — términos de datos de la OMS (adenda 1 BT §2)
+reconstruction_real/data/bt/fuentes/flunet/
