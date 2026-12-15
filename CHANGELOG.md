@@ -8,6 +8,14 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Corrección tras la prueba de conmensurabilidad del polo (solo texto)
+
+- Se corrige la lectura del polo epidémico en README, `CITATION.cff`, `.zenodo.json` y el marco, citando `reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md`: el polo aparece solo al medir casos acumulados en la ventana de arranque (E3 +0.820 → +0.006 después; E4 +0.292 → +0.003); con incidencia en ventanas sobre toda la serie las epidemias no tienen la firma, y la firma aparece en cualquier nivel medido en su tramo de crecimiento (B, A2, EFIPEM). Veredicto: mixto. Lectura: efecto de medición, no un régimen.
+- README: «tiempos largos sin fricción → superlinealidad» queda como hipótesis no respaldada; la fila ρ = −0.116 sin E3 dice que el `b` de E3 viene de la receta; las filas «Polo sin fricción», corpus v7 y E3 pasan a «robusto como cálculo, pero efecto de medición»; la postura de `φ` dice que queda sin soporte empírico (su único apoyo era el polo E3).
+- `CITATION.cff` y `.zenodo.json`: la frase del polo «robust to autocorrelation» se sustituye por la de efecto de medición y `φ` sin soporte empírico. La versión sigue en 2.8.0; sin tag y sin cambios en Zenodo.
+- `papers/marco_teorico.md`: nota por agregación «conmensurabilidad del polo»; ningún axioma cambia de texto ni de etiqueta.
+- No cambian datos, claims existentes ni preregistros.
+
 ### Conmensurabilidad del polo E3/E4 (exploratoria)
 
 - `docs/PROTOCOLO_CONMENSURABILIDAD_POLO_2026-12-14.md` (nuevo, commit propio anterior a cualquier cálculo): ¿el polo sin fricción de E3/E4 (casos acumulados en los 60 días de arranque, `b ≥ 0` por construcción) sobrevive con una medición conmensurable? Entran en la regla C3 (incidencia del nodo: casos nuevos, media de 7 días) y C2 (nivel del nodo en Energía, EFIPEM deflactado, Finanzas-mundo, B y A2), ambos en ventanas móviles sobre toda la serie. Se reportan aparte, con su sesgo declarado, C1 (hub fijo: China, Canadá, Estados Unidos con umbral 1000), la R original y la ventana de arranque con umbrales 100 y 1000. Regla fijada antes: firma = mediana ≥ 0.25 y ≤ 10 % de `b < 0`; real / artefacto / mixto. Versiona el INPC de datos abiertos del INEGI (2003-01 a 2024-07) para deflactar EFIPEM; 1989–2002 y 2024–2025 quedan como limitación.

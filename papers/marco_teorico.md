@@ -256,6 +256,18 @@ Fuentes: `reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md`, `MOD
 
 **4. Qué no cambia.** El Axioma 10 sigue como CASO (n = 1); los Axiomas 1 y 8 siguen en INFRAESTRUCTURA; ANCLADO sigue sin axiomas. El siguiente paso concreto sigue siendo poblar, no proponer.
 
+## Nota por agregación 2026-12-14 — conmensurabilidad del polo
+
+**Tipo de cambio: por agregación.** Ningún axioma cambia de texto ni de etiqueta; la versión del marco sigue siendo v34. Esta nota corrige la lectura de la fila «Polo sin fricción» de la nota de integración anterior; esa nota no se reescribe y queda como registro del estado a esa fecha.
+
+La prueba exploratoria de conmensurabilidad ([resultados](../reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)) preguntó si el polo sin fricción de E3/E4 sobrevive con una medición comparable a la de los dominios institucionales. Veredicto de la regla fijada antes de calcular: **mixto**.
+
+- El polo aparece solo al medir casos **acumulados** en la ventana de arranque: E3 +0.820 y después +0.006; E4 +0.292 y después +0.003.
+- Medidas con su incidencia en ventanas sobre toda la serie, las epidemias no tienen la firma.
+- La firma aparece en cualquier nivel medido en su tramo de crecimiento (B, A2, EFIPEM deflactado).
+
+**Lectura:** el polo es un efecto de medición, no un régimen. Para el Axioma 5 (Anexo conceptual) esto significa que la fricción `φ` queda **sin soporte empírico**: el polo E3 era su único apoyo. `φ` sigue postulado por dominio y fricción → b sigue **NO MEDIDA**; ninguna etiqueta cambia porque `φ` nunca estuvo anclado.
+
 ## Regla metodológica
 La versión 33 conserva la regla de v32: el marco crece por agregación estructurada y no por sustitución impulsiva. En modelado de sistemas complejos y ecológicos, los marcos útiles suelen fortalecerse integrando nuevas capas causales, no eliminando su arquitectura central cada vez que aparece una nueva observación.[cite:386][cite:387][cite:394]
 

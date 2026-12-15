@@ -30,7 +30,7 @@ los CSV versionados con [`reconstruction_real/claims.yaml`](reconstruction_real/
 **Capa 2 — Colapso orbital acoplado ACO-A**
 `A(τ) = c·τ^Δ`
 
-**Capa 3 — Campo de fricción φ** (postulado por dominio, no medido como campo continuo)
+**Capa 3 — Campo de fricción φ** (postulado por dominio, no medido como campo continuo; sin soporte empírico, ver la postura de evidencia)
 `φ: 𝒞 × T → ℝ⁺` , flujo `-∇_γ φ`
 
 ![Campo φ](figures/campo_phi.png)
@@ -45,7 +45,7 @@ Tela integrada de 740 trayectorias con 699 series reales versionadas y 41 sombra
 
 **Formas de colapso y superlinealidad**
 - Entrada al radio de Roche → colapso abrupto, Δ negativo, A(τ) decreciente
-- Tiempos largos sin fricción → tendencia a superlinealidad b ≥1, régimen de absorción
+- Tiempos largos sin fricción → tendencia a superlinealidad b ≥1, régimen de absorción. **Hipótesis no respaldada** por la prueba de conmensurabilidad del polo (veredicto «mixto»): el polo epidémico aparece solo al medir casos acumulados en la ventana de arranque y desaparece con la incidencia en ventanas sobre toda la serie ([conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md))
 - La transición depende de φ y de la ventana temporal observada
 
 **Utilidad:** diagnóstico descriptivo de deriva relativa, detección de cambios de régimen, y cuantificación de incertidumbre por dominio.
@@ -145,16 +145,18 @@ Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12
 | Pregunta | Resultado | Lectura |
 |---|---|---|
 | Fricción `φ` → `b`, por caso (n = 714: los 721 sin D ni F) | ρ = −0.678 | Descriptivo del agrupamiento por dominio; las filas no son observaciones independientes |
-| Lo mismo sin E3 (n = 480) | ρ = −0.116 | Casi toda la correlación por caso la aporta el polo E3 |
+| Lo mismo sin E3 (n = 480) | ρ = −0.116 | Casi toda la correlación por caso la aporta E3, y el `b` de E3 viene de la receta (casos acumulados en la ventana de arranque), no de un régimen ([conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)) |
 | Fricción `φ` → `b`, por dominio (6 dominios: A, B, C, E1, E2, E3) | ρ = −0.555, p = 0.25 | No concluyente ([historia](docs/HISTORIA.md)) |
 | Fricción `φ` → `b`, nulo preregistrado con 7 dominios nuevos sin COVID | ρ = −0.131, permutación exacta p = 0.39 | No respaldada ([preregistro](reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md)) |
-| Polo sin fricción (E3, series crudas OWID) | 176 de 198 estimables significativos con la cota AR(1) conservadora | Robusto; describe un polo, no una ley general |
-| Corpus v7, exploratorio (3 176 casos en 18 dominios; fricción asignada con los `b` ya vistos) | Por dominio ρ = −0.275, permutación exacta p = 0.16 (15 dominios); por caso ρ = +0.035 | Sin asociación detectable; E4 se suma a E3 como polo sin fricción ([v7](docs/DOMINIOS.md#corpus-v7-exploratorio-2026-12-14)) |
+| Polo sin fricción (E3, series crudas OWID) | 176 de 198 estimables significativos con la cota AR(1) conservadora | Robusto como cálculo, pero es efecto de medición: con incidencia en ventanas sobre toda la serie no hay polo (prueba de conmensurabilidad, mixto; [conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)) |
+| Corpus v7, exploratorio (3 176 casos en 18 dominios; fricción asignada con los `b` ya vistos) | Por dominio ρ = −0.275, permutación exacta p = 0.16 (15 dominios); por caso ρ = +0.035 | Sin asociación detectable; E4 se suma a E3 como polo sin fricción, con la misma salvedad: es efecto de medición; con incidencia en ventanas sobre toda la serie no hay polo ([v7](docs/DOMINIOS.md#corpus-v7-exploratorio-2026-12-14); [conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)) |
 | Disparadores abruptos codificados a ciegas (traslados de capital y ZEE de 1980) | 8 de 8, Wilcoxon unilateral p = 0.0039 (mínimo alcanzable con n = 8) | Respaldada, en una pregunta estrecha y con sesgo de supervivencia de la fuente |
 | El signo de `b` predice la dirección futura (H3-BIS retro) | 44.2 % de 206, por debajo de la mayoría (66.5 %) y de la persistencia (51.5 %) | No concluyente; Estado H3 y H3-BIS-P pendientes |
 | El signo de `b` predice la dirección futura (H3-E, generación eléctrica, 192 países, panel 2000–2024) | 58.9 % de 192; mayoría 66.7 %; persistencia (60.9 %) | **H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6)**. H3-E-P pendiente (2027-06-30) |
 
 En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota contra el resto del sistema): ahí `b < 0` aparece por construcción cuando el total se ensancha y no se lee como «el nodo gana terreno». El marco v34 registra esta postura en su [nota de integración del 2026-12-14](papers/marco_teorico.md#nota-de-integración-2026-12-14--dominios-nuevos-y-postura-de-evidencia-release-280); ningún axioma cambia de etiqueta.
+
+**Postura de `φ` tras la prueba de conmensurabilidad (2026-12-14):** la fricción `φ` queda **sin soporte empírico**. Su único apoyo era el polo E3, y ese polo es efecto de medición: aparece solo con casos acumulados en la ventana de arranque, desaparece con la incidencia en ventanas sobre toda la serie, y la misma firma aparece en cualquier nivel medido en su tramo de crecimiento (B, A2, EFIPEM). Veredicto de la regla: mixto ([conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)).
 
 ## La idea y sus límites
 
@@ -201,7 +203,7 @@ auditorías correspondientes — vive en
 | D — HackerEarth | 3 | No reproducible; circularidad demostrada |
 | E1 — territorial | 4 | No reproducible |
 | E2 — biológico | 2 | 1/2 reproducible (E2_01) |
-| E3 — epidémico | 234 | 233/234 reproducibles (OWID); polo sin fricción robusto; nace por receta (≥100 casos) |
+| E3 — epidémico | 234 | 233/234 reproducibles (OWID); polo sin fricción robusto como cálculo, pero efecto de medición: con incidencia en ventanas sobre toda la serie no hay polo (conmensurabilidad, mixto); nace por receta (≥100 casos) |
 | F — planetario | 4 | Sin trayectorias R(t) equivalentes |
 | G — geoquímico | 1 | Sin b publicado que verificar |
 | ACO — colapsos | 18 | Serie cruda versionada; convergencia descriptiva, ligada a ventanas de evento (nulos AR(1) p=0,013) |
@@ -263,7 +265,9 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 - Los valores p por caso no son pruebas independientes: existe dependencia
   temporal y agrupación por dominio.
 - `b ≥ 1` no identifica por sí solo superlinealidad ni aceleración.
-- La fricción `φ` está postulada por dominio, no medida como campo continuo.
+- La fricción `φ` está postulada por dominio, no medida como campo continuo, y
+  queda sin soporte empírico: su único apoyo era el polo E3, que la prueba de
+  conmensurabilidad atribuye a la medición ([conmensurabilidad](reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md)).
 - El eje `u` no tiene definición operativa y no se rellena con un proxy.
 - Las sombras generadas a partir de ajustes no son series observadas ni nuevas
   réplicas; una forma en la tela tampoco demuestra un mecanismo causal.
