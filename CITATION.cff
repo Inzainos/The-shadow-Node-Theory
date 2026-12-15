@@ -98,6 +98,9 @@ identifiers:
     value: "10.5281/zenodo.19027089"
     description: "Concept DOI: all versions; resolves to the latest release"
   - type: doi
+    value: "10.5281/zenodo.25228211"
+    description: "v2.9.0 (2026-12-15); seals the b(t) pre-registration before its single run"
+  - type: doi
     value: "10.5281/zenodo.23959201"
     description: "v2.8.0 (2026-12-14); includes MANIFIESTO_SHA256.txt of the tagged commit"
   - type: doi

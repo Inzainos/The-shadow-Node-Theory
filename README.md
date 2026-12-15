@@ -153,6 +153,8 @@ Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12
 | Disparadores abruptos codificados a ciegas (traslados de capital y ZEE de 1980) | 8 de 8, Wilcoxon unilateral p = 0.0039 (mínimo alcanzable con n = 8) | Respaldada, en una pregunta estrecha y con sesgo de supervivencia de la fuente |
 | El signo de `b` predice la dirección futura (H3-BIS retro) | 44.2 % de 206, por debajo de la mayoría (66.5 %) y de la persistencia (51.5 %) | No concluyente; Estado H3 y H3-BIS-P pendientes |
 | El signo de `b` predice la dirección futura (H3-E, generación eléctrica, 192 países, panel 2000–2024) | 58.9 % de 192; mayoría 66.7 %; persistencia (60.9 %) | **H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6)**. H3-E-P pendiente (2027-06-30) |
+| ¿`b` decae con la madurez? (H-bt1, nivel del nodo, 7 dominios no vistos) | 6 de 7 dominios bajo su umbral calibrado; 446 de 588 nodos con `d < 0` | **H-bt1 respaldada** ([adenda 2](reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md)). No es general: en PIB de EE.UU. `b` sube (mediana de `d` +0.064), y en los dominios ya vistos también sube en B, A2 y Energía. El decaimiento fuerte está en epidemias, internet y móvil, donde bastan el fin de la ola o la saturación. Los nodos no son independientes |
+| ¿El ritmo `d` distingue dominios mejor que `b`? (H-bt2) | Exactitud balanceada de 26.9 % con `d` frente a 44.4 % con `b`; azar 14.3 % | **H-bt2 no respaldada**: `d` supera el azar, pero clasifica peor que `b` |
 
 En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota contra el resto del sistema): ahí `b < 0` aparece por construcción cuando el total se ensancha y no se lee como «el nodo gana terreno». El marco v34 registra esta postura en su [nota de integración del 2026-12-14](papers/marco_teorico.md#nota-de-integración-2026-12-14--dominios-nuevos-y-postura-de-evidencia-release-280); ningún axioma cambia de etiqueta.
 
@@ -210,7 +212,7 @@ auditorías correspondientes — vive en
 
 ### Dominios nuevos (fuera del corpus de 721 casos y de la tela)
 
-Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 740 trayectorias de la tela, y ninguno tiene hoy un resultado confirmatorio.** El detalle, con preregistros y adendas, está en [`docs/DOMINIOS.md`](docs/DOMINIOS.md#dominios-nuevos-fuera-del-corpus-de-721-casos).
+Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 740 trayectorias de la tela, y el único con un resultado confirmatorio a favor es b(t) (H-bt1).** El detalle, con preregistros y adendas, está en [`docs/DOMINIOS.md`](docs/DOMINIOS.md#dominios-nuevos-fuera-del-corpus-de-721-casos).
 
 | Dominio | Unidad | Estado en una frase |
 |---|---|---|
@@ -219,16 +221,16 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 | Finanzas-mundo (Banco Mundial) | país | Descriptivo, sin preregistro: R-análogo de morosidad en 143 países (81 con `b < 0`, 58 con `0 ≤ b < 1`, 4 en la banda `b ≥ 1`). Las cifras se reproducen desde el script y los CSV; el texto original se recuperó y verificó por reconstrucción (SHA-256 y MD5 declarados coinciden; ver `docs/cierre-huecos-2026-12-10/item1-finanzas-mundo-original.md`). Usa vocabulario anterior a la depuración del glosario |
 | Ueno (caso, Paraguay) | un caso | Modelo descriptivo con bandas Roche, n = 1: 31 meses con `R(t)`, b = 0.8234 (R² = 0.9108) en la serie completa. El umbral de Roche-R se lee de la propia tabla (circular, glosario §3). No generaliza |
 | Energía (generación eléctrica, OWID) | país | Preregistro sellado el 2026-12-14. H3-E corrida una vez sobre el panel 2000–2024 (193 países): H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6). H3-E-P pendiente (datos de 2026; fecha límite 2027-06-30). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) es exploratoria y pendiente del dato |
-| b(t) — `b` como variable de estado (gripe A(H1N1)pdm09, ébola, cólera en Yemen, internet, móvil, PIB real de EE.UU. y de Brasil) | nodo, en 7 dominios de prueba | Preregistro sellado el 2026-12-14 ([preregistro](reconstruction_real/preregistro/PREREGISTRO_BT_2026-12-14.md); [adenda 0](reconstruction_real/preregistro/ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md), dominios epidémicos sustituidos; [adenda 1](reconstruction_real/preregistro/ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md), fuentes, estructura y SHA del script; [adenda 1b](reconstruction_real/preregistro/ADENDA1B_BT_PRUEBAS_Y_CALIBRACION_2026-12-14.md), pruebas con datos reales de entrenamiento; [adenda 1c](reconstruction_real/preregistro/ADENDA1C_BT_UMBRAL_CALIBRADO_2026-12-15.md), umbral calibrado por dominio). H-bt1: `b` decae con el tiempo; H-bt2 (confirmatoria): la tasa de decaimiento identifica el dominio. **Sin resultado:** la corrida única va después del release v2.9.0 |
+| b(t) — `b` como variable de estado (gripe A(H1N1)pdm09, ébola, cólera en Yemen, internet, móvil, PIB real de EE.UU. y de Brasil) | nodo, en 7 dominios de prueba | Preregistro sellado el 2026-12-14 ([preregistro](reconstruction_real/preregistro/PREREGISTRO_BT_2026-12-14.md); [adenda 0](reconstruction_real/preregistro/ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md), dominios epidémicos sustituidos; [adenda 1](reconstruction_real/preregistro/ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md), fuentes, estructura y SHA del script; [adenda 1b](reconstruction_real/preregistro/ADENDA1B_BT_PRUEBAS_Y_CALIBRACION_2026-12-14.md), pruebas con datos reales de entrenamiento; [adenda 1c](reconstruction_real/preregistro/ADENDA1C_BT_UMBRAL_CALIBRADO_2026-12-15.md), umbral calibrado por dominio). H-bt1: `b` decae con el tiempo; H-bt2 (confirmatoria): la tasa de decaimiento identifica el dominio. **Corrida una vez el 2026-12-15 ([adenda 2](reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md)): H-bt1 respaldada, H-bt2 no respaldada** (resultado arriba). El decaimiento no es general: en PIB de EE.UU. `b` sube |
 | Medios, Salud | — | Sin análisis SNT y sin resultado. Hay inventario de datos y de licencias en [`docs/cierre-huecos-2026-12-10/`](docs/cierre-huecos-2026-12-10/): Medios tiene una ventana de 30 días descargada (GDELT), medida solo en cobertura; Salud tiene definiciones de hub y sombra propuestas, pendientes de confirmación del autor, y sigue sin los CSV de SICIAP |
 
 ## Zenodo y SSRN
 
 - **Cita recomendada (todas las versiones):** concept DOI
   [10.5281/zenodo.19027089](https://doi.org/10.5281/zenodo.19027089). Siempre
-  resuelve a la última versión publicada. El DOI propio de v2.8.0 es
-  [10.5281/zenodo.23959201](https://doi.org/10.5281/zenodo.23959201).
-- **DOIs por versión** (verificados contra la API de Zenodo el 2026-12-14; el
+  resuelve a la última versión publicada. El DOI propio de v2.9.0 es
+  [10.5281/zenodo.25228211](https://doi.org/10.5281/zenodo.25228211).
+- **DOIs por versión** (verificados contra la API de Zenodo el 2026-12-15; el
   título es el que quedó registrado en Zenodo):
 
 | Versión | DOI | Fecha | Nota |
@@ -244,6 +246,7 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 | v2.7.5 | [10.5281/zenodo.23955730](https://doi.org/10.5281/zenodo.23955730) | 2026-11-04 | Título registrado «v2.7.4» (el tag se cortó antes de actualizar README y `CITATION.cff`) |
 | v2.7.5.1 | [10.5281/zenodo.23958082](https://doi.org/10.5281/zenodo.23958082) | 2026-11-04 | Mismo error de título («v2.7.4»); manifiesto `zenodo_manifest_v2.7.5.1.md` |
 | v2.8.0 | [10.5281/zenodo.23959201](https://doi.org/10.5281/zenodo.23959201) | 2026-12-14 | Título y versión desde `.zenodo.json`; incluye `MANIFIESTO_SHA256.txt` del tag |
+| v2.9.0 | [10.5281/zenodo.25228211](https://doi.org/10.5281/zenodo.25228211) | 2026-12-15 | Sello del preregistro b(t) con las adendas 0, 1, 1b y 1c, antes de la corrida |
 
   Desde v2.8.0 el título y la versión de Zenodo salen de
   [`.zenodo.json`](.zenodo.json), y una prueba de CI exige que `.zenodo.json`,
