@@ -1,0 +1,19 @@
+2026-12-15 02:16:48,836 | INFO    | DOI del release sellado: 10.5281/zenodo.25228211
+2026-12-15 02:16:48,836 | INFO    | script sha256 4aa229417874002e639673a6cb9ab835ee5af7d2a8962e76f740345cdb52f0e2
+2026-12-15 02:16:48,837 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 02:16:48,837 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 02:16:48,839 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 02:16:48,840 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 02:16:48,840 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 02:16:48,840 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 02:16:48,841 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 02:16:48,841 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 02:16:48,841 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 02:16:49,436 | INFO    | gripe_h1n1: nodos con d 70, mediana d -0.7288, p 0.0000
+2026-12-15 02:16:50,940 | INFO    | ebola: nodos con d 18, mediana d -0.6877, p 0.0000
+2026-12-15 02:16:50,971 | INFO    | colera_yemen: nodos con d 20, mediana d -0.4993, p 0.0010
+2026-12-15 02:16:51,173 | INFO    | internet: nodos con d 200, mediana d -0.2952, p 0.0000
+2026-12-15 02:16:51,376 | INFO    | movil: nodos con d 202, mediana d -0.6418, p 0.0000
+2026-12-15 02:16:51,450 | INFO    | pib_eeuu: nodos con d 51, mediana d 0.0641, p 1.0000
+2026-12-15 02:16:51,470 | INFO    | pib_brasil: nodos con d 27, mediana d -0.0594, p 0.0010
+2026-12-15 02:16:53,838 | INFO    | H-bt1 respaldada: True; H-bt2 respaldada: False
