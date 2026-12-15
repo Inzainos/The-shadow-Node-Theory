@@ -49,3 +49,14 @@ Sustituyen a los números 1–3 de la tabla de §3. Los números 4–7 (internet
 ## 4. Lo que no cambia
 
 H-bt1, H-bt2, las reglas de decisión (≥ 5 de 7; azar 1/7), la semilla, las réplicas, los dominios 4–7 y el orden de trabajo (§7). El desempate de H-bt2 sigue el orden de la tabla: 1 gripe, 2 ébola, 3 cólera, 4–7 como antes.
+
+## 5. Declaraciones añadidas el 2026-12-14, antes del primer push
+
+Se añaden por indicación del Capitán. No cambian ninguna regla de esta adenda.
+
+- **Quién pidió y quién eligió.**
+  - El Capitán pidió cambiar los tres dominios de la OPS porque no se tenían los datos: las series semanales por país no se podían descargar (§1).
+  - Los sustitutos (FluNet A(H1N1)pdm09, ébola de HDX/OCHA y cólera de Yemen de HDX/OMS) los eligió Claude, el asistente de IA que ejecuta el trabajo. Los eligió por **disponibilidad**: que tuvieran una serie semanal o diaria descargable, licencia y un periodo con epidemia. No vio ningún valor de esas fuentes.
+  - Para elegir solo se miraron catálogos, metadatos y nombres de columna.
+- **FluNet mide muestras confirmadas por laboratorio, no casos.** El conteo de positivas a A(H1N1)pdm09 depende del esfuerzo de prueba de cada país: cuántas muestras procesa, cómo cambia eso en el tiempo y la mezcla de vigilancia centinela y no centinela. Su `b(t)` mezcla la dinámica de la epidemia con la de la vigilancia.
+- **Ébola y cólera son nodos subnacionales:** distritos o prefecturas en el ébola, gobernaciones en el cólera. Los otros cinco dominios tienen nodos nacionales (gripe, internet, móvil) o estatales (PIB de EE.UU. y de Brasil). La escala del nodo no es la misma en los 7 dominios, y H-bt2 compara dominios que también difieren en eso.
