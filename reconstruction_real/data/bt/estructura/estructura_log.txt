@@ -1,0 +1,90 @@
+2026-12-14 21:20:01,645 | INFO    | script sha256 4404600fe56a0c4c40fcf5740da504c6ce1fe8eb11e52913369fc8295aff95cb
+2026-12-14 21:20:01,647 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-14 21:20:01,710 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-14 21:20:03,078 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-14 21:20:03,086 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-14 21:20:03,086 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-14 21:20:03,121 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-14 21:20:03,121 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-14 21:20:03,157 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-14 21:20:03,178 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-14 21:20:03,178 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-14 21:20:03,180 | INFO    | valores_leidos: 0
+{
+ "modo": "estructura",
+ "dominios": {
+  "gripe_h1n1": {
+   "nodos": 123,
+   "excluidos": 3,
+   "aptos_cota_superior": 110,
+   "calendario": [
+    "2009-SE01",
+    "2010-SE52"
+   ],
+   "periodos": 105
+  },
+  "ebola": {
+   "nodos": 61,
+   "excluidos": 10,
+   "aptos_cota_superior": 54,
+   "calendario": [
+    "2014-SE01",
+    "2016-SE13"
+   ],
+   "periodos": 118
+  },
+  "colera_yemen": {
+   "nodos": 22,
+   "excluidos": 0,
+   "aptos_cota_superior": 22,
+   "calendario": [
+    "2017-SE14",
+    "2018-SE52"
+   ],
+   "periodos": 91
+  },
+  "internet": {
+   "nodos": 217,
+   "excluidos": 49,
+   "aptos_cota_superior": 201,
+   "calendario": [
+    "1990",
+    "2025"
+   ],
+   "periodos": 36
+  },
+  "movil": {
+   "nodos": 217,
+   "excluidos": 49,
+   "aptos_cota_superior": 210,
+   "calendario": [
+    "1960",
+    "2024"
+   ],
+   "periodos": 65
+  },
+  "pib_eeuu": {
+   "nodos": 51,
+   "excluidos": 9,
+   "aptos_cota_superior": 51,
+   "calendario": [
+    "1997",
+    "2025"
+   ],
+   "periodos": 29
+  },
+  "pib_brasil": {
+   "nodos": 27,
+   "excluidos": 0,
+   "aptos_cota_superior": 27,
+   "calendario": [
+    "2002",
+    "2023"
+   ],
+   "periodos": 22
+  }
+ },
+ "lectura": {
+  "valores_leidos": 0
+ }
+}

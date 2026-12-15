@@ -1,0 +1,19 @@
+# bt — insumos del preregistro b(t) («b como variable de estado»)
+
+- **Preregistro:** [`PREREGISTRO_BT_2026-12-14.md`](../../preregistro/PREREGISTRO_BT_2026-12-14.md).
+- **Adenda 0:** [`ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md`](../../preregistro/ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md), que sustituye los dominios epidémicos.
+- **Adenda 1:** [`ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md`](../../preregistro/ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md), con la estructura, las licencias y el SHA del script.
+- **Script:** `reconstruction_real/code/bt_prueba.py`.
+
+## Contenido
+
+- `fuentes/`: un archivo por fuente, con el SHA-256 en `bt_prueba.ENTRADAS` y en la Adenda 1 §1.
+  - Ébola (HDX/OCHA ROWCA, CC0).
+  - Cólera Yemen (HDX/OMS, CC BY-IGO).
+  - Banco Mundial/UIT (CC BY-4.0).
+  - BEA (dominio público).
+  - IBGE (datos abiertos, con cita).
+- `fuentes/flunet/` **no se versiona**. Los términos de datos de la OMS limitan la redistribución, así que solo se registran el SHA y la consulta (`bt_prueba.SOLO_SHA`; Adenda 1 §2). Para la corrida hay que descargarlo con esa consulta; si el SHA no coincide, el script se detiene.
+- `estructura/`: salida del modo `estructura`, que solo registra disponibilidad (`valores_leidos: 0`), y su log con el SHA del script.
+
+Los resultados de la corrida única irán en `corrida/` después del release v2.9.0 (preregistro §7).

@@ -1,0 +1,839 @@
+dominio,nodo,nombre,celdas_con_dato,primer_periodo,ultimo_periodo,ventanas_posibles_cota,apto_cota
+gripe_h1n1,AFG,Afghanistan,62,2009-SE40,2010-SE50,15,1
+gripe_h1n1,AGO,Angola,49,2010-SE01,2010-SE52,11,1
+gripe_h1n1,ALB,Albania,7,2010-SE46,2010-SE52,0,0
+gripe_h1n1,ARG,Argentina,91,2009-SE13,2010-SE52,22,1
+gripe_h1n1,ARM,Armenia,10,2010-SE40,2010-SE52,1,0
+gripe_h1n1,AUS,Australia,84,2009-SE21,2010-SE52,20,1
+gripe_h1n1,AUT,Austria,41,2010-SE09,2010-SE52,9,1
+gripe_h1n1,AZE,Azerbaijan,9,2010-SE40,2010-SE52,1,0
+gripe_h1n1,BEL,Belgium,73,2009-SE25,2010-SE52,15,1
+gripe_h1n1,BFA,Burkina Faso,4,2010-SE28,2010-SE31,0,0
+gripe_h1n1,BGD,Bangladesh,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,BGR,Bulgaria,78,2009-SE16,2010-SE52,18,1
+gripe_h1n1,BIH,Bosnia and Herzegovina,7,2010-SE46,2010-SE52,0,0
+gripe_h1n1,BLM,Saint Barthélemy,4,2010-SE01,2010-SE04,0,0
+gripe_h1n1,BLR,Belarus,10,2010-SE40,2010-SE52,1,0
+gripe_h1n1,BOL,Bolivia (Plurinational State of),52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,BRA,Brazil,88,2009-SE18,2010-SE52,20,1
+gripe_h1n1,CAF,Central African Republic,50,2010-SE01,2010-SE52,11,1
+gripe_h1n1,CAN,Canada,98,2009-SE01,2010-SE52,22,1
+gripe_h1n1,CHE,Switzerland,88,2009-SE18,2010-SE52,20,1
+gripe_h1n1,CHL,Chile,89,2009-SE01,2010-SE52,21,1
+gripe_h1n1,CHN,China,81,2009-SE25,2010-SE52,19,1
+gripe_h1n1,CIV,Côte d’Ivoire,62,2009-SE25,2010-SE48,14,1
+gripe_h1n1,CMR,Cameroon,92,2009-SE01,2010-SE52,21,1
+gripe_h1n1,COD,Democratic Republic of the Congo,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,COL,Colombia,104,2009-SE01,2010-SE52,25,1
+gripe_h1n1,CRI,Costa Rica,53,2009-SE16,2010-SE52,12,1
+gripe_h1n1,CUB,Cuba,104,2009-SE01,2010-SE52,25,1
+gripe_h1n1,CZE,Czechia,41,2009-SE16,2010-SE52,4,1
+gripe_h1n1,DEU,Germany,84,2009-SE16,2010-SE52,19,1
+gripe_h1n1,DNK,Denmark,83,2009-SE18,2010-SE52,19,1
+gripe_h1n1,DOM,Dominican Republic,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,DZA,Algeria,80,2009-SE25,2010-SE52,19,1
+gripe_h1n1,ECU,Ecuador,68,2009-SE20,2010-SE52,13,1
+gripe_h1n1,EGY,Egypt,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,ESP,Spain,74,2009-SE16,2010-SE52,17,1
+gripe_h1n1,EST,Estonia,82,2009-SE22,2010-SE52,19,1
+gripe_h1n1,ETH,Ethiopia,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,FIN,Finland,57,2009-SE16,2010-SE52,12,1
+gripe_h1n1,FJI,Fiji,100,2009-SE04,2010-SE51,24,1
+gripe_h1n1,FRA,France,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,GEO,Georgia,78,2009-SE16,2010-SE52,18,1
+gripe_h1n1,GHA,Ghana,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,GLP,Guadeloupe,84,2009-SE01,2010-SE52,19,1
+gripe_h1n1,GRC,Greece,82,2009-SE22,2010-SE52,19,1
+gripe_h1n1,GTM,Guatemala,69,2009-SE36,2010-SE52,16,1
+gripe_h1n1,GUF,French Guiana,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,HKG,"China, Hong Kong SAR",86,2009-SE18,2010-SE52,20,1
+gripe_h1n1,HND,Honduras,104,2009-SE01,2010-SE52,25,1
+gripe_h1n1,HRV,Croatia,90,2009-SE16,2010-SE52,21,1
+gripe_h1n1,HUN,Hungary,80,2009-SE16,2010-SE52,18,1
+gripe_h1n1,IDN,Indonesia,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,IND,India,78,2009-SE25,2010-SE50,19,1
+gripe_h1n1,IRL,Ireland,90,2009-SE16,2010-SE52,21,1
+gripe_h1n1,IRN,Iran (Islamic Republic of),78,2009-SE26,2010-SE52,18,1
+gripe_h1n1,IRQ,Iraq,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,ISL,Iceland,4,2010-SE49,2010-SE52,0,0
+gripe_h1n1,ISR,Israel,66,2009-SE16,2010-SE52,14,1
+gripe_h1n1,ITA,Italy,87,2009-SE01,2010-SE52,20,1
+gripe_h1n1,JAM,Jamaica,104,2009-SE01,2010-SE52,25,1
+gripe_h1n1,JOR,Jordan,7,2010-SE46,2010-SE52,0,0
+gripe_h1n1,JPN,Japan,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,KAZ,Kazakhstan,28,2009-SE40,2010-SE52,4,1
+gripe_h1n1,KEN,Kenya,81,2009-SE25,2010-SE52,19,1
+gripe_h1n1,KGZ,Kyrgyzstan,88,2009-SE16,2010-SE52,21,1
+gripe_h1n1,KHM,Cambodia,102,2009-SE01,2010-SE52,25,1
+gripe_h1n1,KOR,Republic of Korea,83,2009-SE22,2010-SE52,19,1
+gripe_h1n1,LAO,Lao People's Democratic Republic,9,2010-SE44,2010-SE52,1,0
+gripe_h1n1,LKA,Sri Lanka,75,2009-SE25,2010-SE52,16,1
+gripe_h1n1,LTU,Lithuania,33,2009-SE32,2010-SE52,5,1
+gripe_h1n1,LUX,Luxembourg,61,2009-SE16,2010-SE52,11,1
+gripe_h1n1,LVA,Latvia,64,2009-SE25,2010-SE52,14,1
+gripe_h1n1,MAF,Saint Martin (French part),3,2010-SE01,2010-SE03,0,0
+gripe_h1n1,MAR,Morocco,44,2009-SE24,2010-SE52,7,1
+gripe_h1n1,MDA,Republic of Moldova,61,2009-SE37,2010-SE52,13,1
+gripe_h1n1,MDG,Madagascar,69,2009-SE25,2010-SE52,15,1
+gripe_h1n1,MEX,Mexico,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,MKD,North Macedonia,9,2009-SE18,2009-SE29,1,0
+gripe_h1n1,MLI,Mali,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,MLT,Malta,40,2009-SE16,2010-SE52,8,1
+gripe_h1n1,MNG,Mongolia,77,2009-SE24,2010-SE52,17,1
+gripe_h1n1,MTQ,Martinique,60,2009-SE01,2010-SE52,13,1
+gripe_h1n1,MUS,Mauritius,8,2010-SE28,2010-SE50,0,0
+gripe_h1n1,MYS,Malaysia,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,NCL,New Caledonia,79,2009-SE25,2010-SE52,19,1
+gripe_h1n1,NER,Niger,103,2009-SE02,2010-SE52,24,1
+gripe_h1n1,NGA,Nigeria,51,2010-SE01,2010-SE52,11,1
+gripe_h1n1,NIC,Nicaragua,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,NLD,Netherlands (Kingdom of the),89,2009-SE17,2010-SE52,21,1
+gripe_h1n1,NOR,Norway,88,2009-SE16,2010-SE52,21,1
+gripe_h1n1,NZL,New Zealand,66,2009-SE25,2010-SE39,16,1
+gripe_h1n1,OMN,Oman,51,2010-SE01,2010-SE51,11,1
+gripe_h1n1,PAK,Pakistan,104,2009-SE02,2010-SE52,24,1
+gripe_h1n1,PAN,Panama,53,2009-SE21,2010-SE52,12,1
+gripe_h1n1,PER,Peru,52,2010-SE01,2010-SE52,11,1
+gripe_h1n1,PHL,Philippines,83,2009-SE17,2010-SE51,20,1
+gripe_h1n1,POL,Poland,104,2009-SE02,2010-SE52,24,1
+gripe_h1n1,PRT,Portugal,53,2009-SE47,2010-SE52,11,1
+gripe_h1n1,PRY,Paraguay,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,ROU,Romania,80,2009-SE25,2010-SE52,19,1
+gripe_h1n1,RUS,Russian Federation,79,2009-SE25,2010-SE52,19,1
+gripe_h1n1,RWA,Rwanda,51,2010-SE01,2010-SE51,11,1
+gripe_h1n1,SDN,Sudan,21,2009-SE29,2009-SE51,5,1
+gripe_h1n1,SEN,Senegal,105,2009-SE01,2010-SE52,25,1
+gripe_h1n1,SGP,Singapore,99,2009-SE01,2010-SE52,23,1
+gripe_h1n1,SLV,El Salvador,95,2009-SE01,2010-SE50,22,1
+gripe_h1n1,SRB,Serbia,85,2009-SE16,2010-SE52,19,1
+gripe_h1n1,SUR,Suriname,31,2009-SE01,2009-SE33,7,1
+gripe_h1n1,SVK,Slovakia,87,2009-SE16,2010-SE52,21,1
+gripe_h1n1,SVN,Slovenia,80,2009-SE25,2010-SE52,19,1
+gripe_h1n1,SWE,Sweden,81,2009-SE25,2010-SE52,19,1
+gripe_h1n1,TGO,Togo,36,2010-SE17,2010-SE52,7,1
+gripe_h1n1,THA,Thailand,103,2009-SE01,2010-SE51,25,1
+gripe_h1n1,TUN,Tunisia,64,2009-SE25,2010-SE52,14,1
+gripe_h1n1,TUR,Türkiye,49,2009-SE23,2010-SE52,8,1
+gripe_h1n1,TZA,United Republic of Tanzania,68,2009-SE37,2010-SE52,16,1
+gripe_h1n1,UGA,Uganda,72,2009-SE31,2010-SE51,17,1
+gripe_h1n1,UKR,Ukraine,95,2009-SE01,2010-SE52,21,1
+gripe_h1n1,URY,Uruguay,43,2009-SE22,2010-SE52,9,1
+gripe_h1n1,USA,United States of America,91,2009-SE15,2010-SE52,21,1
+gripe_h1n1,VNM,Viet Nam,57,2009-SE27,2010-SE52,11,1
+gripe_h1n1,ZAF,South Africa,81,2009-SE25,2010-SE52,19,1
+gripe_h1n1,ZMB,Zambia,48,2010-SE01,2010-SE48,11,1
+gripe_h1n1,X09,,,,,,"excluido: subnacional (United Kingdom, England)"
+gripe_h1n1,X11,,,,,,"excluido: subnacional (United Kingdom, Northern Ireland)"
+gripe_h1n1,X12,,,,,,"excluido: subnacional (United Kingdom, Scotland)"
+ebola,Guinea: beyla,Guinea: beyla,21,2014-SE40,2015-SE10,5,1
+ebola,Guinea: boffa,Guinea: boffa,29,2014-SE23,2015-SE10,6,1
+ebola,Guinea: boke,Guinea: boke,19,2014-SE42,2015-SE10,4,1
+ebola,Guinea: conakry,Guinea: conakry,37,2014-SE15,2015-SE10,7,1
+ebola,Guinea: coyah,Guinea: coyah,24,2014-SE37,2015-SE10,5,1
+ebola,Guinea: dabola,Guinea: dabola,36,2014-SE16,2015-SE10,8,1
+ebola,Guinea: dalaba,Guinea: dalaba,23,2014-SE38,2015-SE10,5,1
+ebola,Guinea: dinguiraye,Guinea: dinguiraye,36,2014-SE16,2015-SE10,8,1
+ebola,Guinea: dubreka,Guinea: dubreka,27,2014-SE34,2015-SE10,6,1
+ebola,Guinea: faranah,Guinea: faranah,19,2014-SE42,2015-SE10,4,1
+ebola,Guinea: forecariah,Guinea: forecariah,25,2014-SE36,2015-SE10,6,1
+ebola,Guinea: fria,Guinea: fria,11,2014-SE52,2015-SE10,2,0
+ebola,Guinea: gaoual,Guinea: gaoual,4,2015-SE07,2015-SE10,0,0
+ebola,Guinea: gueckedou,Guinea: gueckedou,37,2014-SE15,2015-SE10,7,1
+ebola,Guinea: kankan,Guinea: kankan,18,2014-SE43,2015-SE10,4,1
+ebola,Guinea: kerouane,Guinea: kerouane,25,2014-SE36,2015-SE10,6,1
+ebola,Guinea: kindia,Guinea: kindia,22,2014-SE39,2015-SE10,5,1
+ebola,Guinea: kissidougou,Guinea: kissidougou,37,2014-SE15,2015-SE10,7,1
+ebola,Guinea: koundara,Guinea: koundara,3,2015-SE01,2015-SE07,0,0
+ebola,Guinea: kouroussa,Guinea: kouroussa,28,2014-SE26,2015-SE10,6,1
+ebola,Guinea: labe,Guinea: labe,9,2014-SE52,2015-SE10,1,0
+ebola,Guinea: lelouma,Guinea: lelouma,0,,,0,0
+ebola,Guinea: lola,Guinea: lola,20,2014-SE41,2015-SE10,4,1
+ebola,Guinea: macenta,Guinea: macenta,37,2014-SE15,2015-SE10,7,1
+ebola,Guinea: mali,Guinea: mali,6,2015-SE05,2015-SE10,0,0
+ebola,Guinea: mamou,Guinea: mamou,19,2014-SE42,2015-SE10,4,1
+ebola,Guinea: nzerekore,Guinea: nzerekore,27,2014-SE34,2015-SE10,6,1
+ebola,Guinea: pita,Guinea: pita,27,2014-SE34,2015-SE10,6,1
+ebola,Guinea: siguiri,Guinea: siguiri,27,2014-SE34,2015-SE10,6,1
+ebola,Guinea: telimele,Guinea: telimele,30,2014-SE22,2015-SE10,6,1
+ebola,Guinea: tougue,Guinea: tougue,6,2015-SE05,2015-SE10,0,0
+ebola,Guinea: yomou,Guinea: yomou,27,2014-SE34,2015-SE10,6,1
+ebola,Liberia: bomi county,Liberia: bomi county,26,2014-SE34,2015-SE07,5,1
+ebola,Liberia: bong county,Liberia: bong county,31,2014-SE16,2015-SE07,6,1
+ebola,Liberia: gbarpolu county,Liberia: gbarpolu county,24,2014-SE36,2015-SE07,5,1
+ebola,Liberia: grand bassa,Liberia: grand bassa,26,2014-SE34,2015-SE07,5,1
+ebola,Liberia: grand cape mount,Liberia: grand cape mount,28,2014-SE16,2015-SE07,6,1
+ebola,Liberia: grand gedeh,Liberia: grand gedeh,26,2014-SE34,2015-SE07,5,1
+ebola,Liberia: grand kru,Liberia: grand kru,21,2014-SE39,2015-SE07,4,1
+ebola,Liberia: lofa county,Liberia: lofa county,33,2014-SE16,2015-SE07,6,1
+ebola,Liberia: margibi county,Liberia: margibi county,33,2014-SE16,2015-SE07,6,1
+ebola,Liberia: maryland county,Liberia: maryland county,22,2014-SE38,2015-SE07,4,1
+ebola,Liberia: montserrado county,Liberia: montserrado county,31,2014-SE16,2015-SE07,6,1
+ebola,Liberia: nimba county,Liberia: nimba county,32,2014-SE16,2015-SE07,6,1
+ebola,Liberia: river gee county,Liberia: river gee county,26,2014-SE34,2015-SE07,5,1
+ebola,Liberia: rivercess county,Liberia: rivercess county,26,2014-SE34,2015-SE07,5,1
+ebola,Liberia: sinoe county,Liberia: sinoe county,26,2014-SE34,2015-SE07,5,1
+ebola,Sierra Leone: bo,Sierra Leone: bo,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: bombali,Sierra Leone: bombali,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: bonthe,Sierra Leone: bonthe,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: kailahun,Sierra Leone: kailahun,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: kambia,Sierra Leone: kambia,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: kenema,Sierra Leone: kenema,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: koinadugu,Sierra Leone: koinadugu,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: kono,Sierra Leone: kono,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: moyamba,Sierra Leone: moyamba,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: port loko,Sierra Leone: port loko,15,2014-SE34,2014-SE48,3,1
+ebola,Sierra Leone: pujehun,Sierra Leone: pujehun,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: tonkolili,Sierra Leone: tonkolili,32,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: western area rural,Sierra Leone: western area rural,30,2014-SE34,2015-SE13,7,1
+ebola,Sierra Leone: western area urban,Sierra Leone: western area urban,30,2014-SE34,2015-SE13,7,1
+ebola,"Guinea: ( guekedou, macenta and kissidougou",,,,,,excluido: varios distritos juntos
+ebola,"Guinea: ( guekedou, macenta and kissidougou)",,,,,,excluido: varios distritos juntos
+ebola,Guinea: dabola and djingaraye,,,,,,excluido: varios distritos juntos
+ebola,"Guinea: guekedou, macenta, nzerekore and kissidougou",,,,,,excluido: varios distritos juntos
+ebola,Guinea: national,,,,,,excluido: total nacional
+ebola,Liberia: national,,,,,,excluido: total nacional
+ebola,Sierra Leone: freetown,,,,,,excluido: ambigua con Western Area Urban
+ebola,Sierra Leone: national,,,,,,excluido: total nacional
+ebola,Sierra Leone: port,,,,,,excluido: etiqueta truncada
+ebola,Sierra Leone: western area,,,,,,excluido: agregado (Western Area Rural + Urban)
+colera_yemen,Moklla,Moklla,24,2017-SE27,2018-SE07,4,1
+colera_yemen,Say'on,Say'on,27,2017-SE28,2018-SE07,5,1
+colera_yemen,YE11,Ibb,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE12,Abyan,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE13,Amanat Al Asimah,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE14,Al Bayda,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE15,Taizz,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE16,Al Jawf,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE17,Hajjah,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE18,Al Hudaydah,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE20,Dhamar,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE21,Shabwah,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE22,Sa'ada,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE23,Sana'a,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE24,Aden,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE25,Lahj,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE26,Marib,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE27,Al Mahwit,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE28,Al Maharah,31,2017-SE24,2018-SE07,6,1
+colera_yemen,YE29,Amran,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE30,Al Dhale'e,33,2017-SE22,2018-SE07,5,1
+colera_yemen,YE31,Raymah,33,2017-SE22,2018-SE07,5,1
+internet,ABW,Aruba,21,1990,2017,4,1
+internet,AFG,Afghanistan,25,1990,2024,4,1
+internet,AGO,Angola,30,1990,2024,5,1
+internet,ALB,Albania,31,1990,2024,5,1
+internet,AND,Andorra,29,1990,2024,5,1
+internet,ARE,United Arab Emirates,31,1990,2024,5,1
+internet,ARG,Argentina,34,1990,2024,6,1
+internet,ARM,Armenia,32,1990,2024,6,1
+internet,ASM,American Samoa,1,1990,1990,0,0
+internet,ATG,Antigua and Barbuda,31,1990,2024,5,1
+internet,AUS,Australia,32,1990,2024,6,1
+internet,AUT,Austria,36,1990,2025,6,1
+internet,AZE,Azerbaijan,31,1990,2025,6,1
+internet,BDI,Burundi,35,1990,2024,6,1
+internet,BEL,Belgium,35,1990,2024,6,1
+internet,BEN,Benin,30,1990,2024,5,1
+internet,BFA,Burkina Faso,30,1990,2024,5,1
+internet,BGD,Bangladesh,29,1990,2024,5,1
+internet,BGR,Bulgaria,33,1990,2024,6,1
+internet,BHR,Bahrain,31,1990,2024,5,1
+internet,BHS,"Bahamas, The",31,1990,2024,5,1
+internet,BIH,Bosnia and Herzegovina,30,1990,2024,5,1
+internet,BLR,Belarus,29,1990,2024,6,1
+internet,BLZ,Belize,29,1990,2024,5,1
+internet,BMU,Bermuda,24,1990,2017,4,1
+internet,BOL,Bolivia,31,1990,2024,5,1
+internet,BRA,Brazil,35,1990,2024,6,1
+internet,BRB,Barbados,31,1990,2024,5,1
+internet,BRN,Brunei Darussalam,31,1990,2024,5,1
+internet,BTN,Bhutan,27,1990,2024,4,1
+internet,BWA,Botswana,31,1990,2024,6,1
+internet,CAF,Central African Republic,28,1990,2024,5,1
+internet,CAN,Canada,35,1990,2024,6,1
+internet,CHE,Switzerland,36,1990,2025,6,1
+internet,CHI,Channel Islands,0,,,0,0
+internet,CHL,Chile,34,1990,2024,6,1
+internet,CHN,China,34,1990,2025,6,1
+internet,CIV,Cote d'Ivoire,31,1990,2024,5,1
+internet,CMR,Cameroon,29,1990,2024,5,1
+internet,COD,"Congo, Dem. Rep.",29,1990,2024,5,1
+internet,COG,"Congo, Rep.",30,1990,2024,5,1
+internet,COL,Colombia,32,1990,2024,6,1
+internet,COM,Comoros,28,1990,2024,5,1
+internet,CPV,Cabo Verde,29,1990,2024,5,1
+internet,CRI,Costa Rica,34,1990,2024,6,1
+internet,CUB,Cuba,31,1990,2024,5,1
+internet,CUW,Curacao,2,2016,2017,0,0
+internet,CYM,Cayman Islands,17,1990,2017,2,0
+internet,CYP,Cyprus,34,1990,2024,6,1
+internet,CZE,Czechia,33,1990,2024,6,1
+internet,DEU,Germany,35,1990,2024,6,1
+internet,DJI,Djibouti,31,1990,2024,5,1
+internet,DMA,Dominica,29,1990,2024,5,1
+internet,DNK,Denmark,35,1990,2024,6,1
+internet,DOM,Dominican Republic,31,1990,2024,5,1
+internet,DZA,Algeria,32,1990,2024,6,1
+internet,ECU,Ecuador,34,1990,2024,6,1
+internet,EGY,"Egypt, Arab Rep.",33,1990,2024,6,1
+internet,ERI,Eritrea,25,1990,2020,4,1
+internet,ESP,Spain,35,1990,2024,6,1
+internet,EST,Estonia,34,1990,2024,6,1
+internet,ETH,Ethiopia,31,1990,2024,5,1
+internet,FIN,Finland,35,1990,2024,6,1
+internet,FJI,Fiji,33,1990,2024,6,1
+internet,FRA,France,35,1990,2024,6,1
+internet,FRO,Faroe Islands,24,1990,2017,4,1
+internet,FSM,"Micronesia, Fed. Sts.",29,1990,2024,5,1
+internet,GAB,Gabon,30,1990,2024,5,1
+internet,GBR,United Kingdom,35,1990,2024,6,1
+internet,GEO,Georgia,31,1990,2024,5,1
+internet,GHA,Ghana,31,1990,2024,5,1
+internet,GIB,Gibraltar,18,1990,2016,3,1
+internet,GIN,Guinea,32,1990,2024,6,1
+internet,GMB,"Gambia, The",31,1990,2024,5,1
+internet,GNB,Guinea-Bissau,29,1990,2024,5,1
+internet,GNQ,Equatorial Guinea,29,1990,2024,5,1
+internet,GRC,Greece,35,1990,2024,6,1
+internet,GRD,Grenada,35,1990,2024,6,1
+internet,GRL,Greenland,25,1990,2017,5,1
+internet,GTM,Guatemala,31,1990,2024,5,1
+internet,GUM,Guam,25,1990,2017,5,1
+internet,GUY,Guyana,30,1990,2024,5,1
+internet,HKG,"Hong Kong SAR, China",35,1990,2024,6,1
+internet,HND,Honduras,31,1990,2024,5,1
+internet,HRV,Croatia,33,1990,2024,6,1
+internet,HTI,Haiti,29,1990,2024,5,1
+internet,HUN,Hungary,35,1990,2024,6,1
+internet,IDN,Indonesia,32,1990,2024,6,1
+internet,IMN,Isle of Man,0,,,0,0
+internet,IND,India,35,1990,2025,6,1
+internet,IRL,Ireland,35,1990,2024,6,1
+internet,IRN,"Iran, Islamic Rep.",32,1990,2024,6,1
+internet,IRQ,Iraq,25,1990,2024,4,1
+internet,ISL,Iceland,35,1990,2024,6,1
+internet,ISR,Israel,35,1990,2024,6,1
+internet,ITA,Italy,35,1990,2024,6,1
+internet,JAM,Jamaica,32,1990,2024,6,1
+internet,JOR,Jordan,31,1990,2024,5,1
+internet,JPN,Japan,35,1990,2024,6,1
+internet,KAZ,Kazakhstan,32,1990,2024,6,1
+internet,KEN,Kenya,31,1990,2024,5,1
+internet,KGZ,Kyrgyz Republic,28,1990,2024,5,1
+internet,KHM,Cambodia,29,1990,2024,5,1
+internet,KIR,Kiribati,28,1990,2024,5,1
+internet,KNA,St. Kitts and Nevis,30,1990,2024,5,1
+internet,KOR,"Korea, Rep.",35,1990,2024,6,1
+internet,KWT,Kuwait,34,1990,2025,6,1
+internet,LAO,Lao PDR,28,1990,2024,5,1
+internet,LBN,Lebanon,31,1990,2024,5,1
+internet,LBR,Liberia,29,1990,2024,5,1
+internet,LBY,Libya,27,1990,2024,4,1
+internet,LCA,St. Lucia,31,1990,2024,5,1
+internet,LIE,Liechtenstein,25,1990,2024,4,1
+internet,LKA,Sri Lanka,32,1990,2024,6,1
+internet,LSO,Lesotho,30,1990,2024,5,1
+internet,LTU,Lithuania,30,1990,2024,5,1
+internet,LUX,Luxembourg,35,1990,2025,6,1
+internet,LVA,Latvia,30,1990,2024,5,1
+internet,MAC,"Macao SAR, China",32,1990,2024,6,1
+internet,MAF,St. Martin (French part),0,,,0,0
+internet,MAR,Morocco,31,1990,2024,5,1
+internet,MCO,Monaco,25,1990,2024,4,1
+internet,MDA,Moldova,32,1990,2024,6,1
+internet,MDG,Madagascar,30,1990,2024,5,1
+internet,MDV,Maldives,35,1990,2024,6,1
+internet,MEX,Mexico,35,1990,2024,6,1
+internet,MHL,Marshall Islands,33,1990,2024,6,1
+internet,MKD,North Macedonia,32,1990,2025,5,1
+internet,MLI,Mali,30,1990,2024,5,1
+internet,MLT,Malta,31,1990,2024,5,1
+internet,MMR,Myanmar,22,1990,2020,3,1
+internet,MNE,Montenegro,21,2004,2024,3,1
+internet,MNG,Mongolia,29,1990,2024,5,1
+internet,MNP,Northern Mariana Islands,1,1990,1990,0,0
+internet,MOZ,Mozambique,30,1990,2024,5,1
+internet,MRT,Mauritania,29,1990,2024,5,1
+internet,MUS,Mauritius,30,1990,2024,5,1
+internet,MWI,Malawi,29,1990,2024,5,1
+internet,MYS,Malaysia,34,1990,2024,6,1
+internet,NAM,Namibia,31,1990,2024,5,1
+internet,NCL,New Caledonia,23,1990,2017,4,1
+internet,NER,Niger,30,1990,2024,5,1
+internet,NGA,Nigeria,30,1990,2024,5,1
+internet,NIC,Nicaragua,32,1990,2024,6,1
+internet,NLD,Netherlands,35,1990,2024,6,1
+internet,NOR,Norway,35,1990,2024,6,1
+internet,NPL,Nepal,35,1990,2024,6,1
+internet,NRU,Naoero,10,1990,2024,1,0
+internet,NZL,New Zealand,34,1990,2024,6,1
+internet,OMN,Oman,30,1990,2024,5,1
+internet,PAK,Pakistan,27,1990,2024,5,1
+internet,PAN,Panama,32,1990,2024,6,1
+internet,PER,Peru,32,1990,2024,6,1
+internet,PHL,Philippines,32,1990,2024,6,1
+internet,PLW,Palau,7,1990,2024,0,0
+internet,PNG,Papua New Guinea,30,1990,2024,5,1
+internet,POL,Poland,35,1990,2024,6,1
+internet,PRI,Puerto Rico (US),29,1990,2022,6,1
+internet,PRK,"Korea, Dem. People's Rep.",9,1990,2004,1,0
+internet,PRT,Portugal,35,1990,2024,6,1
+internet,PRY,Paraguay,30,1990,2024,5,1
+internet,PSE,West Bank and Gaza,24,1990,2023,4,1
+internet,PYF,French Polynesia,23,1990,2017,4,1
+internet,QAT,Qatar,31,1990,2024,5,1
+internet,ROU,Romania,33,1990,2024,6,1
+internet,RUS,Russian Federation,34,1990,2024,6,1
+internet,RWA,Rwanda,29,1990,2024,5,1
+internet,SAU,Saudi Arabia,31,1990,2024,5,1
+internet,SDN,Sudan,16,1990,2017,2,0
+internet,SEN,Senegal,31,1990,2024,5,1
+internet,SGP,Singapore,35,1990,2024,6,1
+internet,SLB,Solomon Islands,31,1990,2024,5,1
+internet,SLE,Sierra Leone,33,1990,2024,6,1
+internet,SLV,El Salvador,30,1990,2024,5,1
+internet,SMR,San Marino,24,1990,2024,3,1
+internet,SOM,"Somalia, Fed. Rep.",28,1990,2024,5,1
+internet,SRB,Serbia,21,2004,2024,3,1
+internet,SSD,South Sudan,8,2012,2019,1,0
+internet,STP,Sao Tome and Principe,28,1990,2024,5,1
+internet,SUR,Suriname,27,1990,2023,4,1
+internet,SVK,Slovak Republic,33,1990,2024,6,1
+internet,SVN,Slovenia,33,1990,2024,6,1
+internet,SWE,Sweden,36,1990,2025,6,1
+internet,SWZ,Eswatini,31,1990,2024,5,1
+internet,SXM,Sint Maarten (Dutch part),0,,,0,0
+internet,SYC,Seychelles,29,1990,2024,5,1
+internet,SYR,Syrian Arab Republic,29,1990,2018,5,1
+internet,TCA,Turks and Caicos Islands,1,1990,1990,0,0
+internet,TCD,Chad,29,1990,2024,5,1
+internet,TGO,Togo,35,1990,2024,6,1
+internet,THA,Thailand,35,1990,2024,6,1
+internet,TJK,Tajikistan,27,1990,2024,4,1
+internet,TKM,Turkmenistan,19,1990,2016,3,1
+internet,TLS,Timor-Leste,19,1990,2021,3,1
+internet,TON,Tonga,31,1990,2024,5,1
+internet,TTO,Trinidad and Tobago,31,1990,2024,5,1
+internet,TUN,Tunisia,30,1990,2024,6,1
+internet,TUR,Turkiye,34,1990,2025,6,1
+internet,TUV,Tuvalu,19,1990,2017,3,1
+internet,TZA,Tanzania,30,1990,2024,5,1
+internet,UGA,Uganda,31,1990,2024,5,1
+internet,UKR,Ukraine,33,1990,2024,6,1
+internet,URY,Uruguay,32,1990,2024,6,1
+internet,USA,United States,35,1990,2024,6,1
+internet,UZB,Uzbekistan,31,1990,2024,5,1
+internet,VCT,St. Vincent and the Grenadines,31,1990,2024,5,1
+internet,VEN,"Venezuela, RB",32,1990,2024,6,1
+internet,VGB,British Virgin Islands,8,1990,2017,0,0
+internet,VIR,Virgin Islands (U.S.),25,1990,2017,5,1
+internet,VNM,Viet Nam,30,1990,2024,5,1
+internet,VUT,Vanuatu,21,1990,2015,3,1
+internet,WSM,Samoa,19,1990,2014,3,1
+internet,XKX,Kosovo,2,2017,2018,0,0
+internet,YEM,"Yemen, Rep.",23,1990,2019,4,1
+internet,ZAF,South Africa,35,1990,2024,6,1
+internet,ZMB,Zambia,32,1990,2024,6,1
+internet,ZWE,Zimbabwe,32,1990,2024,6,1
+internet,AFE,,,,,,excluido: agregado del Banco Mundial
+internet,AFW,,,,,,excluido: agregado del Banco Mundial
+internet,ARB,,,,,,excluido: agregado del Banco Mundial
+internet,CEB,,,,,,excluido: agregado del Banco Mundial
+internet,CSS,,,,,,excluido: agregado del Banco Mundial
+internet,EAP,,,,,,excluido: agregado del Banco Mundial
+internet,EAR,,,,,,excluido: agregado del Banco Mundial
+internet,EAS,,,,,,excluido: agregado del Banco Mundial
+internet,ECA,,,,,,excluido: agregado del Banco Mundial
+internet,ECS,,,,,,excluido: agregado del Banco Mundial
+internet,EMU,,,,,,excluido: agregado del Banco Mundial
+internet,EUU,,,,,,excluido: agregado del Banco Mundial
+internet,FCV,,,,,,excluido: agregado del Banco Mundial
+internet,HPC,,,,,,excluido: agregado del Banco Mundial
+internet,High income,,,,,,excluido: sin código ISO3
+internet,IBD,,,,,,excluido: agregado del Banco Mundial
+internet,IBT,,,,,,excluido: agregado del Banco Mundial
+internet,IDA,,,,,,excluido: agregado del Banco Mundial
+internet,IDB,,,,,,excluido: agregado del Banco Mundial
+internet,IDX,,,,,,excluido: agregado del Banco Mundial
+internet,LAC,,,,,,excluido: agregado del Banco Mundial
+internet,LCN,,,,,,excluido: agregado del Banco Mundial
+internet,LDC,,,,,,excluido: agregado del Banco Mundial
+internet,LMY,,,,,,excluido: agregado del Banco Mundial
+internet,LTE,,,,,,excluido: agregado del Banco Mundial
+internet,Low income,,,,,,excluido: sin código ISO3
+internet,Lower middle income,,,,,,excluido: sin código ISO3
+internet,MEA,,,,,,excluido: agregado del Banco Mundial
+internet,MIC,,,,,,excluido: agregado del Banco Mundial
+internet,MNA,,,,,,excluido: agregado del Banco Mundial
+internet,NAC,,,,,,excluido: agregado del Banco Mundial
+internet,Not classified,,,,,,excluido: sin código ISO3
+internet,OED,,,,,,excluido: agregado del Banco Mundial
+internet,OSS,,,,,,excluido: agregado del Banco Mundial
+internet,PRE,,,,,,excluido: agregado del Banco Mundial
+internet,PSS,,,,,,excluido: agregado del Banco Mundial
+internet,PST,,,,,,excluido: agregado del Banco Mundial
+internet,SAS,,,,,,excluido: agregado del Banco Mundial
+internet,SSA,,,,,,excluido: agregado del Banco Mundial
+internet,SSF,,,,,,excluido: agregado del Banco Mundial
+internet,SST,,,,,,excluido: agregado del Banco Mundial
+internet,TEA,,,,,,excluido: agregado del Banco Mundial
+internet,TEC,,,,,,excluido: agregado del Banco Mundial
+internet,TLA,,,,,,excluido: agregado del Banco Mundial
+internet,TMN,,,,,,excluido: agregado del Banco Mundial
+internet,TSA,,,,,,excluido: agregado del Banco Mundial
+internet,TSS,,,,,,excluido: agregado del Banco Mundial
+internet,Upper middle income,,,,,,excluido: sin código ISO3
+internet,WLD,,,,,,excluido: agregado del Banco Mundial
+movil,ABW,Aruba,45,1960,2022,7,1
+movil,AFG,Afghanistan,53,1960,2024,9,1
+movil,AGO,Angola,53,1960,2024,9,1
+movil,ALB,Albania,53,1960,2024,9,1
+movil,AND,Andorra,53,1960,2024,9,1
+movil,ARE,United Arab Emirates,43,1982,2024,7,1
+movil,ARG,Argentina,53,1960,2024,9,1
+movil,ARM,Armenia,53,1960,2024,9,1
+movil,ASM,American Samoa,33,1960,2004,5,1
+movil,ATG,Antigua and Barbuda,44,1960,2022,7,1
+movil,AUS,Australia,53,1960,2024,9,1
+movil,AUT,Austria,53,1960,2024,9,1
+movil,AZE,Azerbaijan,53,1960,2024,9,1
+movil,BDI,Burundi,52,1960,2023,9,1
+movil,BEL,Belgium,53,1960,2024,9,1
+movil,BEN,Benin,53,1960,2024,9,1
+movil,BFA,Burkina Faso,53,1960,2024,9,1
+movil,BGD,Bangladesh,53,1960,2024,9,1
+movil,BGR,Bulgaria,53,1960,2024,9,1
+movil,BHR,Bahrain,53,1960,2024,9,1
+movil,BHS,"Bahamas, The",52,1960,2024,9,1
+movil,BIH,Bosnia and Herzegovina,53,1960,2024,9,1
+movil,BLR,Belarus,53,1960,2024,9,1
+movil,BLZ,Belize,51,1960,2022,9,1
+movil,BMU,Bermuda,48,1960,2024,9,1
+movil,BOL,Bolivia,52,1960,2024,9,1
+movil,BRA,Brazil,53,1960,2024,9,1
+movil,BRB,Barbados,51,1960,2022,9,1
+movil,BRN,Brunei Darussalam,52,1960,2024,9,1
+movil,BTN,Bhutan,53,1960,2024,9,1
+movil,BWA,Botswana,53,1960,2024,9,1
+movil,CAF,Central African Republic,51,1960,2022,9,1
+movil,CAN,Canada,53,1960,2024,9,1
+movil,CHE,Switzerland,53,1960,2024,9,1
+movil,CHI,Channel Islands,0,,,0,0
+movil,CHL,Chile,53,1960,2024,9,1
+movil,CHN,China,53,1960,2024,9,1
+movil,CIV,Cote d'Ivoire,53,1960,2024,9,1
+movil,CMR,Cameroon,53,1960,2024,9,1
+movil,COD,"Congo, Dem. Rep.",50,1960,2024,9,1
+movil,COG,"Congo, Rep.",52,1960,2024,9,1
+movil,COL,Colombia,53,1960,2024,9,1
+movil,COM,Comoros,52,1960,2023,9,1
+movil,CPV,Cabo Verde,53,1960,2024,9,1
+movil,CRI,Costa Rica,53,1960,2024,9,1
+movil,CUB,Cuba,53,1960,2024,9,1
+movil,CUW,Curacao,15,2009,2023,2,0
+movil,CYM,Cayman Islands,49,1960,2022,9,1
+movil,CYP,Cyprus,53,1960,2024,9,1
+movil,CZE,Czechia,53,1960,2024,9,1
+movil,DEU,Germany,53,1960,2024,9,1
+movil,DJI,Djibouti,52,1960,2023,9,1
+movil,DMA,Dominica,51,1960,2022,9,1
+movil,DNK,Denmark,53,1960,2024,9,1
+movil,DOM,Dominican Republic,53,1960,2024,9,1
+movil,DZA,Algeria,53,1960,2024,9,1
+movil,ECU,Ecuador,53,1960,2024,9,1
+movil,EGY,"Egypt, Arab Rep.",53,1960,2024,9,1
+movil,ERI,Eritrea,50,1960,2022,9,1
+movil,ESP,Spain,50,1960,2024,9,1
+movil,EST,Estonia,53,1960,2024,9,1
+movil,ETH,Ethiopia,52,1960,2024,9,1
+movil,FIN,Finland,53,1960,2024,9,1
+movil,FJI,Fiji,53,1960,2024,9,1
+movil,FRA,France,52,1960,2023,9,1
+movil,FRO,Faroe Islands,51,1960,2022,9,1
+movil,FSM,"Micronesia, Fed. Sts.",49,1960,2022,9,1
+movil,GAB,Gabon,53,1960,2024,9,1
+movil,GBR,United Kingdom,53,1960,2024,9,1
+movil,GEO,Georgia,53,1960,2024,9,1
+movil,GHA,Ghana,53,1960,2024,9,1
+movil,GIB,Gibraltar,50,1960,2022,9,1
+movil,GIN,Guinea,51,1960,2023,9,1
+movil,GMB,"Gambia, The",53,1960,2024,9,1
+movil,GNB,Guinea-Bissau,53,1960,2024,9,1
+movil,GNQ,Equatorial Guinea,51,1960,2022,9,1
+movil,GRC,Greece,53,1960,2024,9,1
+movil,GRD,Grenada,51,1960,2022,9,1
+movil,GRL,Greenland,50,1960,2022,9,1
+movil,GTM,Guatemala,53,1960,2024,9,1
+movil,GUM,Guam,33,1960,2004,5,1
+movil,GUY,Guyana,50,1960,2022,9,1
+movil,HKG,"Hong Kong SAR, China",53,1960,2024,9,1
+movil,HND,Honduras,53,1960,2024,9,1
+movil,HRV,Croatia,53,1960,2024,9,1
+movil,HTI,Haiti,51,1960,2022,9,1
+movil,HUN,Hungary,53,1960,2024,9,1
+movil,IDN,Indonesia,53,1960,2024,9,1
+movil,IMN,Isle of Man,0,,,0,0
+movil,IND,India,53,1960,2024,9,1
+movil,IRL,Ireland,53,1960,2024,9,1
+movil,IRN,"Iran, Islamic Rep.",53,1960,2024,9,1
+movil,IRQ,Iraq,53,1960,2024,9,1
+movil,ISL,Iceland,53,1960,2024,9,1
+movil,ISR,Israel,35,1990,2024,6,1
+movil,ITA,Italy,53,1960,2024,9,1
+movil,JAM,Jamaica,53,1960,2024,9,1
+movil,JOR,Jordan,53,1960,2024,9,1
+movil,JPN,Japan,52,1960,2023,9,1
+movil,KAZ,Kazakhstan,53,1960,2024,9,1
+movil,KEN,Kenya,53,1960,2024,9,1
+movil,KGZ,Kyrgyz Republic,53,1960,2024,9,1
+movil,KHM,Cambodia,53,1960,2024,9,1
+movil,KIR,Kiribati,53,1960,2024,9,1
+movil,KNA,St. Kitts and Nevis,47,1960,2023,7,1
+movil,KOR,"Korea, Rep.",51,1960,2024,9,1
+movil,KWT,Kuwait,52,1960,2023,9,1
+movil,LAO,Lao PDR,52,1960,2023,9,1
+movil,LBN,Lebanon,51,1960,2022,9,1
+movil,LBR,Liberia,50,1960,2022,9,1
+movil,LBY,Libya,50,1960,2022,9,1
+movil,LCA,St. Lucia,48,1960,2022,9,1
+movil,LIE,Liechtenstein,28,1990,2024,5,1
+movil,LKA,Sri Lanka,53,1960,2024,9,1
+movil,LSO,Lesotho,53,1960,2024,9,1
+movil,LTU,Lithuania,53,1960,2024,9,1
+movil,LUX,Luxembourg,52,1960,2023,9,1
+movil,LVA,Latvia,53,1960,2024,9,1
+movil,MAC,"Macao SAR, China",53,1960,2024,9,1
+movil,MAF,St. Martin (French part),0,,,0,0
+movil,MAR,Morocco,53,1960,2024,9,1
+movil,MCO,Monaco,53,1960,2024,9,1
+movil,MDA,Moldova,53,1960,2024,9,1
+movil,MDG,Madagascar,52,1960,2023,9,1
+movil,MDV,Maldives,53,1960,2024,9,1
+movil,MEX,Mexico,53,1960,2024,9,1
+movil,MHL,Marshall Islands,41,1960,2022,5,1
+movil,MKD,North Macedonia,53,1960,2024,9,1
+movil,MLI,Mali,51,1960,2022,9,1
+movil,MLT,Malta,53,1960,2024,9,1
+movil,MMR,Myanmar,53,1960,2024,9,1
+movil,MNE,Montenegro,21,2004,2024,3,1
+movil,MNG,Mongolia,53,1960,2024,9,1
+movil,MNP,Northern Mariana Islands,28,1960,2004,4,1
+movil,MOZ,Mozambique,53,1960,2024,9,1
+movil,MRT,Mauritania,53,1960,2024,9,1
+movil,MUS,Mauritius,53,1960,2024,9,1
+movil,MWI,Malawi,53,1960,2024,9,1
+movil,MYS,Malaysia,53,1960,2024,9,1
+movil,NAM,Namibia,53,1960,2024,9,1
+movil,NCL,New Caledonia,48,1960,2022,8,1
+movil,NER,Niger,52,1960,2024,9,1
+movil,NGA,Nigeria,53,1960,2024,9,1
+movil,NIC,Nicaragua,53,1960,2024,9,1
+movil,NLD,Netherlands,53,1960,2024,9,1
+movil,NOR,Norway,53,1960,2024,9,1
+movil,NPL,Nepal,53,1960,2024,9,1
+movil,NRU,Naoero,40,1960,2022,7,1
+movil,NZL,New Zealand,53,1960,2024,9,1
+movil,OMN,Oman,53,1960,2024,9,1
+movil,PAK,Pakistan,53,1960,2024,9,1
+movil,PAN,Panama,52,1960,2023,9,1
+movil,PER,Peru,53,1960,2024,9,1
+movil,PHL,Philippines,53,1960,2024,9,1
+movil,PLW,Palau,19,2002,2023,3,1
+movil,PNG,Papua New Guinea,53,1960,2024,9,1
+movil,POL,Poland,53,1960,2024,9,1
+movil,PRI,Puerto Rico (US),52,1960,2024,9,1
+movil,PRK,"Korea, Dem. People's Rep.",50,1960,2022,9,1
+movil,PRT,Portugal,53,1960,2024,9,1
+movil,PRY,Paraguay,52,1960,2023,9,1
+movil,PSE,West Bank and Gaza,29,1990,2023,4,1
+movil,PYF,French Polynesia,52,1960,2023,9,1
+movil,QAT,Qatar,50,1960,2024,9,1
+movil,ROU,Romania,53,1960,2024,9,1
+movil,RUS,Russian Federation,53,1960,2024,9,1
+movil,RWA,Rwanda,53,1960,2024,9,1
+movil,SAU,Saudi Arabia,35,1990,2024,6,1
+movil,SDN,Sudan,51,1960,2022,9,1
+movil,SEN,Senegal,53,1960,2024,9,1
+movil,SGP,Singapore,49,1960,2024,8,1
+movil,SLB,Solomon Islands,51,1960,2022,9,1
+movil,SLE,Sierra Leone,48,1960,2022,9,1
+movil,SLV,El Salvador,53,1960,2024,9,1
+movil,SMR,San Marino,33,1990,2022,6,1
+movil,SOM,"Somalia, Fed. Rep.",52,1960,2023,9,1
+movil,SRB,Serbia,21,2004,2024,3,1
+movil,SSD,South Sudan,13,2010,2023,2,0
+movil,STP,Sao Tome and Principe,53,1960,2024,9,1
+movil,SUR,Suriname,53,1960,2024,9,1
+movil,SVK,Slovak Republic,53,1960,2024,9,1
+movil,SVN,Slovenia,53,1960,2024,9,1
+movil,SWE,Sweden,53,1960,2024,9,1
+movil,SWZ,Eswatini,53,1960,2024,9,1
+movil,SXM,Sint Maarten (Dutch part),2,2012,2022,0,0
+movil,SYC,Seychelles,53,1960,2024,9,1
+movil,SYR,Syrian Arab Republic,53,1960,2024,9,1
+movil,TCA,Turks and Caicos Islands,31,1960,2004,5,1
+movil,TCD,Chad,53,1960,2024,9,1
+movil,TGO,Togo,53,1960,2024,9,1
+movil,THA,Thailand,53,1960,2024,9,1
+movil,TJK,Tajikistan,52,1960,2023,9,1
+movil,TKM,Turkmenistan,49,1960,2021,8,1
+movil,TLS,Timor-Leste,23,1990,2024,4,1
+movil,TON,Tonga,51,1960,2022,9,1
+movil,TTO,Trinidad and Tobago,53,1960,2024,9,1
+movil,TUN,Tunisia,53,1960,2024,9,1
+movil,TUR,Turkiye,53,1960,2024,9,1
+movil,TUV,Tuvalu,50,1960,2022,9,1
+movil,TZA,Tanzania,53,1960,2024,9,1
+movil,UGA,Uganda,53,1960,2024,9,1
+movil,UKR,Ukraine,52,1960,2023,9,1
+movil,URY,Uruguay,53,1960,2024,9,1
+movil,USA,United States,50,1960,2024,9,1
+movil,UZB,Uzbekistan,53,1960,2024,9,1
+movil,VCT,St. Vincent and the Grenadines,52,1960,2024,9,1
+movil,VEN,"Venezuela, RB",53,1960,2024,9,1
+movil,VGB,British Virgin Islands,35,1960,2024,4,1
+movil,VIR,Virgin Islands (U.S.),32,1960,2022,3,1
+movil,VNM,Viet Nam,53,1960,2024,9,1
+movil,VUT,Vanuatu,52,1960,2023,9,1
+movil,WSM,Samoa,48,1960,2022,9,1
+movil,XKX,Kosovo,7,2005,2022,0,0
+movil,YEM,"Yemen, Rep.",52,1960,2023,9,1
+movil,ZAF,South Africa,53,1960,2024,9,1
+movil,ZMB,Zambia,53,1960,2024,9,1
+movil,ZWE,Zimbabwe,53,1960,2024,9,1
+movil,AFE,,,,,,excluido: agregado del Banco Mundial
+movil,AFW,,,,,,excluido: agregado del Banco Mundial
+movil,ARB,,,,,,excluido: agregado del Banco Mundial
+movil,CEB,,,,,,excluido: agregado del Banco Mundial
+movil,CSS,,,,,,excluido: agregado del Banco Mundial
+movil,EAP,,,,,,excluido: agregado del Banco Mundial
+movil,EAR,,,,,,excluido: agregado del Banco Mundial
+movil,EAS,,,,,,excluido: agregado del Banco Mundial
+movil,ECA,,,,,,excluido: agregado del Banco Mundial
+movil,ECS,,,,,,excluido: agregado del Banco Mundial
+movil,EMU,,,,,,excluido: agregado del Banco Mundial
+movil,EUU,,,,,,excluido: agregado del Banco Mundial
+movil,FCV,,,,,,excluido: agregado del Banco Mundial
+movil,HPC,,,,,,excluido: agregado del Banco Mundial
+movil,High income,,,,,,excluido: sin código ISO3
+movil,IBD,,,,,,excluido: agregado del Banco Mundial
+movil,IBT,,,,,,excluido: agregado del Banco Mundial
+movil,IDA,,,,,,excluido: agregado del Banco Mundial
+movil,IDB,,,,,,excluido: agregado del Banco Mundial
+movil,IDX,,,,,,excluido: agregado del Banco Mundial
+movil,LAC,,,,,,excluido: agregado del Banco Mundial
+movil,LCN,,,,,,excluido: agregado del Banco Mundial
+movil,LDC,,,,,,excluido: agregado del Banco Mundial
+movil,LMY,,,,,,excluido: agregado del Banco Mundial
+movil,LTE,,,,,,excluido: agregado del Banco Mundial
+movil,Low income,,,,,,excluido: sin código ISO3
+movil,Lower middle income,,,,,,excluido: sin código ISO3
+movil,MEA,,,,,,excluido: agregado del Banco Mundial
+movil,MIC,,,,,,excluido: agregado del Banco Mundial
+movil,MNA,,,,,,excluido: agregado del Banco Mundial
+movil,NAC,,,,,,excluido: agregado del Banco Mundial
+movil,Not classified,,,,,,excluido: sin código ISO3
+movil,OED,,,,,,excluido: agregado del Banco Mundial
+movil,OSS,,,,,,excluido: agregado del Banco Mundial
+movil,PRE,,,,,,excluido: agregado del Banco Mundial
+movil,PSS,,,,,,excluido: agregado del Banco Mundial
+movil,PST,,,,,,excluido: agregado del Banco Mundial
+movil,SAS,,,,,,excluido: agregado del Banco Mundial
+movil,SSA,,,,,,excluido: agregado del Banco Mundial
+movil,SSF,,,,,,excluido: agregado del Banco Mundial
+movil,SST,,,,,,excluido: agregado del Banco Mundial
+movil,TEA,,,,,,excluido: agregado del Banco Mundial
+movil,TEC,,,,,,excluido: agregado del Banco Mundial
+movil,TLA,,,,,,excluido: agregado del Banco Mundial
+movil,TMN,,,,,,excluido: agregado del Banco Mundial
+movil,TSA,,,,,,excluido: agregado del Banco Mundial
+movil,TSS,,,,,,excluido: agregado del Banco Mundial
+movil,Upper middle income,,,,,,excluido: sin código ISO3
+movil,WLD,,,,,,excluido: agregado del Banco Mundial
+pib_eeuu,01000,Alabama,29,1997,2025,4,1
+pib_eeuu,02000,Alaska,29,1997,2025,4,1
+pib_eeuu,04000,Arizona,29,1997,2025,4,1
+pib_eeuu,05000,Arkansas,29,1997,2025,4,1
+pib_eeuu,06000,California,29,1997,2025,4,1
+pib_eeuu,08000,Colorado,29,1997,2025,4,1
+pib_eeuu,09000,Connecticut,29,1997,2025,4,1
+pib_eeuu,10000,Delaware,29,1997,2025,4,1
+pib_eeuu,11000,District of Columbia,29,1997,2025,4,1
+pib_eeuu,12000,Florida,29,1997,2025,4,1
+pib_eeuu,13000,Georgia,29,1997,2025,4,1
+pib_eeuu,15000,Hawaii,29,1997,2025,4,1
+pib_eeuu,16000,Idaho,29,1997,2025,4,1
+pib_eeuu,17000,Illinois,29,1997,2025,4,1
+pib_eeuu,18000,Indiana,29,1997,2025,4,1
+pib_eeuu,19000,Iowa,29,1997,2025,4,1
+pib_eeuu,20000,Kansas,29,1997,2025,4,1
+pib_eeuu,21000,Kentucky,29,1997,2025,4,1
+pib_eeuu,22000,Louisiana,29,1997,2025,4,1
+pib_eeuu,23000,Maine,29,1997,2025,4,1
+pib_eeuu,24000,Maryland,29,1997,2025,4,1
+pib_eeuu,25000,Massachusetts,29,1997,2025,4,1
+pib_eeuu,26000,Michigan,29,1997,2025,4,1
+pib_eeuu,27000,Minnesota,29,1997,2025,4,1
+pib_eeuu,28000,Mississippi,29,1997,2025,4,1
+pib_eeuu,29000,Missouri,29,1997,2025,4,1
+pib_eeuu,30000,Montana,29,1997,2025,4,1
+pib_eeuu,31000,Nebraska,29,1997,2025,4,1
+pib_eeuu,32000,Nevada,29,1997,2025,4,1
+pib_eeuu,33000,New Hampshire,29,1997,2025,4,1
+pib_eeuu,34000,New Jersey,29,1997,2025,4,1
+pib_eeuu,35000,New Mexico,29,1997,2025,4,1
+pib_eeuu,36000,New York,29,1997,2025,4,1
+pib_eeuu,37000,North Carolina,29,1997,2025,4,1
+pib_eeuu,38000,North Dakota,29,1997,2025,4,1
+pib_eeuu,39000,Ohio,29,1997,2025,4,1
+pib_eeuu,40000,Oklahoma,29,1997,2025,4,1
+pib_eeuu,41000,Oregon,29,1997,2025,4,1
+pib_eeuu,42000,Pennsylvania,29,1997,2025,4,1
+pib_eeuu,44000,Rhode Island,29,1997,2025,4,1
+pib_eeuu,45000,South Carolina,29,1997,2025,4,1
+pib_eeuu,46000,South Dakota,29,1997,2025,4,1
+pib_eeuu,47000,Tennessee,29,1997,2025,4,1
+pib_eeuu,48000,Texas,29,1997,2025,4,1
+pib_eeuu,49000,Utah,29,1997,2025,4,1
+pib_eeuu,50000,Vermont,29,1997,2025,4,1
+pib_eeuu,51000,Virginia,29,1997,2025,4,1
+pib_eeuu,53000,Washington,29,1997,2025,4,1
+pib_eeuu,54000,West Virginia,29,1997,2025,4,1
+pib_eeuu,55000,Wisconsin,29,1997,2025,4,1
+pib_eeuu,56000,Wyoming,29,1997,2025,4,1
+pib_eeuu,00000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,91000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,92000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,93000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,94000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,95000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,96000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,97000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_eeuu,98000,,,,,,excluido: agregado (EE.UU. o región BEA)
+pib_brasil,11,Rondônia,22,2002,2023,3,1
+pib_brasil,12,Acre,22,2002,2023,3,1
+pib_brasil,13,Amazonas,22,2002,2023,3,1
+pib_brasil,14,Roraima,22,2002,2023,3,1
+pib_brasil,15,Pará,22,2002,2023,3,1
+pib_brasil,16,Amapá,22,2002,2023,3,1
+pib_brasil,17,Tocantins,22,2002,2023,3,1
+pib_brasil,21,Maranhão,22,2002,2023,3,1
+pib_brasil,22,Piauí,22,2002,2023,3,1
+pib_brasil,23,Ceará,22,2002,2023,3,1
+pib_brasil,24,Rio Grande do Norte,22,2002,2023,3,1
+pib_brasil,25,Paraíba,22,2002,2023,3,1
+pib_brasil,26,Pernambuco,22,2002,2023,3,1
+pib_brasil,27,Alagoas,22,2002,2023,3,1
+pib_brasil,28,Sergipe,22,2002,2023,3,1
+pib_brasil,29,Bahia,22,2002,2023,3,1
+pib_brasil,31,Minas Gerais,22,2002,2023,3,1
+pib_brasil,32,Espírito Santo,22,2002,2023,3,1
+pib_brasil,33,Rio de Janeiro,22,2002,2023,3,1
+pib_brasil,35,São Paulo,22,2002,2023,3,1
+pib_brasil,41,Paraná,22,2002,2023,3,1
+pib_brasil,42,Santa Catarina,22,2002,2023,3,1
+pib_brasil,43,Rio Grande do Sul,22,2002,2023,3,1
+pib_brasil,50,Mato Grosso do Sul,22,2002,2023,3,1
+pib_brasil,51,Mato Grosso,22,2002,2023,3,1
+pib_brasil,52,Goiás,22,2002,2023,3,1
+pib_brasil,53,Distrito Federal,22,2002,2023,3,1

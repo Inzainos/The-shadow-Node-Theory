@@ -8,6 +8,35 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Preregistro b(t) «b como variable de estado» (sellado, sin resultados)
+
+- `reconstruction_real/preregistro/PREREGISTRO_BT_2026-12-14.md` (commit propio `d6d5290`, antes de leer ningún valor de los dominios de prueba):
+  - **Medición:** `b` por ventanas sobre el nivel del nodo, con t absoluto desde el nacimiento.
+  - **`d`:** la pendiente de `b_k` contra `k`.
+  - **H-bt1 (`b` decae):** bootstrap de bloques alrededor de una ley de potencia constante, 2000 réplicas, semilla 20261214. Respaldada si `p < 0.05` en ≥ 5 de 7 dominios y la prueba de signos da `p < 0.05`.
+  - **H-bt2 (confirmatoria, `d` identifica el dominio):** centroide más cercano LOO, exactitud balanceada con `d` frente a la de `β` y frente al azar 1/7, con prueba de permutación.
+  - **Exploratorio declarado:** logística frente a potencia (AIC), cociente hub/nodo y los datos de entrenamiento.
+- `ADENDA0_BT_DOMINIOS_EPIDEMICOS_2026-12-14.md` (`5dd4c4c`): las series semanales de Zika, chikunguña y dengue de la OPS no se pudieron descargar, porque los tableros solo dan resúmenes del año en curso. Se sustituyen por tres dominios con series semanales descargables:
+  - gripe A(H1N1)pdm09 por país, de la OMS FluNet (2009–2010);
+  - ébola por distrito en Guinea, Liberia y Sierra Leona, de HDX/OCHA (2014–2016);
+  - cólera por gobernación en Yemen, de HDX/OMS (2017–2018).
+
+  Se declara el único valor de la OPS que se vio al inspeccionar.
+- `ADENDA1_BT_ESTRUCTURA_Y_SCRIPT_2026-12-14.md`:
+  - Registra los archivos de entrada con SHA-256, tamaño, fecha y origen, y la licencia de cada uno. FluNet queda **solo por SHA** por los términos de datos de la OMS; está en `.gitignore`, con la consulta exacta para descargarlo.
+  - Registra las reglas de lectura: nodos, agregados excluidos, fuentes acumuladas y nacimiento.
+  - Incluye la disponibilidad por dominio, que es solo estructura, sin leer valores.
+  - Fija las reglas de implementación que el preregistro dejaba abiertas.
+  - Sella el SHA-256 de `bt_prueba.py`.
+- `reconstruction_real/code/bt_prueba.py` (nuevo):
+  - Modo `estructura`: solo disponibilidad; todo valor pasa por `Celda.valor()`.
+  - Modo `correr`: la corrida única. Exige el DOI de Zenodo del release v2.9.0 y verifica cada entrada.
+- Datos en `reconstruction_real/data/bt/` (`fuentes/`, `estructura/`, `LEEME.md`).
+- Pruebas:
+  - `test_bt_prueba.py`, sobre los archivos reales: el modo estructura no convierte ningún valor (guardia sobre `Celda.valor()`, con un control); también comprueba los SHA y que la corrida exige el DOI.
+  - `test_bt_maquinaria.py`, con series construidas: comprueba la aritmética y corre `correr` de punta a punta, dos veces, con el mismo resultado.
+- Todavía no hay ningún resultado de b(t). La corrida va después del release v2.9.0 (§7).
+
 ### Corrección tras la prueba de conmensurabilidad del polo (solo texto)
 
 - Se corrige la lectura del polo epidémico en README, `CITATION.cff`, `.zenodo.json` y el marco, citando `reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md`: el polo aparece solo al medir casos acumulados en la ventana de arranque (E3 +0.820 → +0.006 después; E4 +0.292 → +0.003); con incidencia en ventanas sobre toda la serie las epidemias no tienen la firma, y la firma aparece en cualquier nivel medido en su tramo de crecimiento (B, A2, EFIPEM). Veredicto: mixto. Lectura: efecto de medición, no un régimen.
