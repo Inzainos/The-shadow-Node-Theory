@@ -1,0 +1,97 @@
+2026-12-15 01:23:02,739 | INFO    | bt_prueba.py sha256 4aa229417874002e639673a6cb9ab835ee5af7d2a8962e76f740345cdb52f0e2
+2026-12-15 01:23:02,740 | INFO    | bt_calibracion_alfa.py sha256 4e4c74fb48c32c2cf0a94013893ba2d43107d8a84859142bbeeaff53ddf45347
+2026-12-15 01:23:02,740 | INFO    | semilla 20261214; sim nulo 2000 por φ; sim potencia 200 por σ; réplicas bootstrap 2000
+2026-12-15 01:23:02,755 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:23:02,755 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:23:02,756 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:23:02,756 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:23:56,313 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:24:46,487 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:25:41,531 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:26:04,319 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:26:18,668 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:26:23,615 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:26:23,616 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:26:24,357 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:26:24,357 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:26:27,933 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:26:27,933 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:26:42,211 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:26:42,211 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:30:24,096 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:30:24,096 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:30:37,404 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:30:37,404 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:30:41,169 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 01:31:47,229 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 01:32:53,945 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 01:32:54,351 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 01:32:54,352 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 01:33:21,010 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 01:33:21,010 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 01:33:48,439 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 01:33:48,439 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 01:35:51,695 | INFO    | nulo listo en 769 s
+2026-12-15 01:35:51,700 | INFO    | gripe_h1n1: 110 nodos, largo mediano 80; rechazo a 0.05 por φ {0.3: 0.068, 0.5: 0.083, 0.8: 0.111}; α* = 0.0130
+2026-12-15 01:35:51,702 | INFO    | ebola: 54 nodos, largo mediano 28; rechazo a 0.05 por φ {0.3: 0.094, 0.5: 0.122, 0.8: 0.164}; α* = 0.0035
+2026-12-15 01:35:51,703 | INFO    | colera_yemen: 22 nodos, largo mediano 33; rechazo a 0.05 por φ {0.3: 0.098, 0.5: 0.111, 0.8: 0.145}; α* = 0.0040
+2026-12-15 01:35:51,704 | INFO    | internet: 201 nodos, largo mediano 31; rechazo a 0.05 por φ {0.3: 0.092, 0.5: 0.121, 0.8: 0.18}; α* = 0.0015
+2026-12-15 01:35:51,706 | INFO    | movil: 210 nodos, largo mediano 53; rechazo a 0.05 por φ {0.3: 0.08, 0.5: 0.096, 0.8: 0.141}; α* = 0.0040
+2026-12-15 01:35:51,707 | INFO    | pib_eeuu: 51 nodos, largo mediano 29; rechazo a 0.05 por φ {0.3: 0.098, 0.5: 0.111, 0.8: 0.184}; α* = 0.0010
+2026-12-15 01:35:51,708 | INFO    | pib_brasil: 27 nodos, largo mediano 22; rechazo a 0.05 por φ {0.3: 0.113, 0.5: 0.141, 0.8: 0.188}; α* = 0.0015
+2026-12-15 01:35:51,732 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:35:51,732 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:35:51,732 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:35:51,732 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:36:15,776 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:36:16,096 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:36:16,524 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:36:17,589 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:36:24,668 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:36:25,219 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:36:25,281 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:36:26,848 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:36:27,354 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:36:27,354 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:36:27,414 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:36:27,414 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:36:27,908 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:36:27,908 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:36:29,178 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:36:29,178 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:36:51,608 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:36:51,608 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:36:51,852 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:36:51,852 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:36:51,889 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:36:51,889 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:36:54,204 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:36:54,204 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:37:28,422 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 01:37:31,019 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 01:37:33,966 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 01:37:34,159 | INFO    | sha256 ok bea/SAGDP9__ALL_AREAS_1997_2025.csv.gz e58e7e16aa0dce432bfff70c66e712f84471e8c1058dc6022e1918e075fb9d8b
+2026-12-15 01:37:35,319 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 01:37:35,319 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 01:37:37,549 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 01:37:37,549 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 01:37:39,727 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 01:37:39,727 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 01:37:39,901 | INFO    | sha256 ok ibge/ibge_5938_v37_N3_2026-12-14.json aa5693cc62117fb4cff8172ab0923a721f7ea25199c40c74a0c56b8fb8fe700d
+2026-12-15 01:37:39,901 | INFO    | sha256 ok ibge/ibge_6784_v9811_N1_2026-12-14.json e505eb8f0c01b96dbdcc9ac00d82dcba6d76a1992c2684214e788fee7eba7710
+2026-12-15 01:37:42,629 | INFO    | potencia lista en 111 s
+2026-12-15 01:37:42,640 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:37:42,640 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:37:42,642 | INFO    | sha256 ok ebola/rowca_data_ebola_public_2026-12-14.xlsx 2d679a31a66f912da93fe0bd73da82a3c36b0d1143b1fcc298bc921d5f28f9f2
+2026-12-15 01:37:42,643 | INFO    | sha256 ok flunet/flunet_VIW_FNT_2009_2010_2026-12-14.csv 1b5f94adfce08e2d3aae7c03b58e6be0eccc856782eb3136fd9a48bd11b584d7
+2026-12-15 01:38:18,925 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:38:34,436 | INFO    | sha256 ok colera_yemen/yemen_colera_gobernacion_2026-12-14.csv c894bd043c2d2d92b613c9a05b34dbdb5aaa7582b5145e6ed8a568d3c94aff13
+2026-12-15 01:38:34,446 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:38:34,447 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:38:38,946 | INFO    | sha256 ok bancomundial/wb_IT.NET.USER.ZS_1960_2025_2026-12-14.json.gz 48b7bac963d7e400589fca22d6ddd947cfd21aaa8998f9538c90fd747b2f9095
+2026-12-15 01:38:38,946 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:38:39,039 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:38:39,039 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:40:09,125 | INFO    | sha256 ok bancomundial/wb_IT.CEL.SETS_1960_2025_2026-12-14.json.gz 38ae6f880e83a8386b4b8d4728a7147888cfaa7425835b5f66dd6dbaf6c431d3
+2026-12-15 01:40:09,125 | INFO    | sha256 ok bancomundial/wb_paises_2026-12-14.json.gz eabe1f6f99afb9fed543a0143b294b54e0e90961d378c2198ef8b1f7b5c3657a
+2026-12-15 01:43:11,671 | INFO    | sensibilidad al nacimiento lista

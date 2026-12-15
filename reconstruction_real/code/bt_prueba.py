@@ -42,6 +42,11 @@ MIN_VENTANAS = 3
 # (ancho, paso, mínimo de puntos con dato) — preregistro §1.3
 VENTANAS = {"semanal": (9, 4, 7), "anual": (10, 5, 7)}
 ALFA = 0.05
+# Umbral calibrado de H-bt1 por dominio (adenda 1c): el mayor α ≤ 0.05 con
+# rechazo ≤ 5 % bajo el nulo en el peor AR(1) de {0.3, 0.5, 0.8}. Lo calcula
+# `bt_calibracion_alfa.py` solo con la disponibilidad de los nodos.
+ALFA_DOMINIO = {"gripe_h1n1": 0.013, "ebola": 0.0035, "colera_yemen": 0.004, "internet": 0.0015,
+                "movil": 0.004, "pib_eeuu": 0.001, "pib_brasil": 0.0015}
 
 # Número, clave, nombre, tipo — preregistro §3 (orden = desempate de H-bt2).
 DOMINIOS = [
@@ -437,6 +442,15 @@ def ventanas_posibles(disponible, ancho, paso, minimo):
     return n
 
 
+def disponibilidad(n, cal):
+    """Periodos con dato posible (sin leer valores). En fuentes acumuladas la
+    incidencia exige informe en la semana y en la anterior."""
+    disp = [(p in n["celdas"] and not n["celdas"][p].vacia()) for p in cal]
+    if n.get("acumulado"):
+        disp = [False] + [a and b for a, b in zip(disp[:-1], disp[1:])]
+    return disp
+
+
 def modo_estructura(args):
     os.makedirs(os.path.dirname(os.path.abspath(args.salida)) or ".", exist_ok=True)
     log.info("script sha256 %s", sha256(os.path.abspath(__file__)))
@@ -451,9 +465,7 @@ def modo_estructura(args):
         aptos = 0
         for cod in sorted(nodos):
             n = nodos[cod]
-            disp = [(p in n["celdas"] and not n["celdas"][p].vacia()) for p in cal]
-            if n.get("acumulado"):  # la incidencia exige informe en la semana y en la anterior
-                disp = [False] + [a and b for a, b in zip(disp[:-1], disp[1:])]
+            disp = disponibilidad(n, cal)
             idx = [i for i, x in enumerate(disp) if x]
             nv = ventanas_posibles(disp, ancho, paso, minimo)
             aptos += nv >= MIN_VENTANAS
@@ -612,6 +624,29 @@ def aic_logistica(t, logy):
         return float("nan")
 
 
+def d_y_nulo(rng, t, logy, pos, ks, W, replicas):
+    """d observado del nodo y sus réplicas bajo el nulo de ley de potencia
+    constante (preregistro §4): y* = ajuste + residuos por bloques móviles."""
+    y = logy[pos]
+    b = W @ y
+    c = pesos_pendiente(ks)
+    d = float(c @ b)
+    alfa, beta, res = ajuste_completo(t, logy)
+    idx, L = bloques(rng, y.size, replicas)
+    wd = c @ W
+    d_star = wd @ (y - res) + res[idx] @ wd
+    return y, b, d, alfa, beta, res, L, d_star
+
+
+def p_dominio(d_obs, d_rep):
+    """Mediana de d del dominio y p unilateral: fracción de réplicas cuya
+    mediana (misma réplica para todos los nodos) es ≤ la observada."""
+    if not d_obs:
+        return float("nan"), float("nan")
+    med = float(np.median(d_obs))
+    return med, float(np.mean(np.median(np.vstack(d_rep), axis=0) <= med))
+
+
 # ---------------------------------------------------------------- pruebas
 
 def prueba_signos(d):
@@ -733,15 +768,7 @@ def modo_correr(args):
                 por_nodo.append(fila)
                 continue
             t, logy, pos, ks, W = prep["t"], prep["logy"], prep["pos"], prep["ks"], prep["W"]
-            y = logy[pos]
-            b = W @ y
-            c = pesos_pendiente(ks)
-            d = float(c @ b)
-            alfa, beta, res = ajuste_completo(t, logy)
-            ajustado = y - res
-            idx, L = bloques(rng, y.size, REPLICAS)
-            wd = c @ W
-            d_star = wd @ ajustado + res[idx] @ wd
+            y, b, d, alfa, beta, res, L, d_star = d_y_nulo(rng, t, logy, pos, ks, W, REPLICAS)
             d_obs.append(d)
             d_rep.append(d_star)
             etiquetas.append(clave)
@@ -768,12 +795,8 @@ def modo_correr(args):
                 por_ventana.append({"dominio": clave, "nodo": cod, "k": int(k), "b_k": float(bk)})
         for cod, motivo in sorted(excluidos.items()):
             por_nodo.append({"dominio": clave, "nodo": cod, "nombre": "", "excluido": motivo})
-        if d_obs:
-            med = float(np.median(d_obs))
-            med_rep = np.median(np.vstack(d_rep), axis=0)
-            p = float(np.mean(med_rep <= med))
-        else:
-            med, p = float("nan"), float("nan")
+        med, p = p_dominio(d_obs, d_rep)
+        alfa_c = ALFA_DOMINIO[clave]
         betas = [f["beta"] for f in por_nodo if f["dominio"] == clave and not f.get("excluido")]
         motivos = [f["excluido"] for f in por_nodo if f["dominio"] == clave and f.get("excluido")]
         dd, pl = np.array(d_obs), np.array(pref_log, dtype=bool)
@@ -785,7 +808,7 @@ def modo_correr(args):
             "excluidos_lector": len(excluidos),
             "celdas_no_numericas": Celda.no_numericas - antes,
             "mediana_d": med, "pct_d_neg": 100.0 * float(np.mean(dd < 0)) if d_obs else float("nan"),
-            "p_hbt1": p, "sig": int(p < ALFA) if d_obs else 0,
+            "p_hbt1": p, "alfa_calibrado": alfa_c, "sig": int(p < alfa_c) if d_obs else 0,
             "mediana_beta": float(np.median(betas)) if betas else float("nan"),
             "pct_prefiere_logistica": 100.0 * float(np.mean(pl)) if d_obs else float("nan"),
             "mediana_d_prefiere_logistica": _mediana(dd[pl]) if d_obs else float("nan"),
@@ -798,7 +821,8 @@ def modo_correr(args):
     sig = sum(r["sig"] for r in resumen)
     acelera = sum(1 for r in resumen if r["mediana_d"] > 0)
     hbt1 = {
-        "dominios_sig": sig, "regla_dominios": ">= 5 de 7",
+        "dominios_sig": sig, "regla_dominios": ">= 5 de 7 con p < alfa calibrado del dominio (adenda 1c)",
+        "alfa_calibrado": dict(ALFA_DOMINIO),
         "signos": {"n": n_s, "d_neg": k_s, "p": p_s},
         "respaldada": bool(sig >= 5 and p_s < ALFA),
         "crecimiento_que_acelera": bool(acelera >= 4), "dominios_mediana_d_pos": acelera,

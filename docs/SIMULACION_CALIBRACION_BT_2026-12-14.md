@@ -55,3 +55,8 @@ Con 200 dominios, el error estándar de una tasa de 5 % es ≈ 1.5 puntos.
   Un `p < 0.05` de H-bt1 en un dominio anual corto pesa menos de lo que dice su nivel nominal.
 - **Esto se declara antes de la corrida.** El método sellado no cambia; cambiarlo exige una adenda antes de la corrida. Al leer el resultado de H-bt1 (Adenda 2) se citará esta limitación junto al número de dominios con `p < 0.05`.
 - **H-bt2 no depende de este nulo.** Es una permutación de etiquetas, no un bootstrap.
+
+## 4. Nota del 2026-12-15: corregido en la Adenda 1c
+
+- El sesgo descrito aquí se corrige con un umbral α* por dominio: [`ADENDA1C_BT_UMBRAL_CALIBRADO_2026-12-15.md`](../reconstruction_real/preregistro/ADENDA1C_BT_UMBRAL_CALIBRADO_2026-12-15.md). Donde §3 dice que el método sellado no cambia, vale la Adenda 1c.
+- Con la estructura real de los dominios, el sesgo también aparece en los semanales. «Cerca de lo nominal» vale solo para 60 puntos sin huecos y φ ≤ 0.5.

@@ -78,3 +78,28 @@ def test_el_guardia_detecta_una_conversion(ciego):
     # Control del guardia: leer el deflactor sí convierte valores y debe abortar.
     with pytest.raises(_Convirtio):
         bt.leer_deflactor_ibge()
+
+
+# ------------------------------------------------- α* calibrado (adenda 1c)
+
+CALIBRACION = os.path.join(bt.DATOS, "calibracion_alfa", "alfa_estrella.json")
+
+
+def test_alfa_calibrado_sellado_coincide_con_la_calibracion():
+    with open(CALIBRACION, encoding="utf-8") as fh:
+        cal = json.load(fh)
+    assert cal["valores_leidos"] == 0
+    assert set(bt.ALFA_DOMINIO) == {c for _, c, _, _ in bt.DOMINIOS}
+    assert bt.ALFA_DOMINIO == cal["alfa_estrella"]
+    assert all(0 < a <= bt.ALFA for a in bt.ALFA_DOMINIO.values())
+
+
+def test_la_calibracion_solo_lee_disponibilidad(monkeypatch):
+    import bt_calibracion_alfa as cal
+    # la calibración instala su propio guardia; se restaura al terminar la prueba
+    monkeypatch.setattr(bt.Celda, "valor", bt.Celda.valor)
+    monkeypatch.setattr(bt.Suma, "valor", bt.Suma.valor)
+    disenios = cal.disenios_del_dominio("pib_brasil", "anual")
+    assert len(disenios) == 27
+    with pytest.raises(cal._ValorProhibido):
+        bt.Celda("1").valor()

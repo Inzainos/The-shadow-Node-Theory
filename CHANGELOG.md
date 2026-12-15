@@ -8,13 +8,13 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
-## [2.9.0] — 2026-12-14
+## [2.9.0] — 2026-12-15
 
 Este release incluye:
 
 - el corpus v7, exploratorio;
 - la prueba de conmensurabilidad del polo (el polo es efecto de medición; `φ` queda sin soporte empírico) y la corrección de texto correspondiente;
-- el preregistro b(t), sellado con sus adendas 0, 1 y 1b y **sin ningún resultado**.
+- el preregistro b(t), sellado con sus adendas 0, 1, 1b y 1c y **sin ningún resultado**.
 
 El release existe para que el sello del preregistro b(t) tenga un DOI de Zenodo antes de calcular nada en los dominios de prueba (preregistro §7). La corrida única exige ese DOI (`bt_prueba.py correr --doi`).
 
@@ -59,7 +59,13 @@ El release existe para que el sello del preregistro b(t) tenga un DOI de Zenodo 
 - `docs/SIMULACION_CALIBRACION_BT_2026-12-14.md` y `reconstruction_real/code/bt_calibracion_simulada.py`: **simulación de calibración del método, con series construidas. No es dato ni resultado** y está fuera de claims.
   - El nulo de bloques de H-bt1 está cerca de lo nominal en series semanales (6 %).
   - Es liberal en series anuales cortas con autocorrelación (≈ 14 % a nivel 0.05 con 22–30 puntos y φ = 0.5).
-  - Se declara como limitación antes de la corrida; el método sellado no cambia.
+  - La Adenda 1b lo declaró como limitación; la Adenda 1c lo corrige.
+- `ADENDA1C_BT_UMBRAL_CALIBRADO_2026-12-15.md`, a pedido del Capitán antes del merge, sin leer valores de los dominios de prueba:
+  - la condición (i) de H-bt1 pasa de `p < 0.05` a **`p < α*` del dominio** en ≥ 5 de 7; la prueba de signos conjunta no cambia;
+  - α*: gripe 0.0130, ébola 0.0035, cólera 0.0040, internet 0.0015, móvil 0.0040, PIB EE.UU. 0.0010, PIB Brasil 0.0015 (rechazo del nulo ≤ 5 % en el peor AR(1) de {0.3, 0.5, 0.8}; con 0.05 era de 11–19 %);
+  - declara la potencia baja con ruido alto y los límites de la calibración;
+  - `bt_prueba.py` tiene SHA nuevo (`4aa22941…`), con su diff en `ADENDA1C_BT_diff_script_2026-12-15.patch`;
+  - script `reconstruction_real/code/bt_calibracion_alfa.py` y salidas en `reconstruction_real/data/bt/calibracion_alfa/`. Es calibración del método, fuera de claims.
 - Adenda 0, §5 añadido:
   - el Capitán pidió el cambio porque los datos de la OPS no se podían descargar;
   - Claude eligió los sustitutos por disponibilidad, sin ver valores;

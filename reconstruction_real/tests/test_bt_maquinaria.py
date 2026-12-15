@@ -136,6 +136,7 @@ def dominios_entrenamiento(monkeypatch, entrenamiento):
     monkeypatch.setattr(bt, "LECTORES", {k: (lambda v=v: v) for k, v in entrenamiento.items()})
     monkeypatch.setattr(bt, "ENTRADAS_DOMINIO", {k: [] for k in entrenamiento})
     monkeypatch.setattr(bt, "leer_deflactor_ibge", lambda: {})
+    monkeypatch.setattr(bt, "ALFA_DOMINIO", {"e3": 0.05, "b": 0.05})
     monkeypatch.setattr(bt, "REPLICAS", 100)
     monkeypatch.setattr(bt, "PERMUTACIONES", 100)
 
