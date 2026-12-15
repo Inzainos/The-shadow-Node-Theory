@@ -1075,3 +1075,154 @@ claims:
     archivo: reconstruction_real/data/corpus_v7/bandas.csv
     expr: "df[(df.version == 'v6') & (df.dominio == 'E3')].estimables_ar1.iloc[0]"
     esperado: 197
+
+  # --- Conmensurabilidad del polo E3/E4 (EXPLORATORIA, 2026-12-14) ---------
+  # docs/PROTOCOLO_CONMENSURABILIDAD_POLO_2026-12-14.md; cifras en docs/DOMINIOS.md.
+
+  - id: polo_e3_c3_mediana
+    readme: "E3 da mediana −0.037 con 52.7 % de `b < 0`"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'E3') & (df.construccion == 'C3') & (df.esquema == 'ventanas')].b_mediana.iloc[0]"
+    esperado: -0.037
+    decimales: 3
+
+  - id: polo_e3_c3_pct_neg
+    readme: "E3 da mediana −0.037 con 52.7 % de `b < 0`"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'E3') & (df.construccion == 'C3') & (df.esquema == 'ventanas')].pct_b_neg.iloc[0]"
+    esperado: 52.7
+    decimales: 1
+
+  - id: polo_e4_c3_mediana
+    readme: "E4 −0.087 con 61.4 %"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'E4') & (df.construccion == 'C3') & (df.esquema == 'ventanas')].b_mediana.iloc[0]"
+    esperado: -0.087
+    decimales: 3
+
+  - id: polo_e4_c3_pct_neg
+    readme: "E4 −0.087 con 61.4 %"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'E4') & (df.construccion == 'C3') & (df.esquema == 'ventanas')].pct_b_neg.iloc[0]"
+    esperado: 61.4
+    decimales: 1
+
+  - id: polo_epidemias_con_firma
+    readme: "ninguna epidemia conserva la firma del polo"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "int(df[(df.construccion == 'C3') & (df.esquema == 'ventanas')].firma_polo.sum())"
+    esperado: 0
+
+  - id: polo_institucionales_con_firma
+    readme: "Con el nivel del nodo en ventanas, ningún dominio institucional tiene la firma"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "int(df[(df.construccion == 'C2') & (df.esquema == 'ventanas')].firma_polo.sum())"
+    esperado: 0
+
+  - id: polo_institucionales_evaluados
+    readme: "Con el nivel del nodo en ventanas, ningún dominio institucional tiene la firma"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "int(((df.construccion == 'C2') & (df.esquema == 'ventanas')).sum())"
+    esperado: 5
+
+  - id: polo_a2_c2_mediana
+    readme: "A2, mediana 0.240 con 3.0 % de `b < 0`"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'A2') & (df.construccion == 'C2') & (df.esquema == 'ventanas')].b_mediana.iloc[0]"
+    esperado: 0.24
+    decimales: 3
+
+  - id: polo_a2_c2_pct_neg
+    readme: "A2, mediana 0.240 con 3.0 % de `b < 0`"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'A2') & (df.construccion == 'C2') & (df.esquema == 'ventanas')].pct_b_neg.iloc[0]"
+    esperado: 3.0
+    decimales: 1
+
+  - id: polo_e3_acumulado_arranque
+    readme: "el acumulado da mediana +0.820 en E3 y +0.292 en E4"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/arranque_vs_resto.csv
+    expr: "df[(df.dominio == 'E3') & (df.construccion == 'R_original') & (df.tramo == 'k0')].b_mediana.iloc[0]"
+    esperado: 0.82
+    decimales: 3
+
+  - id: polo_e4_acumulado_arranque
+    readme: "el acumulado da mediana +0.820 en E3 y +0.292 en E4"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/arranque_vs_resto.csv
+    expr: "df[(df.dominio == 'E4') & (df.construccion == 'R_original') & (df.tramo == 'k0')].b_mediana.iloc[0]"
+    esperado: 0.292
+    decimales: 3
+
+  - id: polo_e3_acumulado_arranque_neg
+    readme: "sin ningún `b < 0`; en las ventanas siguientes"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/arranque_vs_resto.csv
+    expr: "df[(df.construccion == 'R_original') & (df.tramo == 'k0')].pct_b_neg.max()"
+    esperado: 0
+    decimales: 1
+
+  - id: polo_e3_acumulado_resto
+    readme: "en las ventanas siguientes, +0.006 y +0.003"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/arranque_vs_resto.csv
+    expr: "df[(df.dominio == 'E3') & (df.construccion == 'R_original') & (df.tramo == 'k>=1')].b_mediana.iloc[0]"
+    esperado: 0.006
+    decimales: 3
+
+  - id: polo_e4_acumulado_resto
+    readme: "en las ventanas siguientes, +0.006 y +0.003"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/arranque_vs_resto.csv
+    expr: "df[(df.dominio == 'E4') & (df.construccion == 'R_original') & (df.tramo == 'k>=1')].b_mediana.iloc[0]"
+    esperado: 0.003
+    decimales: 3
+
+  - id: polo_e3_c3_arranque_neg
+    readme: "La incidencia ya tiene 36.3 % de `b < 0` en el arranque de E3"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/arranque_vs_resto.csv
+    expr: "df[(df.dominio == 'E3') & (df.construccion == 'C3') & (df.tramo == 'k0')].pct_b_neg.iloc[0]"
+    esperado: 36.3
+    decimales: 1
+
+  - id: polo_b_c2_completo
+    readme: "B (PIB per cápita, mediana +0.449)"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'B') & (df.construccion == 'C2') & (df.esquema == 'periodo_completo')].b_mediana.iloc[0]"
+    esperado: 0.449
+    decimales: 3
+
+  - id: polo_a2_c2_completo
+    readme: "A2 (población, +0.730)"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'A2') & (df.construccion == 'C2') & (df.esquema == 'periodo_completo')].b_mediana.iloc[0]"
+    esperado: 0.73
+    decimales: 3
+
+  - id: polo_efipem_c2_completo
+    readme: "EFIPEM deflactado (+0.265)"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'EFIPEM') & (df.construccion == 'C2') & (df.esquema == 'periodo_completo')].b_mediana.iloc[0]"
+    esperado: 0.265
+    decimales: 3
+
+  - id: polo_e3_c1_arranque_neg
+    readme: "97.8 % de `b < 0` en el arranque de E3"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/resumen.csv
+    expr: "df[(df.dominio == 'E3') & (df.construccion == 'C1') & (df.esquema == 'arranque_100')].pct_b_neg.iloc[0]"
+    esperado: 97.8
+    decimales: 1
+
+  - id: polo_e3_nodos_1000
+    readme: "quedan 228 nodos en E3 y 26 de 57 en E4"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/nodos_por_umbral.csv
+    expr: "df[(df.dominio == 'E3') & (df.umbral == 1000)].nodos_con_60_dias.iloc[0]"
+    esperado: 228
+
+  - id: polo_e4_nodos_1000
+    readme: "quedan 228 nodos en E3 y 26 de 57 en E4"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/nodos_por_umbral.csv
+    expr: "df[(df.dominio == 'E4') & (df.umbral == 1000)].nodos_con_60_dias.iloc[0]"
+    esperado: 26
+
+  - id: polo_e4_candidatos
+    readme: "quedan 228 nodos en E3 y 26 de 57 en E4"
+    archivo: reconstruction_real/data/conmensurabilidad_polo/nodos_por_umbral.csv
+    expr: "df[(df.dominio == 'E4') & (df.umbral == 1000)].nodos_candidatos.iloc[0]"
+    esperado: 57

@@ -1,0 +1,84 @@
+{
+  "condicion_1": false,
+  "condicion_2": true,
+  "veredicto": "mixto",
+  "epidemias_C3": {
+    "E3": {
+      "b_mediana": -0.037252246356457824,
+      "pct_b_neg": 52.708333333333336,
+      "ajustes": 8640,
+      "firma": false
+    },
+    "E4": {
+      "b_mediana": -0.08722959427963985,
+      "pct_b_neg": 61.386138613861384,
+      "ajustes": 606,
+      "firma": false
+    }
+  },
+  "institucionales_C2": {
+    "Energia": {
+      "b_mediana": 0.10535129031719317,
+      "pct_b_neg": 16.927083333333336,
+      "ajustes": 768,
+      "firma": false
+    },
+    "EFIPEM": {
+      "b_mediana": 0.14247787561475989,
+      "pct_b_neg": 8.60215053763441,
+      "ajustes": 93,
+      "firma": false
+    },
+    "Finanzas-mundo": {
+      "b_mediana": -0.06901419574567785,
+      "pct_b_neg": 59.34343434343434,
+      "ajustes": 396,
+      "firma": false
+    },
+    "B": {
+      "b_mediana": 0.13374963859998362,
+      "pct_b_neg": 14.474599860821154,
+      "ajustes": 2874,
+      "firma": false
+    },
+    "A2": {
+      "b_mediana": 0.24020275931471963,
+      "pct_b_neg": 2.9577464788732395,
+      "ajustes": 8520,
+      "firma": false
+    }
+  },
+  "protocolo": "docs/PROTOCOLO_CONMENSURABILIDAD_POLO_2026-12-14.md",
+  "estado": "EXPLORATORIO",
+  "ajustes": 55723,
+  "nodos_por_umbral": [
+    {
+      "dominio": "E3",
+      "umbral": 100,
+      "hub": "China",
+      "nodos_candidatos": 228,
+      "nodos_con_60_dias": 228
+    },
+    {
+      "dominio": "E3",
+      "umbral": 1000,
+      "hub": "China",
+      "nodos_candidatos": 228,
+      "nodos_con_60_dias": 228
+    },
+    {
+      "dominio": "E4",
+      "umbral": 100,
+      "hub": "Canada",
+      "nodos_candidatos": 57,
+      "nodos_con_60_dias": 57
+    },
+    {
+      "dominio": "E4",
+      "umbral": 1000,
+      "hub": "United States",
+      "nodos_candidatos": 57,
+      "nodos_con_60_dias": 26
+    }
+  ]
+}
