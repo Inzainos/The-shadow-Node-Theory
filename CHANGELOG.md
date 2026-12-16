@@ -8,6 +8,12 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Metadatos al día con v2.9.0 (2026-12-16)
+
+- README: los títulos «Números clave» y «Hallazgos integrados» pasan de v2.8.0 a v2.9.0; su contenido no cambia.
+- `papers/marco_teorico.md`: la cabecera de numeraciones independientes nombra el release 2.9.0 (decía 2.8.0). Ningún axioma cambia.
+- `sources.md`: fecha de última actualización (v2.9.0).
+
 ### Resultado del preregistro b(t) (corrida única, 2026-12-15)
 
 - `reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md`. La corrida usó el script sellado (`4aa22941…`) y el DOI de v2.9.0; la segunda corrida salió idéntica byte a byte.

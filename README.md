@@ -71,7 +71,7 @@ Cymatic representation of resonance patterns
 
 **Utility:** descriptive diagnosis of relative drift, regime change detection, and uncertainty quantification.
 
-## Números clave v2.8.0
+## Números clave v2.9.0
 
 | Métrica | Valor |
 |---|---|
@@ -113,7 +113,7 @@ EN: Domain comparison table above.
 | ACO-A: convergencia descriptiva de `\|log₁₀ m\|` hacia 0 | Más cerrada que la dinámica AR(1) propia (p = 0,013) pero ligada a ventanas acabadas en evento (las de B no convergen) — no interpretada como firma del colapso ([nulos AR(1)](reconstruction_real/audits/NULOS_AR1_ACO_2026-10-26.md)) |
 | Prueba prospectiva ACO-A | Cohorte v2 y ventana 2026-09-30 → 2027-09-30. La ADENDA 5 fija la censura de pares sin seguimiento completo y el manifiesto/hash previo al análisis; es posterior al DOI 23678033 y se sellará en un release nuevo antes de evaluar. El backcast histórico fue actualizado bajo esta regla: P1a/P2 respaldadas, P3 inconcluso ([ADENDA 5](reconstruction_real/preregistro/ADENDA5_PROSPECTIVA_DELISTADOS_Y_HASH_2026-10-27.md); [backcast](reconstruction_real/audits/BACKCAST_PROSPECTIVA_2026-10-26.md)) |
 
-## Hallazgos integrados v2.8.0
+## Hallazgos integrados v2.9.0
 
 **Corpus global:** 721 casos, 740 trayectorias, 699 reales + 41 sombras.
 
