@@ -8,6 +8,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Fricción medida (H-φm): borrador de preregistro (2026-12-23), sin sellar
+
+- `reconstruction_real/preregistro/PREREGISTRO_FRICCION_MEDIDA_BORRADOR_2026-12-23.md`: diseño para medir la fricción con los costos de comercio de ESCAP y el Banco Mundial, con un hub por nodo y comparación dentro de cada hub. Incluye potencia, regla con zona «no concluyente» y control negativo. No se descargó ni calculó nada.
+
 ### ASI de mercado, Paso 0 (exploratorio, 2026-12-22): no pasa
 
 - `docs/PROTOCOLO_ASI_PASO0_2026-12-22.md` (commit propio anterior a cualquier cálculo): datos de Binance hasta 2025-12-31, 22 cortes trimestrales (2020-06-30 a 2025-09-30), pares USDT con 151 cierres seguidos sin BTC, predictores al corte (ASI de `delta/asi_market.py` sin cambios, `1 − R²`, volatilidad de 90 días y caída previa), resultado = peor tercio del rendimiento a 3 meses, y criterio de paso doble con bootstrap por trimestre. El autor descartó antes el diseño A (colapso de 99 %) porque los colapsos se concentran al final del periodo, la caída previa sola los separa casi por completo y las caídas grandes dependen de BTC.
