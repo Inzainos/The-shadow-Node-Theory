@@ -8,6 +8,17 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Delta: alineación por fecha, ASI exploratorio y línea base empírica (2026-12-22)
+
+- **Alineación por fecha.** `delta/data_adapters.py` devuelve series con fecha y `align_pair` cruza por calendario. Antes recortaba por posición: un día faltante desfasaba el hub y la sombra. También se descartan el punto intradía de CoinGecko y la barra viva de Yahoo, que se contaban como cierres.
+- **`delta/asi_market.py` (nuevo):** ASI = δH·α/F para un par hub/sombra. **Exploratorio e informativo:** no cambia `direction` ni `confidence`. Se reporta junto a `1 − R²`, la línea base que tendría que superar.
+- **Exploración** (`reconstruction_real/code/asi_mercado_exploracion.py`; 269 ventanas, 10 altcoins contra BTC, hasta 2025-12-31): el ASI es casi solo α (Spearman 0.92) y se parece a `1 − R²` (0.72). No se calculó ningún rendimiento futuro. 2026-01-01 → 2026-08-30 queda reservado para la validación preregistrada.
+- **Se retira la `b` esperada por fricción** (0.60 cripto, 0.30 bolsa): φ quedó casi sin soporte. La anomalía compara la `b` reciente con la historia del propio par. **Cambian `anomaly_score` y `confidence`**; `expected_b` desaparece de `DeltaSignal` y entran `b_recent` y `baseline_b`. La fórmula de `b` y sus regímenes no cambian.
+- `delta/demo_delta.py` y el notebook usan cierres reales versionados en lugar de series sintéticas.
+- `delta/real_delta_signals.json` **no se regeneró**: es de la versión anterior.
+- `data/snt_asi_scores_README.md`: α y F decían «exponente de absorción» y «fricción»; ahora siguen el glosario.
+- Prueba nueva `test_delta_asi.py`, sobre cierres reales.
+
 ### Metadatos al día con v2.9.0 (2026-12-16)
 
 - README: los títulos «Números clave» y «Hallazgos integrados» pasan de v2.8.0 a v2.9.0; su contenido no cambia.

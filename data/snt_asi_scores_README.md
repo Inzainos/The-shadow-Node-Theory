@@ -9,7 +9,7 @@ inline, así que la advertencia vive aquí. **Léelo antes de usar la columna
 | Columna | Definición |
 |---|---|
 | `delta_H` | δH — entropía de Shannon de los tipos de evento |
-| `alpha` | α — autonomía: eventos autónomos / eventos totales |
+| `alpha` | α — autonomía: eventos autónomos / (autónomos + reactivos) |
 | `F` | F — caos interno: tanh(std / media / 2). No es la fricción φ |
 | `ASI_raw` | **δH · α / F** (verificado, error máx ~2e-14) |
 | `ASI` | ASI normalizado |
