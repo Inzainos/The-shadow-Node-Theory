@@ -8,9 +8,12 @@
 # reconstruction_real/code/origen_finanzas/ is the same case (original script of Finanzas-mundo).
 # docs/cierre-huecos-2026-12-10/ holds gap-closure evidence (recovered byte-identical
 # scripts and the run scripts that produced the downloads); not edited to satisfy lint.
+# .venv/ is the local virtual environment AGENTS.md asks for at the repo root;
+# listing `exclude` replaces flake8's defaults, so it has to be named here.
 select = E9,F63,F7,F82,F401,F811,F841
 exclude =
     .git,
+    .venv,
     __pycache__,
     archive,
     Legacy,

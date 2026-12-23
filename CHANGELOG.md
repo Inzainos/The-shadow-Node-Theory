@@ -16,6 +16,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 - Consecuencia fijada en el protocolo: el ASI queda descriptivo en Delta y no se sella ningún preregistro (`delta/README.md`).
 - Prueba `test_asi_paso0.py`: recalcula desde los CSV los AUC por corte, las medias y el veredicto, y comprueba los SHA y que ninguna fecha pasa de 2025-12-31.
 
+### Lint local con el entorno virtual (2026-12-22)
+
+- `.flake8` excluye `.venv`. `AGENTS.md` pide crear el entorno virtual en la raíz del repo, pero como `exclude` reemplaza los valores por defecto de flake8, `flake8 .` revisaba también las bibliotecas instaladas y fallaba en local. La CI no cambia: allí no hay `.venv`.
+
 ### Delta: alineación por fecha, ASI exploratorio y línea base empírica (2026-12-22)
 
 - **Alineación por fecha.** `delta/data_adapters.py` devuelve series con fecha y `align_pair` cruza por calendario. Antes recortaba por posición: un día faltante desfasaba el hub y la sombra. También se descartan el punto intradía de CoinGecko y la barra viva de Yahoo, que se contaban como cierres.
