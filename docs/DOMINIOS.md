@@ -256,7 +256,9 @@ Estos dominios se aplicaron después de cerrar el corpus. **No suman a los 721 c
   - Sensibilidades (no deciden): panel 1985, 62.7 % de 75 (falsa: el IC95 incluye la mayoría, 68.0 %); total con entradas, 59.8 % de 194 (falsa); sin el top-5 de 2019, 57.8 % de 187 (por debajo de la línea base). La ponderada por generación de 2019 está en la adenda 3.
   - El hindcast exploratorio (b hasta 2014) acierta entre 68 % y 73 %, sin separarse de la persistencia.
 - **Incidente declarado:** en la corrida 1 una clave del JSON pisó el bloque de resultados del panel 1985. Se corrigió el nombre de la clave y la corrida 2 reprodujo byte a byte los CSV de detalle (adenda 3 §3).
-- **Pendiente:** H3-E-P (b de 2000–2025 congelados y archivados en Zenodo antes de que OWID o Ember publiquen los datos de 2026; fecha límite 2027-06-30). El sellado, las adendas y la corrida de H3-E ocurrieron el mismo día en commits locales: su orden se acredita solo con la historia de git (adenda 3 §5). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) sigue exploratoria y PENDIENTE DEL DATO.
+- **H3-E-P (prospectiva), reglas y b listos el 2026-12-23, sin sellar todavía:** panel de 89 países con dato 2000–2025; 32 con b > 0 y 57 con b < 0 ([adenda 4](../reconstruction_real/preregistro/ADENDA4_ENERGIA_H3EP_REGLAS_2026-12-23.md), [adenda 5](../reconstruction_real/preregistro/ADENDA5_ENERGIA_H3EP_CONGELAMIENTO_B_2026-12-23.md)). El sello externo será el release que las contenga, antes de abrir datos anuales de 2026. Contraste: 2027-06-30, o 2027-10-31 si no hay cobertura.
+  - Ensayo exploratorio un año atrás (b con 2000–2024, dirección 2024→2025; no es contraste): 65.2 % de 89 países, frente a 69.7 % de la clase mayoritaria y 61.8 % de la persistencia (IC95 55.1–75.3).
+- **Orden del sellado de H3-E:** el sellado, las adendas y la corrida de H3-E ocurrieron el mismo día en commits locales: su orden se acredita solo con la historia de git (adenda 3 §5). La parte subnacional (ANDE, Itaipú, Yacyretá, Acaray) sigue exploratoria y PENDIENTE DEL DATO.
 
 ### Medios y Salud (y el inventario de Energía)
 
