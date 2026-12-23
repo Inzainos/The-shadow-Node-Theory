@@ -1,47 +1,49 @@
 """
-demo_delta.py — end-to-end smoke test of the Delta engine
-=========================================================
-Runs the Delta pipeline on two synthetic-but-realistic scenarios (one crypto,
-one bolsa) to prove the engine works end-to-end. The synthetic series are
-clearly labelled — real feeds (exchange / market data APIs) plug in at
-analyze_pair() by passing real aligned price arrays instead.
+demo_delta.py — offline end-to-end run of the Delta engine on real prices
+=========================================================================
+Uses the daily Binance closes versioned in the repo (data/), so it needs no
+network. History stops at 2025-12-31: 2026-01-01 → 2026-08-30 is reserved for
+the pre-registered validation of ASI and must not be looked at before it.
+
+Bolsa has no versioned prices here; run run_real_delta.py for it.
 
     python demo_delta.py
 """
 from __future__ import annotations
 
-import numpy as np
+from pathlib import Path
+
+import pandas as pd
 
 from delta_engine import analyze_pair
 
+CLOSES = Path(__file__).resolve().parent.parent / "data" / "binance_cierres_diarios.csv.gz"
+CUTOFF = "2025-12-31"
 
-def _synthetic_pair(n: int, drift: float, seed: int) -> tuple[np.ndarray, np.ndarray]:
-    """Two geometric-random-walk price series; `drift` tilts hub vs shadow."""
-    rng = np.random.default_rng(seed)
-    hub = 100.0 * np.cumprod(1 + rng.normal(drift, 0.01, n))
-    shadow = 100.0 * np.cumprod(1 + rng.normal(-drift, 0.012, n))
-    return hub, shadow
+
+def load_binance(symbols: list[str], until: str = CUTOFF) -> dict[str, pd.Series]:
+    """Real daily USDT closes by date for symbols such as 'BTC', up to `until`."""
+    df = pd.read_csv(CLOSES)
+    df = df[df["fecha"] <= until]
+    out = {}
+    for sym in symbols:
+        rows = df[df["par"] == f"{sym}USDT"]
+        out[sym] = pd.Series(rows["close"].to_numpy(), dtype=float,
+                             index=pd.DatetimeIndex(rows["fecha"])).sort_index()
+    return out
 
 
 def main() -> None:
-    print("=== Delta engine — demo (synthetic data) ===\n")
-
-    # Crypto: BTC drifting up vs an altcoin drifting down → BTC season (b > 0)
-    btc, alt = _synthetic_pair(180, drift=0.0015, seed=7)
-    sig = analyze_pair(btc, alt, hub="BTC", shadow="ALT", market="crypto")
-    print("[CRYPTO] BTC vs ALT")
-    for k, v in sig.to_dict().items():
-        print(f"   {k:16s}: {v}")
-    print()
-
-    # Bolsa: a stock outperforming the index → leapfrog / breakout (b < 0)
-    idx, stock = _synthetic_pair(180, drift=-0.0012, seed=11)
-    sig2 = analyze_pair(idx, stock, hub="SPX", shadow="STOCK", market="stock_market")
-    print("[BOLSA] SPX vs STOCK")
-    for k, v in sig2.to_dict().items():
-        print(f"   {k:16s}: {v}")
-
-    print("\nDemo complete — pipeline ran end-to-end with no exceptions.")
+    print(f"=== Delta engine — real Binance closes, last 180 days to {CUTOFF} ===\n")
+    prices = load_binance(["BTC", "ETH", "TRX"])
+    for alt in ("ETH", "TRX"):
+        sig = analyze_pair(prices["BTC"].iloc[-180:], prices[alt].iloc[-180:],
+                           hub="BTC", shadow=alt, market="crypto")
+        print(f"[CRYPTO] BTC vs {alt}")
+        for k, v in sig.to_dict().items():
+            print(f"   {k:16s}: {v}")
+        print()
+    print("Demo complete — pipeline ran end-to-end with no exceptions.")
 
 
 if __name__ == "__main__":
