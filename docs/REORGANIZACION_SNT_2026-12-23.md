@@ -1,6 +1,6 @@
-# Reorganización de la SNT — mapa de estatus (borrador 1)
+# Reorganización de la SNT — mapa de estatus (borrador 2)
 
-**Fecha:** 2026-12-23 · **Base:** `main` en `5c042a9` · **Estado:** borrador para revisión del autor.
+**Fecha:** 2026-12-23 · **Base:** `main` en `5c042a9` · **Estado:** clasificación de §2 a §4 aceptada por el autor el 2026-12-23. La sección 2.1 es posterior a esa aceptación y está por revisar.
 
 **Qué es:** el inventario de qué se sostiene, qué sigue abierto y qué ya no se afirma, con la prueba detrás de cada pieza. Sirve de base para reescribir la teoría empírica con los dominios nuevos.
 
@@ -14,7 +14,7 @@ La SNT describe cómo cambia en el tiempo la razón entre un hub y un nodo, `R(t
 
 | Pieza | Evidencia | Hasta dónde llega |
 |---|---|---|
-| **`b` es un descriptor reproducible** | B: 446 pendientes reconstruidas desde Maddison. E3: 233 de 234 | Describe la ventana. En B la inferencia es indecidible: 290 de 446 series no son estimables y solo 12.3 % muestra cointegración |
+| **`b` es un descriptor reproducible** | B: 446 pendientes reconstruidas desde Maddison. E3: 233 de 234 | Describe la ventana y nada más (§2.1). Los 446 pares no son 446 observaciones. En B la inferencia es indecidible: 290 de 446 series no son estimables y solo 12.3 % muestra cointegración |
 | **La subida casi no informa la caída (`b ⊥ Δ`)** | Dos cohortes preregistradas, equivalencia con margen ±0.3. Cripto: 242 pares, ρ = −0.119, IC95 [−0.241, +0.007]. npm: 450 paquetes, ρ = +0.114, IC95 [+0.016, +0.209] | Es equivalencia práctica, no independencia. Los signos son opuestos y en npm el IC95 excluye el cero. 153 de los 242 máximos de cripto son de 2021 |
 | **Una ciudad favorecida por decreto gana terreno más rápido que sus controles** | 8 de 8 casos con `d > 0`; Wilcoxon de una cola p = 0.0039 | Es el p mínimo posible con n = 8. La fuente deja fuera traslados que crecieron poco (sesgo de supervivencia) |
 | **Reglas de medición y reporte** | Preregistros sellados con DOI, claims verificados contra CSV, series y sombras separadas, negativos publicados | Es método, no evidencia |
@@ -23,6 +23,17 @@ La SNT describe cómo cambia en el tiempo la razón entre un hub y un nodo, `R(t
 
 - Se midió sobre el **nivel del nodo**, no sobre `R(t)`. No es una afirmación sobre la razón hub/nodo.
 - En dominios ya vistos ocurre lo contrario: `b` sube en B (+0.159), A2 (+0.101) y Energía (+0.086). Donde el decaimiento es fuerte bastan el fin de la ola o la saturación (82.2 % de los países prefiere la logística en telefonía móvil).
+
+### 2.1 Lo que el núcleo todavía no muestra: la relación
+
+La SNT habla de un hub y su nodo, pero ningún resultado del núcleo prueba una **relación** entre ellos:
+
+- **En B, `b` es una resta.** La pendiente de `log(hub/nodo)` es exactamente la del hub menos la del nodo. Los 446 pares salen de 103 países, y un número por país reproduce el 98.0 % de su variación ([detalle](../reconstruction_real/audits/ADITIVIDAD_DOMINIO_B_2026-12-23.md)). `b` dice quién creció más rápido, no que uno influya en el otro.
+- **`b ⊥ Δ` se midió en la serie propia** de cada moneda (precio contra USDT) y de cada paquete (descargas), no en una razón hub/nodo.
+- **H-bt1** usa el nivel del nodo, y la prueba de ciudades compara a las favorecidas con controles.
+- **La prueba directa de relación comercial no la encontró:** el hub comercial no se distingue de un país con la misma brecha (p = 0.78).
+
+Lo que hoy se sostiene es una teoría de **trayectorias**. Que exista satelización, en el sentido de que el hub afecte al nodo, es la hipótesis central y sigue **abierta**.
 
 ## 3. Abierto: lo que falta decidir con datos
 
@@ -52,11 +63,11 @@ La SNT describe cómo cambia en el tiempo la razón entre un hub y un nodo, `R(t
 
 Ninguna está sellada. Son diseños por discutir.
 
-**H-φm — la fricción medida se asocia con `b`.**
+**H-φm — la fricción medida se asocia con `b`.** Primera en la fila, por decisión del autor (2026-12-23). El borrador de preregistro va en un PR aparte.
 
-- **Dónde:** pares de países con hub comercial explícito, como los de la reconstrucción de B por comercio. BIS y Finanzas-mundo no sirven tal como están: ahí `R` es la cuota de una unidad contra el resto del sistema, así que no hay un par al cual asignarle una fricción bilateral.
-- **Con qué:** los costos de comercio bilaterales de ESCAP y el Banco Mundial (1995–2025).
-- **Antes de sellar:** cálculo de potencia, remuestreo por hub y un margen de equivalencia. «El IC95 incluye el cero» no basta para retirar la hipótesis: con pocos datos eso pasa siempre.
+- La identidad de §2.1 descarta el diseño obvio: con muchos pares por país, la fricción de un par no puede explicar `b` una vez descontado cuánto creció cada uno.
+- El diseño viable usa **un hub por nodo** y compara nodos **del mismo hub**. BIS y Finanzas-mundo no sirven, porque ahí `R` es la cuota de una unidad contra el resto y no hay par.
+- Para que cuente como relación, debe pesar la fricción **con el hub**, no la fricción general del país.
 
 **`b ⊥ Δ` por tipo de disparador.** La literatura de choques endógenos y exógenos sugiere que la subida informaría la caída solo cuando el choque es endógeno. Esa traducción a la SNT es una inferencia nuestra. El obstáculo es la codificación: los dos intentos anteriores se quedaron sin casos o sin potencia.
 
@@ -98,13 +109,11 @@ En Energía, BIS, Estado y Finanzas-mundo, `R` es un R-análogo: ahí `b < 0` pu
 
 ## 8. Decisiones del autor
 
-1. **¿Se acepta esta clasificación?** Es la base de todo lo demás.
-2. **H3-E-P necesita una adenda antes de congelar.** Comprobado el 2026-12-23:
-   - La adenda 3 exige archivar los `b` «antes de que OWID o Ember publiquen los datos de 2026». Ember ya publica datos [**mensuales**](https://ember-energy.org/data/electricity-data-explorer/) de 2026. Hay que decir si la condición se refiere al dato anual y declarar lo ya publicado.
-   - [OWID](https://ourworldindata.org/datasets/energy/owid-energy) actualizó su base de energía el 2026-09-10 y anuncia la siguiente para el 2027-09-10. Es después de la fecha límite del contraste (2027-06-30), así que quizá no haya dato anual de 2026 a tiempo.
-   - En la copia versionada, 89 de los 193 países del panel tienen celda de 2025 (conteo de celdas, sin leer valores). Si OWID no actualiza antes, esperar a marzo no mejora esa cobertura.
-3. **¿Qué hipótesis de §5 se diseña primero?** Propuesta: H-φm en pares por comercio.
+1. **Clasificación de §2 a §4:** aceptada el 2026-12-23.
+2. **H3-E-P:** adendas 4 y 5 en un PR aparte, con 89 países y la definición de «datos de 2026».
+3. **Primera hipótesis:** H-φm.
+4. **Pendiente: ¿se acepta §2.1?** Cambia cómo se presenta la teoría: de «ley de la relación hub/nodo» a «marco de trayectorias con la relación como hipótesis abierta».
 
 ## 9. Fuentes internas
 
-`reconstruction_real/claims.yaml` · [DOMINIOS](DOMINIOS.md) · [preregistro 2026-09-27](../reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) · [npm](../reconstruction_real/audits/RESULTADOS_NPM_2026-10-02.md) · [conmensurabilidad](../reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md) · [b(t)](../reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md) · [Energía](../reconstruction_real/preregistro/ADENDA3_ENERGIA_RESULTADO_2026-12-14.md) · [ASI, Paso 0](../reconstruction_real/audits/RESULTADOS_ASI_PASO0_2026-12-22.md) · [H-φ](../reconstruction_real/snt_phi_hypothesis.md)
+`reconstruction_real/claims.yaml` · [DOMINIOS](DOMINIOS.md) · [preregistro 2026-09-27](../reconstruction_real/audits/RESULTADOS_PREREGISTRO_2026-09-27.md) · [npm](../reconstruction_real/audits/RESULTADOS_NPM_2026-10-02.md) · [conmensurabilidad](../reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md) · [b(t)](../reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md) · [Energía](../reconstruction_real/preregistro/ADENDA3_ENERGIA_RESULTADO_2026-12-14.md) · [ASI, Paso 0](../reconstruction_real/audits/RESULTADOS_ASI_PASO0_2026-12-22.md) · [H-φ](../reconstruction_real/snt_phi_hypothesis.md) · [aditividad en B](../reconstruction_real/audits/ADITIVIDAD_DOMINIO_B_2026-12-23.md) · [hub comercial](../reconstruction_real/audits/RECONSTRUCCION_DOMINIO_B_HUB_COMERCIO.md)

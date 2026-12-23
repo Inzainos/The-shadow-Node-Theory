@@ -11,6 +11,7 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 ### Reorganización de la SNT: mapa de estatus (borrador, 2026-12-23)
 
 - `docs/REORGANIZACION_SNT_2026-12-23.md`: clasifica cada pieza de la teoría en núcleo, abierta o retirada, con su evidencia y sus límites, los antecedentes bibliográficos y las decisiones pendientes del autor. No cambia el marco v34, ninguna etiqueta ni ningún resultado.
+- `reconstruction_real/audits/ADITIVIDAD_DOMINIO_B_2026-12-23.md`, con script, CSV y prueba: en los 446 pares de B, `b` es exactamente la pendiente del hub menos la del nodo. Salen de 103 países y un número por país reproduce el 98.0 % de su variación. Los `b` publicados no cambian; `b` no mide una relación.
 - Precisa dos lecturas: H-bt1 se midió sobre el nivel del nodo, no sobre `R(t)`, y el hazard positivo se respaldó en cripto y en bancos (cualquier fin), pero no en npm.
 
 ### ASI de mercado, Paso 0 (exploratorio, 2026-12-22): no pasa
