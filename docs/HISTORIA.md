@@ -27,7 +27,7 @@ sintéticos y métricas de ajuste imposibles. El corpus real consolidado de 721
 casos lo sustituyó. La cifra 721 describe el inventario, no el número de
 réplicas independientes ni una validación global de la teoría. El linaje
 detallado del marco —incluidas las propuestas históricas que ya no se usan
-como hallazgos— está en [CHANGELOG del marco](papers/CHANGELOG_marco.md).
+como hallazgos— está en [CHANGELOG del marco](../papers/CHANGELOG_marco.md).
 
 ### 2. El corpus reproducible y la corrección de la inferencia
 
@@ -97,8 +97,8 @@ mezcla edad-periodo-cohorte.
 ACO-A conserva preguntas falsables —por ejemplo, si un sucesor captura
 actividad medible y cómo evoluciona esa absorción—, no una predicción validada
 de cuándo ocurrirá el colapso. Los resultados de otras cohortes y pruebas
-externas están enlazados en [auditorías](reconstruction_real/audits/README.md)
-y [casos de uso](CASOS_DE_USO.md).
+externas están enlazados en [auditorías](../reconstruction_real/audits/README.md)
+y [casos de uso](../CASOS_DE_USO.md).
 
 ### 5. De una teoría conceptual a un marco con estatus y proyecciones
 
@@ -162,7 +162,7 @@ resultado no se distingue del azar (p = 0,39), y al dejar un dominio fuera
 (leave-one-domain-out) la exactitud balanceada es 36,4% contra 33,3% de azar
 (p = 0,13). Como `φ` es constante por dominio, identificar el tono equivale a
 identificar el dominio. Detalle en
-[`TELA_CLASIFICACION_BASELINE_2026-10-25.md`](reconstruction_real/audits/TELA_CLASIFICACION_BASELINE_2026-10-25.md).
+[`TELA_CLASIFICACION_BASELINE_2026-10-25.md`](../reconstruction_real/audits/TELA_CLASIFICACION_BASELINE_2026-10-25.md).
 Esas cifras no prueban que la forma recupere el dominio por dinámica o mida
 fricción: el procedimiento es de centroide, no está calibrado como clasificador
 y `φ` no es una variable continua observada. El resultado que sí sobrevive es

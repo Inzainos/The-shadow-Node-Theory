@@ -18,7 +18,7 @@ must stay traceable and reproducible.
 Projects housed here: the SNT theory + corpus (`reconstruction_real/`,
 `papers/`) and **Delta** (`delta/`, independent crypto & bolsa signal engine).
 The **Genomic Topologic Analyzer** migrated to its own standalone project on
-2026-10-20: `/home/deamon/genomic_agent` (independent local git repo, GitHub remote pending; full 45-commit history
+2026-10-20: `/home/deamon/genomic_agent` (independent git repo, GitHub: https://github.com/Inzainos/genomic_agent; full 45-commit history
 preserved via `git subtree split`; Docker services run from there).
 
 ## Working method (good practices)
@@ -95,7 +95,7 @@ Subject in English, typed prefix: `feat:` `fix:` `docs:` `data:` `refactor:`
   `papers/marco_axiomas_conceptuales.md`; lineage in `papers/CHANGELOG_marco.md`).
   Framework and corpus are numbered independently.
 - `genomic_agent` — **MOVED 2026-10-20** to `/home/deamon/genomic_agent` (standalone
-  project, own git repo with preserved history; Docker services :8081/:8501 loopback
+  project, own git repo at https://github.com/Inzainos/genomic_agent, with preserved history; Docker services :8081/:8501 loopback
   run from the new location). It remains the empirical genomic application of SNT
   topology (TCGA 976-case validation; 5-Event Wall corpus n=2,746).
 - `delta/` — independent crypto & bolsa signal engine (real CoinGecko + Yahoo data).
