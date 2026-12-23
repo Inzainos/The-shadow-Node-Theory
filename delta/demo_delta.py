@@ -2,8 +2,11 @@
 demo_delta.py — offline end-to-end run of the Delta engine on real prices
 =========================================================================
 Uses the daily Binance closes versioned in the repo (data/), so it needs no
-network. History stops at 2025-12-31: 2026-01-01 → 2026-08-30 is reserved for
-the pre-registered validation of ASI and must not be looked at before it.
+network. History stops at 2025-12-31, where the ASI exploration stopped.
+2026-01-01 → 2026-08-30 is not a clean window: those prices were already
+versioned, Delta read part of them on 2026-07-08 (the day the altcoin list was
+chosen) and the crypto backcast used them. It can serve as a retrospective test;
+the confirmatory one will use only data after the pre-registration seal.
 
 Bolsa has no versioned prices here; run run_real_delta.py for it.
 

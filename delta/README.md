@@ -71,7 +71,12 @@ history up to 2025-12-31; `reconstruction_real/code/asi_mercado_exploracion.py`)
 - Nothing about future returns was computed. ASI has no predictive evidence here,
   no threshold, and does not touch `direction` or `confidence`.
 
-2026-01-01 → 2026-08-30 is reserved for a pre-registered validation.
+**2026-01-01 → 2026-08-30 is not a clean window.** ASI was not explored on it,
+but those prices were already versioned in `data/binance_cierres_diarios.csv.gz`,
+Delta read part of them on 2026-07-08 (the same day the altcoin list was chosen)
+and the crypto backcast used them (`reconstruction_real/audits/BACKCAST_PROSPECTIVA_2026-10-26.md`).
+It can serve as a retrospective test; the confirmatory test will use only data
+after the pre-registration seal.
 
 ## Scope & caveats
 
@@ -100,8 +105,10 @@ python run_real_delta.py   # writes real_delta_signals.json (23 signals)
 ```
 
 `real_delta_signals.json` holds the latest run (signals only — no raw prices).
-**The versioned file predates 2026-12-22**: it still has `expected_b`, comes from
-positional alignment and lacks the ASI fields. Re-run to refresh it.
+`as_of` is the last session used. In crypto it is the date of CoinGecko's 00:00 UTC
+snapshot, i.e. the previous day's close (2026-12-23 = close of the 22nd); Binance
+dates that same close as the 22nd. In bolsa it is the last date with a close in
+both the index and the stock.
 
 ## Roadmap
 

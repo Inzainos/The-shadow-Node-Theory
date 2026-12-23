@@ -1,7 +1,10 @@
 """Delta: alineación por fecha e ASI de mercado, sobre cierres REALES de Binance.
 
-Solo se usa historia hasta 2025-12-31: 2026-01-01 → 2026-08-30 queda reservado
-para la validación preregistrada del ASI.
+Solo se usa historia hasta 2025-12-31, donde se detuvo la exploración del ASI.
+2026-01-01 → 2026-08-30 no es una ventana limpia: los datos ya estaban versionados,
+Delta leyó parte el 2026-07-08 (el día en que se eligió la lista de altcoins) y el
+backcast de cripto la usó. Sirve como prueba retrospectiva; la confirmatoria usará
+solo datos posteriores al sello del preregistro.
 """
 import json
 import math
@@ -28,7 +31,7 @@ def precios():
     return {k: v.iloc[-250:] for k, v in p.items()}
 
 
-def test_datos_no_tocan_la_ventana_reservada(precios):
+def test_datos_se_detienen_en_2025(precios):
     for s in precios.values():
         assert s.index.max() == pd.Timestamp("2025-12-31")
 
