@@ -1,0 +1,2 @@
+2026-12-23 10:04:09,966 | INFO    | modo=congelar script_sha256=f750cda714750988ad4114f0aa395d4eba2e72db4b333567c0ae6355ed1a6ae6
+2026-12-23 10:04:10,207 | INFO    | reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de valores_leidos=5387 (max_anio=2025)

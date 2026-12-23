@@ -43,3 +43,16 @@ def test_probar_no_corre_sin_datos_de_2026(monkeypatch, tmp_path):
     with pytest.raises(SystemExit, match="no se corre"):
         p.main(["probar", "--salida", str(tmp_path / "x"), "--b", str(b), "--sha-b", sha256(str(b)),
                 "--contraste", OWID, "--sha-contraste", e.SHA_OWID])
+
+
+def test_b_congelados_son_los_de_la_adenda_5(tmp_path, capsys):
+    ruta = os.path.join(DATOS, "h3ep", "congelar_2026-12-23_b_congelados.csv")
+    sha = "8524c0471cdf5a8b3b1c62cd676b8be5cc62b3acc42414cd9bcc690984443929"
+    assert sha256(ruta) == sha
+    with open(ruta, newline="", encoding="utf-8") as fh:
+        filas = list(csv.DictReader(fh))
+    assert len(filas) == 89 and all(f["n"] == "26" for f in filas)
+    p.main(["congelar", "--owid", OWID, "--salida", str(tmp_path / "x")])
+    with open(tmp_path / "x_b_congelados.csv", newline="", encoding="utf-8") as fh:
+        for a, b in zip(filas, csv.DictReader(fh)):
+            assert a["iso_code"] == b["iso_code"] and float(b["b"]) == pytest.approx(float(a["b"]), rel=1e-9)
