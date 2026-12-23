@@ -41,7 +41,7 @@ Tela integrada de 740 trayectorias con 699 series reales versionadas y 41 sombra
 ![Tela incertidumbre](figures/tela_incertidumbre.png)
 
 **Índice de Soberanía Atómica ASI**
-`ASI = δH · α / F`. Computable desde datos de comportamiento. Umbral ASI >1 define soberanía (definición, no resultado validado; otros documentos citan 0.167, sin resolver). La «separación perfecta» en datos HackerEarth no está verificada de forma independiente y no se cita como resultado. Operacionalización pendiente de validación independiente. Ver [glosario](docs/GLOSARIO_SNT.md).
+`ASI = δH · α / F`. Computable desde datos de comportamiento. Umbral ASI >1 define soberanía (definición, no resultado validado; otros documentos citan 0.167, sin resolver). La «separación perfecta» en datos HackerEarth no está verificada de forma independiente y no se cita como resultado. En cripto se probó y **no pasó**: no anticipa qué altcoins se rezagan mejor que `1 − R²` ([Paso 0, 2026-12-22](reconstruction_real/audits/RESULTADOS_ASI_PASO0_2026-12-22.md)). Ver [glosario](docs/GLOSARIO_SNT.md).
 
 **Formas de colapso y superlinealidad**
 - Entrada al radio de Roche → colapso abrupto, Δ negativo, A(τ) decreciente
@@ -95,7 +95,7 @@ Cymatic representation of resonance patterns
 | E3 Epidémico | 234 | 233/234 | — | — |
 | Cripto | 60 | — | — | mediana D2 1.65 |
 | Digital HackerEarth | 4,774 usuarios | — | — | 5-Event Wall |
-| Genómico TCGA | 2,746 | — | — | 5-Event Wall 2-5% | Repo independiente `/home/deamon/genomic_agent`
+| Genómico TCGA | 2,746 | — | — | 5-Event Wall 2-5% | [Repo independiente](https://github.com/Inzainos/genomic_agent); no es evidencia de la SNT |
 
 ![Distribución D2 Cripto](figures/crypto_d2_hist.png)
 
@@ -133,7 +133,7 @@ EN: Domain comparison table above.
 Afirmación de trabajo (no umbral demostrado) en dominios digital y genómico: usuarios con <5 tipos de evento distintos tienen >90% probabilidad de churn; en TCGA, 2-5% de pacientes presentan ≥5 eventos hub simultáneos definiendo el 5-Event Wall. Es el equivalente de diversidad funcional mínima para escapar de la satelización. **Salvedad:** en una medición posterior con la población honesta de HackerEarth la relación es un gradiente suave, sin acantilado en 5 (<5 tipos: 97.4% de churn; ≥5: 86.2%; tasa base 92.7%, que vuelve casi vacío el «>90%»); esa medición vive en Drive y aún no está versionada. En finanzas, «tipo de evento» no está definido. Ver [glosario](docs/GLOSARIO_SNT.md).
 
 **Genomic Topologic Analyzer**
-Aplicación funcional de SNT en genómica: diagnóstico topológico hub-satélite, no mutacional. 51 pares hub-satélite, 976 casos TCGA validados, nivel 1 O(K) y nivel 2 escaneo por cromosoma. Repo independiente `/home/deamon/genomic_agent`. Ver README del agente para arquitectura Docker, guardrails y validación real.
+Aplicación genómica independiente, con [repositorio propio](https://github.com/Inzainos/genomic_agent). Su manuscrito (en revisión, [PR #1](https://github.com/Inzainos/genomic_agent/pull/1)) concluye que contar pares de genes desviados da una **señal amplia de alteración del tejido, no un diagnóstico**, y que no demuestra el mecanismo hub-satélite. No es evidencia de la SNT.
 
 **Conclusiones**
 SNT funciona como marco descriptivo con incertidumbre cuantificada. No hay evidencia de régimen superlineal general. ACO-A muestra convergencia descriptiva condicionada a ventana de evento.
@@ -155,6 +155,10 @@ Resumen de [`docs/AUDITORIA_TEORIA_2026-12-08.md`](docs/AUDITORIA_TEORIA_2026-12
 | El signo de `b` predice la dirección futura (H3-E, generación eléctrica, 192 países, panel 2000–2024) | 58.9 % de 192; mayoría 66.7 %; persistencia (60.9 %) | **H3-E no respaldada: el signo de b predice peor que la clase mayoritaria (58.9 % vs 66.7 %, IC95 52.1–65.6)**. H3-E-P pendiente (2027-06-30) |
 | ¿`b` decae con la madurez? (H-bt1, nivel del nodo, 7 dominios no vistos) | 6 de 7 dominios bajo su umbral calibrado; 446 de 588 nodos con `d < 0` | **H-bt1 respaldada** ([adenda 2](reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md)). No es general: en PIB de EE.UU. `b` sube (mediana de `d` +0.064), y en los dominios ya vistos también sube en B, A2 y Energía. El decaimiento fuerte está en epidemias, internet y móvil, donde bastan el fin de la ola o la saturación. Los nodos no son independientes |
 | ¿El ritmo `d` distingue dominios mejor que `b`? (H-bt2) | Exactitud balanceada de 26.9 % con `d` frente a 44.4 % con `b`; azar 14.3 % | **H-bt2 no respaldada**: `d` supera el azar, pero clasifica peor que `b` |
+| ¿La subida informa la caída? (`b ⊥ Δ`, equivalencia con margen ±0.3) | Cripto, 242 pares: ρ = −0.119, IC95 [−0.241, +0.007]. npm, 450 paquetes: ρ = +0.114, IC95 [+0.016, +0.209] | Respaldada en las dos cohortes: la asociación, si existe, es pequeña. Se midió en la serie propia, no en `R(t)` |
+| ¿El hazard del colapso es positivo a toda edad? | Sí en 663 pares cripto y 27 771 bancos (cualquier fin); en npm, solo 8 de 11 bandas | Respaldada en cripto y bancos, **no respaldada en npm** ([npm](reconstruction_real/audits/RESULTADOS_NPM_2026-10-02.md)). La forma cambia con el dominio |
+| ¿`b` de un par mide la relación hub–nodo? (dominio B) | `b` es exactamente la pendiente del hub menos la del nodo; los 446 pares salen de 103 países | **No.** Dice quién creció más rápido ([aditividad](reconstruction_real/audits/ADITIVIDAD_DOMINIO_B_2026-12-23.md)) |
+| ¿El ASI anticipa qué altcoins se rezagan? (exploratoria) | ASI − `1 − R²` en AUC: +0.011, IC95 −0.015 a +0.037 | **No pasa**; queda como dato descriptivo ([Paso 0](reconstruction_real/audits/RESULTADOS_ASI_PASO0_2026-12-22.md)) |
 
 En los dominios nuevos `R` es casi siempre un **R-análogo** (cuota contra el resto del sistema): ahí `b < 0` aparece por construcción cuando el total se ensancha y no se lee como «el nodo gana terreno». El marco v34 registra esta postura en su [nota de integración del 2026-12-14](papers/marco_teorico.md#nota-de-integración-2026-12-14--dominios-nuevos-y-postura-de-evidencia-release-280); ningún axioma cambia de etiqueta.
 
@@ -300,7 +304,9 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
 - [Clasificación de la tela por forma y tono](reconstruction_real/audits/TELA_CIMATICA_2026-10-21.md) (el archivo conserva el nombre histórico «capa cimática»; es una analogía de forma, no una capa de la teoría)
 - [Marco teórico v34](papers/marco_teorico.md)
 - [Fuentes, ediciones y checksums](data/FUENTES.md)
-- [Auditorías y preregistros](reconstruction_real/audits/README.md) ·
+- [Mapa de estatus de la teoría](docs/REORGANIZACION_SNT_2026-12-23.md) (borrador en revisión): qué se sostiene, qué está abierto y qué se retiró
+- Índices: [auditorías](reconstruction_real/audits/README.md) ·
+  [preregistros](reconstruction_real/preregistro/README.md) · [documentos](docs/README.md) ·
   [casos de uso externos](CASOS_DE_USO.md)
 
 Las fuentes propietarias o no redistribuibles se identifican en sus informes.
@@ -338,7 +344,7 @@ regenerar resultados.
 - `Legacy/` y `archive/` — material histórico supersedido; no citar como
   evidencia vigente.
 - El **Genomic Topologic Analyzer** tiene repositorio propio desde 2026-10-20:
-  `/home/deamon/genomic_agent` (proyecto local independiente, remote de GitHub pendiente de crear; historial completo preservado en la rama `genomic-agent-split` de este repo).
+  [`Inzainos/genomic_agent`](https://github.com/Inzainos/genomic_agent) (independiente; historial completo preservado en la rama `genomic-agent-split` de este repo).
 
 ## Marco y cita
 

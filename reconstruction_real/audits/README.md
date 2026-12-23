@@ -4,6 +4,45 @@ Registro de auditorías estadísticas del corpus reconstruido. Cada auditoría
 recorre las cifras publicadas y las vuelve a calcular desde los datos
 committeados.
 
+## Índice de informes
+
+Todos los informes de esta carpeta, del más reciente al más antiguo. El veredicto está en cada uno.
+
+| Fecha | Informe |
+|---|---|
+| 2026-12-23 | [Qué mide `b` en un par: el dominio B](ADITIVIDAD_DOMINIO_B_2026-12-23.md) |
+| 2026-12-22 | [Resultado — ASI de mercado, Paso 0 (exploratorio)](RESULTADOS_ASI_PASO0_2026-12-22.md) |
+| 2026-12-14 | [Resultados del corpus v7 (exploratorio) — 2026-12-14](RESULTADOS_CORPUS_V7_2026-12-14.md) |
+| 2026-12-14 | [Resultados de la prueba de conmensurabilidad del polo (exploratoria) — 2026-12-14](RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md) |
+| 2026-11-04 | [Resultados — eje u Permutación/DimCor v2.7.5](RESULTADOS_EJE_U_PERMUTACION_DIMCOR_2026-11-04.md) |
+| 2026-10-26 | [Auditoría de semillas (pendiente 2.4) — manual, no grep](SEMILLAS_AUDITORIA_2026-10-26.md) |
+| 2026-10-26 | [Nulos AR(1) para la convergencia ACO-A — Resultados](NULOS_AR1_ACO_2026-10-26.md) |
+| 2026-10-26 | [Modelo jerárquico de b y nulo por dominios para fricción→b — Resultados](MODELO_JERARQUICO_B_2026-10-26.md) |
+| 2026-10-26 | [Fricción por caso vs b (npm, n=450) — Resultados](FRICCION_POR_CASO_NPM_2026-10-26.md) |
+| 2026-10-26 | [Cointegración hub–nodo antes de interpretar R(t) y b — Resultados](COINTEGRACION_HUB_NODO_2026-10-26.md) |
+| 2026-10-26 | [Backcast de la prueba prospectiva — actualización con censura por seguimiento](BACKCAST_PROSPECTIVA_2026-10-26.md) |
+| 2026-10-25 | [Tela integrada v2 — línea base, exactitud balanceada, permutación y leave-one-domain-out](TELA_CLASIFICACION_BASELINE_2026-10-25.md) |
+| 2026-10-21 | [Tela v2 Integrada — Series Reales donde Existen + Sombra solo donde Faltan](TELA_V2_INTEGRADA_2026-10-21.md) |
+| 2026-10-21 | [Capa Exógena de la Tela — Series Reales y Estadística Dirección→Destino](TELA_EXOGENA_2026-10-21.md) |
+| 2026-10-21 | [Tela de Incertidumbre — Implementación del Axioma 0.1 (marco v34)](TELA_DE_INCERTIDUMBRE_2026-10-21.md) |
+| 2026-10-21 | [Capa Cimática de la Tela de Incertidumbre — Resultados](TELA_CIMATICA_2026-10-21.md) |
+| 2026-10-18 | [Revisión — Reporte HackerEarth "Fractal V3" (2026-10-18)](REVISION_REPORTE_HACKEREARTH_2026-10-18.md) |
+| 2026-10-18 | [Desbloqueo de pendientes con datos — sesión 2026-10-18](RESULTADOS_DESBLOQUEOS_2026-10-18.md) |
+| 2026-10-17 | [Resultados — RC1 en los dominios restantes (A, E2, C)](RESULTADOS_RC1_DOMINIOS_RESTANTES_2026-10-17.md) |
+| 2026-10-17 | [Resultados — eje `u` por entropia condicional de transiciones](RESULTADOS_EJE_U_TRANSICIONES_2026-10-17.md) |
+| 2026-10-03 | [Resultados — recalibración de alta precisión del valor puntual del Dominio B](RESULTADOS_RECALIBRACION_DOMINIO_B_2026-10-03.md) |
+| 2026-10-02 | [Resultados — RC1: verificación de la banda b ≥ 1](RESULTADOS_RC1_SUPERLINEAL_2026-10-02.md) |
+| 2026-10-02 | [Resultados — réplica internacional del ajuste rango-tamaño de N-cuerpos](RESULTADOS_RANGO_TAMANO_2026-10-02.md) |
+| 2026-10-02 | [Resultados del pre-registro npm 2026-10-02 — capa ACO-A en software libre](RESULTADOS_NPM_2026-10-02.md) |
+| 2026-10-02 | [Resultados — comparación lognormal del ajuste rango-tamaño de N-cuerpos (México)](RESULTADOS_LOGNORMAL_2026-10-02.md) |
+| 2026-10-02 | [Resultados — el valor puntual del Dominio B](RESULTADOS_DOMINIO_B_PUNTUAL_2026-10-02.md) |
+| 2026-10-02 | [Resultados — ¿deriva el exponente a lo largo de la vida de un caso?](RESULTADOS_DERIVA_FORMA_2026-10-02.md) |
+| 2026-10-02 | [Auditoría — todas las afirmaciones de la ronda 2026-10-02 contra la regla por dominio](AUDITORIA_REGLA_POR_DOMINIO_2026-10-02.md) |
+| 2026-09-27 | [Resultados del pre-registro 2026-09-27](RESULTADOS_PREREGISTRO_2026-09-27.md) |
+| — | [Reconstrucción del dominio B con hub emergente de la red de comercio](RECONSTRUCCION_DOMINIO_B_HUB_COMERCIO.md) |
+| — | [Prueba discriminante del dominio B — ¿acoplamiento o convergencia?](DISCRIMINANTE_DOMINIO_B.md) |
+| — | [Auditoría integral v32 — recorrido completo de las cifras del repo](AUDITORIA_INTEGRAL_v32.md) |
+
 ## Sellado externo de los pre-registros
 
 Los 10 pre-registros (`../preregistro/`) están committeados ANTES de sus
@@ -44,6 +83,8 @@ verificable por terceros es el archivo versionado de Zenodo:
   `zipfile` sobre el archivo descargado. Las ADENDA 4 y este punto
   quedan fuera de ese DOI (le preceden) y se sellan en el próximo
   release procesado por la integración.
+
+- **Sellos posteriores:** v2.8.0 ([10.5281/zenodo.23959201](https://doi.org/10.5281/zenodo.23959201)) contiene los preregistros de Estado, BIS y Energía; v2.9.0 ([10.5281/zenodo.25228211](https://doi.org/10.5281/zenodo.25228211)), el de b(t), archivado antes de su corrida. Qué release contiene cada documento está en el [índice de preregistros](../preregistro/README.md).
 
 ## Estado canónico de reproducibilidad
 
