@@ -84,8 +84,7 @@ way: higher ASI went with a slightly higher chance of the worst third (mean AUC
 but those prices were already versioned in `data/binance_cierres_diarios.csv.gz`,
 Delta read part of them on 2026-07-08 (the same day the altcoin list was chosen)
 and the crypto backcast used them (`reconstruction_real/audits/BACKCAST_PROSPECTIVA_2026-10-26.md`).
-It can serve as a retrospective test; the confirmatory test will use only data
-after the pre-registration seal.
+After step 0 no retrospective or confirmatory test of ASI is planned.
 
 ## Scope & caveats
 

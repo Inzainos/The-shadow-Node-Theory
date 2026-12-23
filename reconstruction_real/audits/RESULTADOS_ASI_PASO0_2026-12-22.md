@@ -51,6 +51,23 @@ El ASI queda **descriptivo** en Delta: se reporta junto a la señal, sin valor p
 demostrado, y no se sella ningún preregistro. No se hace la revisión retrospectiva de
 enero–agosto de 2026.
 
+## Definición de los 48 colapsos del diseño A (motivo del autor, protocolo §0)
+
+El protocolo cita «48 eventos en 11 semestres, 43 de ellos en los 2 últimos». La definición,
+dada por el autor en la revisión de este PR:
+
+- semestres que empiezan en 2020-06-30, 2020-12-31, …, 2025-06-30 y terminan en el inicio del
+  siguiente (el último, el 2025-12-31);
+- pares USDT sin BTCUSDT, con 151 cierres seguidos al inicio del semestre (la misma regla del
+  universo, §3);
+- caída al inicio < 99 % (cierre del inicio / máximo hasta el inicio − 1 > −0.99);
+- colapso: el cierre exacto del último día del semestre es ≤ 1 % del máximo hasta el inicio;
+- los pares sin precio ese día no cuentan.
+
+Por semestre: 0, 0, 0, 0, 2, 2, 1, 0, 0, 10, 33 (total 48; 43 en los dos últimos). Se reprodujo
+la cuenta exacta con `data/binance_cierres_diarios.csv.gz` hasta 2025-12-31, en un script
+aparte que no se versiona. Este cálculo es posterior a la corrida y no cambia el veredicto.
+
 ## Declaraciones
 
 - **No es ciego.** Antes del protocolo, el autor ya había visto rendimientos 2020–2025 del
