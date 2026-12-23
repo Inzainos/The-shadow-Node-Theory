@@ -8,6 +8,13 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Energía, H3-E-P: reglas y b congelados (2026-12-23), sin sellar
+
+- `ADENDA4_ENERGIA_H3EP_REGLAS_2026-12-23.md` (commit anterior a calcular los b): «datos de 2026» es el valor anual; el panel son los 89 países con dato 2000–2025; fija el orden de los archivos de contraste (OWID, si no Ember), un mínimo de 60 países y una fecha alterna (2027-10-31). Declara que Ember ya publica datos mensuales de 2026.
+- `ADENDA5_ENERGIA_H3EP_CONGELAMIENTO_B_2026-12-23.md`: b congelados (SHA-256 `8524c047…443929`), 32 positivos y 57 negativos. El sello externo será el release que contenga ambas adendas.
+- `reconstruction_real/code/energia_h3ep.py` y `test_energia_h3ep.py`. No modifica `energia_h3e_prueba.py`.
+- Ensayo exploratorio un año atrás: 65.2 % de acierto frente a 69.7 % de la mayoría. No es contraste ni cambia ninguna regla.
+
 ### ASI de mercado, Paso 0 (exploratorio, 2026-12-22): no pasa
 
 - `docs/PROTOCOLO_ASI_PASO0_2026-12-22.md` (commit propio anterior a cualquier cálculo): datos de Binance hasta 2025-12-31, 22 cortes trimestrales (2020-06-30 a 2025-09-30), pares USDT con 151 cierres seguidos sin BTC, predictores al corte (ASI de `delta/asi_market.py` sin cambios, `1 − R²`, volatilidad de 90 días y caída previa), resultado = peor tercio del rendimiento a 3 meses, y criterio de paso doble con bootstrap por trimestre. El autor descartó antes el diseño A (colapso de 99 %) porque los colapsos se concentran al final del periodo, la caída previa sola los separa casi por completo y las caídas grandes dependen de BTC.

@@ -289,6 +289,8 @@ Se aplicaron después de cerrar el corpus. **No suman a los 721 casos ni a las 7
   58.9 % de 192 países, y la persistencia acierta el 60.9 %
   ([adenda 3 de Energía](reconstruction_real/preregistro/ADENDA3_ENERGIA_RESULTADO_2026-12-14.md)).
   Las pruebas prospectivas (H3 de Estado, H3-BIS-P y H3-E-P) siguen pendientes
+  (las reglas y los `b` de H3-E-P ya están escritos, [adendas 4](reconstruction_real/preregistro/ADENDA4_ENERGIA_H3EP_REGLAS_2026-12-23.md)
+  y [5](reconstruction_real/preregistro/ADENDA5_ENERGIA_H3EP_CONGELAMIENTO_B_2026-12-23.md), pero falta sellarlos en un release)
   ([adenda 3 del BIS](reconstruction_real/preregistro/ADENDA3_BIS_RESULTADO_RETRO_2026-12-08.md)).
 
 ## Fuentes, datos y auditorías

@@ -1,0 +1,5 @@
+2026-12-23 10:04:28,429 | INFO    | modo=ensayo script_sha256=f750cda714750988ad4114f0aa395d4eba2e72db4b333567c0ae6355ed1a6ae6
+2026-12-23 10:04:28,656 | INFO    | reconstruction_real/data/energia/owid_energy.csv sha256=9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de valores_leidos=5387 (max_anio=2025)
+2026-12-23 10:04:28,844 | INFO    | principal: n_pob=89 n_nulo=89 excluidas=0 sube/baja=27/62 acc_b=0.6517 balanceada=0.6141 ponderada_X_base=0.6421 base_i=0.6966 base_ii=0.6180 IC95=(0.550561797752809, 0.7528089887640449) p_AR1=0.0 -> falsa
+2026-12-23 10:04:29,012 | INFO    | sin_paraguay: n_pob=88 n_nulo=88 excluidas=0 sube/baja=26/62 acc_b=0.6591 balanceada=0.6241 ponderada_X_base=0.6430 base_i=0.7045 base_ii=0.6250 IC95=(0.5568181818181818, 0.75) p_AR1=0.0 -> falsa
+2026-12-23 10:04:29,175 | INFO    | sin_top5: n_pob=84 n_nulo=84 excluidas=0 sube/baja=25/59 acc_b=0.6548 balanceada=0.6159 ponderada_X_base=0.6143 base_i=0.7024 base_ii=0.6190 IC95=(0.5476190476190477, 0.7619047619047619) p_AR1=0.0 -> falsa

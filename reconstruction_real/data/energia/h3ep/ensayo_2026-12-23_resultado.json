@@ -1,0 +1,108 @@
+{
+  "exploratorio": true,
+  "perfil": {
+    "ajuste": 2024,
+    "base": 2024,
+    "prueba": 2025,
+    "previo": 2023
+  },
+  "principal": {
+    "poblacion": "principal",
+    "n": 89,
+    "excluidas": 0,
+    "n_obs_sube": 27,
+    "n_obs_baja": 62,
+    "acc_b": 0.651685393258427,
+    "acc_b_balanceada": 0.6140979689366786,
+    "acc_b_ponderada_X_base": 0.6420881871733995,
+    "base_i": 0.6966292134831461,
+    "base_ii": 0.6179775280898876,
+    "ic95_acc_b": [
+      0.550561797752809,
+      0.7528089887640449
+    ],
+    "ic95_dif_vs_i": [
+      -0.1685393258426966,
+      0.0786516853932584
+    ],
+    "ic95_dif_vs_ii": [
+      -0.09016853932584244,
+      0.1573033707865169
+    ],
+    "nulo_ar1": {
+      "n": 89,
+      "acc_obs": 0.651685393258427,
+      "acc_nulo_media": 0.40860112359550554,
+      "p": 0.0
+    },
+    "veredicto": "falsa",
+    "veredicto_regla": "falsa",
+    "excluidas_detalle": []
+  },
+  "sin_paraguay": {
+    "poblacion": "sin_paraguay",
+    "n": 88,
+    "excluidas": 0,
+    "n_obs_sube": 26,
+    "n_obs_baja": 62,
+    "acc_b": 0.6590909090909091,
+    "acc_b_balanceada": 0.6240694789081886,
+    "acc_b_ponderada_X_base": 0.6430348959213344,
+    "base_i": 0.7045454545454546,
+    "base_ii": 0.625,
+    "ic95_acc_b": [
+      0.5568181818181818,
+      0.75
+    ],
+    "ic95_dif_vs_i": [
+      -0.17045454545454541,
+      0.07954545454545459
+    ],
+    "ic95_dif_vs_ii": [
+      -0.10227272727272729,
+      0.17045454545454541
+    ],
+    "nulo_ar1": {
+      "n": 88,
+      "acc_obs": 0.6590909090909091,
+      "acc_nulo_media": 0.4080738636363636,
+      "p": 0.0
+    },
+    "veredicto": "falsa",
+    "veredicto_regla": "falsa",
+    "excluidas_detalle": []
+  },
+  "sin_top5": {
+    "poblacion": "sin_top5",
+    "n": 84,
+    "excluidas": 0,
+    "n_obs_sube": 25,
+    "n_obs_baja": 59,
+    "acc_b": 0.6547619047619048,
+    "acc_b_balanceada": 0.6159322033898305,
+    "acc_b_ponderada_X_base": 0.6142948964396375,
+    "base_i": 0.7023809523809523,
+    "base_ii": 0.6190476190476191,
+    "ic95_acc_b": [
+      0.5476190476190477,
+      0.7619047619047619
+    ],
+    "ic95_dif_vs_i": [
+      -0.1785714285714285,
+      0.08333333333333326
+    ],
+    "ic95_dif_vs_ii": [
+      -0.1071428571428571,
+      0.1785714285714285
+    ],
+    "nulo_ar1": {
+      "n": 84,
+      "acc_obs": 0.6547619047619048,
+      "acc_nulo_media": 0.41363095238095243,
+      "p": 0.0
+    },
+    "veredicto": "falsa",
+    "veredicto_regla": "falsa",
+    "excluidas_detalle": []
+  }
+}
