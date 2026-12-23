@@ -8,6 +8,10 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Lint local con el entorno virtual (2026-12-22)
+
+- `.flake8` excluye `.venv`. `AGENTS.md` pide crear el entorno virtual en la raíz del repo, pero como `exclude` reemplaza los valores por defecto de flake8, `flake8 .` revisaba también las bibliotecas instaladas y fallaba en local. La CI no cambia: allí no hay `.venv`.
+
 ### Metadatos al día con v2.9.0 (2026-12-16)
 
 - README: los títulos «Números clave» y «Hallazgos integrados» pasan de v2.8.0 a v2.9.0; su contenido no cambia.
