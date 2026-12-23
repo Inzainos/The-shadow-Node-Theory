@@ -8,6 +8,11 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Reorganización de la SNT: mapa de estatus (borrador, 2026-12-23)
+
+- `docs/REORGANIZACION_SNT_2026-12-23.md`: clasifica cada pieza de la teoría en núcleo, abierta o retirada, con su evidencia y sus límites, los antecedentes bibliográficos y las decisiones pendientes del autor. No cambia el marco v34, ninguna etiqueta ni ningún resultado.
+- Precisa dos lecturas: H-bt1 se midió sobre el nivel del nodo, no sobre `R(t)`, y el hazard positivo se respaldó en cripto y en bancos (cualquier fin), pero no en npm.
+
 ### ASI de mercado, Paso 0 (exploratorio, 2026-12-22): no pasa
 
 - `docs/PROTOCOLO_ASI_PASO0_2026-12-22.md` (commit propio anterior a cualquier cálculo): datos de Binance hasta 2025-12-31, 22 cortes trimestrales (2020-06-30 a 2025-09-30), pares USDT con 151 cierres seguidos sin BTC, predictores al corte (ASI de `delta/asi_market.py` sin cambios, `1 − R²`, volatilidad de 90 días y caída previa), resultado = peor tercio del rendimiento a 3 meses, y criterio de paso doble con bootstrap por trimestre. El autor descartó antes el diseño A (colapso de 99 %) porque los colapsos se concentran al final del periodo, la caída previa sola los separa casi por completo y las caídas grandes dependen de BTC.
