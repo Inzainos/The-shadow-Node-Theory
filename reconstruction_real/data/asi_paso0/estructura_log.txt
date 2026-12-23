@@ -1,0 +1,24 @@
+meta {"script_sha256": "b95ea8ba52c414632b6a2225139f42eb1d117fc62e5624851f6634e2ffe5539f", "datos_sha256": "dc9c6cd920b2ab723d8744d1c2dab2859ce791b201c20639a2ce9022b9d23907", "fin_datos": "2025-12-31", "semilla": 20261222, "n_boot": 10000, "numpy": "2.5.5", "pandas": "3.1.2", "sklearn": "1.10.0"}
+estructura 2020-06-30: 83 pares
+estructura 2020-09-30: 97 pares
+estructura 2020-12-31: 113 pares
+estructura 2021-03-31: 158 pares
+estructura 2021-06-30: 181 pares
+estructura 2021-09-30: 211 pares
+estructura 2021-12-31: 234 pares
+estructura 2022-03-31: 265 pares
+estructura 2022-06-30: 300 pares
+estructura 2022-09-30: 312 pares
+estructura 2022-12-31: 301 pares
+estructura 2023-03-31: 303 pares
+estructura 2023-06-30: 308 pares
+estructura 2023-09-30: 329 pares
+estructura 2023-12-31: 335 pares
+estructura 2024-03-31: 339 pares
+estructura 2024-06-30: 349 pares
+estructura 2024-09-30: 354 pares
+estructura 2024-12-31: 350 pares
+estructura 2025-03-31: 350 pares
+estructura 2025-06-30: 353 pares
+estructura 2025-09-30: 371 pares
+valores posteriores a un corte leídos: 0
