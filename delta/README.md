@@ -71,6 +71,15 @@ history up to 2025-12-31; `reconstruction_real/code/asi_mercado_exploracion.py`)
 - Nothing about future returns was computed. ASI has no predictive evidence here,
   no threshold, and does not touch `direction` or `confidence`.
 
+**Step 0 (2026-12-22): ASI stays descriptive.** In an exploratory test with the
+plan committed before any computation (22 quarterly cuts 2020–2025, every USDT
+pair with 151 closes), ASI did not predict which pairs fall into the worst third
+of 3-month returns better than `1 − R²`, nor improve a `1 − R² + volatility +
+prior drawdown` model out of sample. Both autonomy measures pointed the opposite
+way: higher ASI went with a slightly higher chance of the worst third (mean AUC
+0.449). No pre-registration is sealed
+(`reconstruction_real/audits/RESULTADOS_ASI_PASO0_2026-12-22.md`).
+
 **2026-01-01 → 2026-08-30 is not a clean window.** ASI was not explored on it,
 but those prices were already versioned in `data/binance_cierres_diarios.csv.gz`,
 Delta read part of them on 2026-07-08 (the same day the altcoin list was chosen)
@@ -118,7 +127,8 @@ both the index and the stock.
 
 - [x] Real data adapters (CoinGecko crypto + Yahoo Finance bolsa, no keys).
 - [x] Date alignment and exploratory ASI.
-- [ ] Pre-registered validation of ASI against `1 − R²`, momentum and majority class.
+- [x] Exploratory test of ASI against `1 − R²` (step 0, 2026-12-22): did not pass;
+  ASI stays descriptive and no pre-registration is sealed.
 - [ ] Multi-shadow (N-Body) view: one hub vs a basket of shadows.
 - [ ] Backtest harness against historical series.
 - [ ] ACO-A collapse layer (Δ) for drawdown/collapse regimes.

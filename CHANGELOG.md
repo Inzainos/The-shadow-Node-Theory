@@ -8,6 +8,14 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### ASI de mercado, Paso 0 (exploratorio, 2026-12-22): no pasa
+
+- `docs/PROTOCOLO_ASI_PASO0_2026-12-22.md` (commit propio anterior a cualquier cálculo): datos de Binance hasta 2025-12-31, 22 cortes trimestrales (2020-06-30 a 2025-09-30), pares USDT con 151 cierres seguidos sin BTC, predictores al corte (ASI de `delta/asi_market.py` sin cambios, `1 − R²`, volatilidad de 90 días y caída previa), resultado = peor tercio del rendimiento a 3 meses, y criterio de paso doble con bootstrap por trimestre. El autor descartó antes el diseño A (colapso de 99 %) porque los colapsos se concentran al final del periodo, la caída previa sola los separa casi por completo y las caídas grandes dependen de BTC.
+- `reconstruction_real/code/asi_paso0.py` (SHA-256 `b95ea8ba…5539f`, confirmado antes de correr): modo `estructura`, sin precios posteriores a ningún corte, y modo `correr`, corrido una sola vez. Salidas en `reconstruction_real/data/asi_paso0/`.
+- **Veredicto: no pasa** (`reconstruction_real/audits/RESULTADOS_ASI_PASO0_2026-12-22.md`). El ASI no supera a `1 − R²` en AUC medio (+0.011, IC95 −0.015 a +0.037) ni mejora fuera de muestra el modelo `1 − R² + volatilidad + caída` (+0.0004, IC95 −0.013 a +0.014). Las dos sensibilidades dan lo mismo. El efecto va al revés de la hipótesis: un ASI alto se asocia con un poco más de probabilidad de caer en el peor tercio (AUC medio 0.449; `1 − R²`, 0.437).
+- Consecuencia fijada en el protocolo: el ASI queda descriptivo en Delta y no se sella ningún preregistro (`delta/README.md`).
+- Prueba `test_asi_paso0.py`: recalcula desde los CSV los AUC por corte, las medias y el veredicto, y comprueba los SHA y que ninguna fecha pasa de 2025-12-31.
+
 ### Delta: alineación por fecha, ASI exploratorio y línea base empírica (2026-12-22)
 
 - **Alineación por fecha.** `delta/data_adapters.py` devuelve series con fecha y `align_pair` cruza por calendario. Antes recortaba por posición: un día faltante desfasaba el hub y la sombra. También se descartan el punto intradía de CoinGecko y la barra viva de Yahoo, que se contaban como cierres.
