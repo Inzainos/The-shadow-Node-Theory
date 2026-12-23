@@ -87,6 +87,10 @@ after the pre-registration seal.
   tests, worse than the majority class (BIS 44.2 % vs 66.5 %; Energy 58.9 % vs
   66.7 %). Read `direction` as a description of the window, not a forecast.
 - `confidence` is a heuristic score, not a calibrated probability.
+- `anomaly_score` rests on a short history: the earlier rolling windows overlap and
+  span about 5 independent ones in crypto (180 sessions) and 3 in bolsa (126). Large
+  values, such as NVDA 9.6 in the versioned run, say the change is big for that short
+  history, not how rare it is. `confidence` caps the term at 3.
 - Independent of the Omega codebase (own data, pipeline, lifecycle); the SNT
   engine logic is ported here rather than imported.
 

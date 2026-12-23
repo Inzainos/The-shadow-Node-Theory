@@ -112,11 +112,15 @@ def test_asi_es_informativo_y_no_cambia_la_senal(precios, monkeypatch):
     json.dumps(con, allow_nan=False)
 
 
-def test_coingecko_descarta_el_punto_intradia(precios, monkeypatch):
-    """Cierres reales con el formato de CoinGecko y un punto intradía al final."""
+@pytest.mark.parametrize("minutos", [9 * 60, 24 * 60 + 5])
+def test_coingecko_descarta_el_punto_intradia(precios, monkeypatch, minutos):
+    """Cierres reales con el formato de CoinGecko y un punto intradía al final.
+
+    El segundo caso es una corrida a las 00:05 UTC: la foto de ese día aún no existe.
+    """
     s = precios["BTC"].iloc[-5:]
     puntos = [[int(d.timestamp() * 1000), float(v)] for d, v in s.items()]
-    puntos.append([puntos[-1][0] + 9 * 3600 * 1000, float(s.iloc[0])])
+    puntos.append([puntos[-1][0] + minutos * 60 * 1000, float(s.iloc[0])])
     monkeypatch.setattr(data_adapters, "_get",
                         lambda url: json.dumps({"prices": puntos}).encode())
     leido = data_adapters.fetch_crypto("bitcoin", 5)

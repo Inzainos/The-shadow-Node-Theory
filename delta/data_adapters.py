@@ -42,6 +42,8 @@ MX_HUB = "^MXX"
 MX_SHADOWS = ["AMXB.MX", "WALMEX.MX", "GFNORTEO.MX", "FEMSAUBD.MX",
               "GMEXICOB.MX", "CEMEXCPO.MX"]
 
+DAY_MS = 86_400_000
+
 
 def _get(url: str, timeout: int = 30, retries: int = 4) -> bytes:
     """GET with retry/backoff on HTTP 429 (rate limit), honoring Retry-After."""
@@ -69,13 +71,15 @@ def _dated(dates: list, closes: list) -> pd.Series:
 def fetch_crypto(coin_id: str, days: int = 180) -> pd.Series:
     """Daily USD prices (00:00 UTC snapshots) for a CoinGecko coin id.
 
-    The date is that of the snapshot. The trailing intraday point shares its
-    date with the 00:00 snapshot of the same day and is dropped as a duplicate.
+    The date is that of the snapshot. The trailing point is the price at request
+    time, not a close, and is dropped unless it falls exactly on 00:00 UTC.
     """
     url = (f"https://api.coingecko.com/api/v3/coins/{coin_id}/market_chart"
            f"?vs_currency=usd&days={days}&interval=daily")
     data = json.loads(_get(url))
     pts = [p for p in data.get("prices", []) if p and p[1] is not None]
+    if pts and pts[-1][0] % DAY_MS:
+        pts = pts[:-1]
     dates = [pd.Timestamp(p[0], unit="ms").normalize() for p in pts]
     return _dated(dates, [p[1] for p in pts])
 
