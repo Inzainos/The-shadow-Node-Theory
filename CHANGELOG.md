@@ -8,6 +8,19 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Delta: alineación por fecha, ASI exploratorio y línea base empírica (2026-12-22)
+
+- **Alineación por fecha.** `delta/data_adapters.py` devuelve series con fecha y `align_pair` cruza por calendario. Antes recortaba por posición: un día faltante desfasaba el hub y la sombra. También se descartan el punto intradía de CoinGecko y la barra viva de Yahoo, que se contaban como cierres.
+- **`delta/asi_market.py` (nuevo):** ASI = δH·α/F para un par hub/sombra. **Exploratorio e informativo:** no cambia `direction` ni `confidence`. Se reporta junto a `1 − R²`, la línea base que tendría que superar.
+- **Exploración** (`reconstruction_real/code/asi_mercado_exploracion.py`; 269 ventanas, 10 altcoins contra BTC, hasta 2025-12-31): el ASI es casi solo α (Spearman 0.92) y se parece a `1 − R²` (0.72). No se calculó ningún rendimiento futuro. El ASI no se exploró en 2026-01-01 → 2026-08-30, pero no es una ventana limpia: esos datos ya estaban versionados, Delta leyó parte el 2026-07-08 (el mismo día en que se eligió la lista de altcoins) y el backcast de cripto la usó (`reconstruction_real/audits/BACKCAST_PROSPECTIVA_2026-10-26.md`). Sirve como prueba retrospectiva; la confirmatoria usará solo datos posteriores al sello del preregistro.
+- **Se retira la `b` esperada por fricción** (0.60 cripto, 0.30 bolsa): φ quedó casi sin soporte. La anomalía compara la `b` reciente con la historia del propio par. **Cambian `anomaly_score` y `confidence`**; `expected_b` desaparece de `DeltaSignal` y entran `b_recent` y `baseline_b`. La fórmula de `b` y sus regímenes no cambian.
+- `delta/demo_delta.py` y el notebook usan cierres reales versionados en lugar de series sintéticas.
+- `delta/real_delta_signals.json` regenerado con las API en vivo (CoinGecko y Yahoo) el 2026-12-23, de 03:45 a 03:48 UTC: 23 señales (10 cripto, 7 EE.UU., 6 México). La corrida calculó `b` y ASI con precios de 2026 y ningún rendimiento futuro. Bolsa EE.UU. quedó con `as_of` 2026-12-21 porque Yahoo aún no publicaba el cierre del 22 de las 7 acciones (sí el del S&P 500). México quedó en el 22 y cripto en el 23, que es la foto de las 00:00 UTC de CoinGecko, o sea el cierre del 22.
+- **Corrección del lector de CoinGecko.** Una corrida entre las 00:00 y las 00:35 UTC, antes de que exista la foto del día, contaba como cierre el precio del momento. Ahora el último punto solo entra si cae exactamente a las 00:00 UTC. No afecta a la corrida versionada (03:45 UTC).
+- `delta/README.md` aclara que `anomaly_score` se apoya en unas 5 ventanas independientes en cripto y 3 en bolsa.
+- `data/snt_asi_scores_README.md`: α y F decían «exponente de absorción» y «fricción»; ahora siguen el glosario.
+- Prueba nueva `test_delta_asi.py`, sobre cierres reales.
+
 ### Metadatos al día con v2.9.0 (2026-12-16)
 
 - README: los títulos «Números clave» y «Hallazgos integrados» pasan de v2.8.0 a v2.9.0; su contenido no cambia.

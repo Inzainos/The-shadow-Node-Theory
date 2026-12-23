@@ -13,43 +13,18 @@ Delta applies SNT satellization to two markets:
            b > 0 → stock lagging the index (being satellized)
            b < 0 → stock outperforming (leapfrog / breakout)
 
-Market friction (SNT institutional-friction finding, ρ=−0.68):
-  crypto      → LOW    (expected b ≈ 0.60)  — few brakes, fast dominance shifts
-  stock_market→ MEDIUM (expected b ≈ 0.30)  — regulated, slower
-
-The friction-expected b is the null hypothesis; a large deviation of the
-*observed* b from it is the tradable anomaly (see delta_engine.anomaly_score).
+The former friction-expected b per market (0.60 crypto, 0.30 bolsa) was removed
+on 2026-12-22: friction φ is left with almost no empirical support (see the root
+README and reconstruction_real/audits/RESULTADOS_CONMENSURABILIDAD_POLO_2026-12-14.md).
+The engine now compares b against the pair's own past (delta_engine._baseline_b).
 """
 from __future__ import annotations
 
 from dataclasses import dataclass
-from enum import IntEnum
 
 import numpy as np
 
-
-class FrictionLevel(IntEnum):
-    ZERO = 0
-    LOW = 1
-    MEDIUM = 2
-    HIGH = 3
-    MAXIMUM = 4
-
-
-# Friction-expected exponent b per level (SNT v2.5.0; matches Omega friction.py)
-B_EXPECTATIONS = {
-    FrictionLevel.ZERO: 0.95,
-    FrictionLevel.LOW: 0.60,
-    FrictionLevel.MEDIUM: 0.30,
-    FrictionLevel.HIGH: 0.09,
-    FrictionLevel.MAXIMUM: 0.02,
-}
-
-# Market → friction level
-MARKET_FRICTION = {
-    "crypto": FrictionLevel.LOW,
-    "stock_market": FrictionLevel.MEDIUM,
-}
+MARKETS = ("crypto", "stock_market")
 
 
 @dataclass
@@ -86,14 +61,9 @@ def build_dominance(
     shadow_price = np.asarray(shadow_price, dtype=float)
     if hub_price.shape != shadow_price.shape:
         raise ValueError("hub and shadow price series must be the same length")
-    if market not in MARKET_FRICTION:
+    if market not in MARKETS:
         raise ValueError(f"unknown market '{market}' (use crypto|stock_market)")
 
     ratio = _rebase(hub_price) / _rebase(shadow_price)
     t = np.arange(1, len(ratio) + 1, dtype=float)
     return DominanceSeries(t=t, ratio=ratio, hub=hub, shadow=shadow, market=market)
-
-
-def expected_b(market: str) -> float:
-    """Friction-expected exponent b for a market (the null to beat)."""
-    return B_EXPECTATIONS[MARKET_FRICTION[market]]

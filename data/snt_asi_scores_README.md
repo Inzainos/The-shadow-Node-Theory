@@ -8,14 +8,18 @@ inline, así que la advertencia vive aquí. **Léelo antes de usar la columna
 
 | Columna | Definición |
 |---|---|
-| `delta_H` | δH — término de entropía/heterogeneidad |
-| `alpha` | α — exponente de absorción |
-| `F` | F — fricción |
+| `delta_H` | δH — entropía de Shannon de los tipos de evento |
+| `alpha` | α — autonomía: eventos autónomos / (autónomos + reactivos) |
+| `F` | F — caos interno: tanh(std / media / 2). No es la fricción φ |
 | `ASI_raw` | **δH · α / F** (verificado, error máx ~2e-14) |
 | `ASI` | ASI normalizado |
 | `soberania` | booleano — ver advertencia abajo |
 | `CSI_V3` | índice CSI v3 |
 | `cohort` | cohorte asignada |
+
+> Corregido el 2026-12-22: α decía «exponente de absorción» y F «fricción». Las
+> definiciones de arriba son las de `docs/GLOSARIO_SNT.md`; las de δH y α coinciden
+> con `code/hackerearth_validation_final.py`. El cálculo de F no está en el repo.
 
 ## ⚠️ `soberania` NO es una variable independiente — es un umbral de ASI
 
