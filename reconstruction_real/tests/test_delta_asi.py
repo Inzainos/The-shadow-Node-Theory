@@ -17,8 +17,9 @@ sys.path.insert(0, str(RAIZ / "delta"))
 
 import asi_market  # noqa: E402
 import data_adapters  # noqa: E402
-from delta_engine import analyze_pair  # noqa: E402
+from delta_engine import _baseline_b, analyze_pair  # noqa: E402
 from demo_delta import load_binance  # noqa: E402
+from snt_market_core import rolling_b  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -134,3 +135,21 @@ def test_yahoo_descarta_la_barra_viva(precios, monkeypatch, abierta):
     monkeypatch.setattr(data_adapters.time, "time", lambda: fin - 60 if abierta else fin + 60)
     leido = data_adapters.fetch_yahoo("^GSPC")
     assert list(leido.index) == list(s.index[:-1] if abierta else s.index)
+
+
+def test_linea_base_sale_de_la_historia_del_par(precios):
+    r = (precios["BTC"] / precios["TRX"]).to_numpy()
+    bs = rolling_b(r, window=30)
+    reciente, base, z = _baseline_b(bs, 30)
+    previas = np.array(bs[29:-30], dtype=float)      # ninguna comparte día con la última
+    assert reciente == bs[-1]
+    assert base == pytest.approx(np.median(previas))
+    mad = np.median(np.abs(previas - np.median(previas)))
+    assert z == pytest.approx(abs(bs[-1] - np.median(previas)) / (1.4826 * mad))
+
+
+def test_sin_historia_no_inventa_linea_base(precios):
+    sig = analyze_pair(precios["BTC"].iloc[-60:], precios["TRX"].iloc[-60:],
+                       hub="BTC", shadow="TRX", market="crypto")
+    assert sig.baseline_b is None and sig.anomaly_score is None
+    assert 0.0 <= sig.confidence <= 1.0
