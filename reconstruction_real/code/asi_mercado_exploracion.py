@@ -5,8 +5,8 @@ sus partes, estabilidad entre ventanas). No calcula ni mira rendimientos
 posteriores a cada ventana. Historia hasta 2025-12-31. El ASI no se exploró en
 2026-01-01 → 2026-08-30, pero no es una ventana limpia: los datos ya estaban
 versionados, Delta leyó parte el 2026-07-08 (el día en que se eligió la lista de
-altcoins) y el backcast de cripto la usó. Sirve como prueba retrospectiva; la
-confirmatoria usará solo datos posteriores al sello del preregistro.
+altcoins) y el backcast de cripto la usó. Tras el Paso 0 no hay planeada ninguna
+prueba retrospectiva ni confirmatoria del ASI.
 
 Datos reales: data/binance_cierres_diarios.csv.gz (10 altcoins contra BTC),
 ventanas de 90 días sin traslape.
