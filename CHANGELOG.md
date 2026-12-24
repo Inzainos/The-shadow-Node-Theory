@@ -8,6 +8,13 @@ Las fechas corresponden a la integración de cada versión en la rama `main`.
 
 ## [No publicado]
 
+### Portada del README (2026-12-24)
+
+- Portada nueva: banner propio (claro y oscuro), insignias (release, DOI de todas las versiones, CI, cifras verificadas, marco v34, SSRN, licencias), índice rápido, resumen de 30 segundos y **mapa de evidencia** con el estado de cada hipótesis tal como lo reportan las auditorías y preregistros. Ninguna cifra ni veredicto cambia.
+- Tres figuras nuevas en `figures/readme/`, generadas desde datos versionados por `generar_figuras_readme.py` (reproducibles byte a byte): distribución de `d` por dominio de la corrida única de b(t) (`reconstruction_real/data/bt/corrida/por_nodo.csv`), composición de la tela (`claims.yaml`) y releases de 2026 con DOI.
+- La cabecera pierde el DOI en texto plano (pasa a insignia); sigue declarando `v2.9.0`, como pide la prueba de metadatos.
+- Sección en inglés: se retira «Layer 5 — Simatic cloth», que contradecía al propio README (la vista cimática es una analogía de forma, no una capa de la teoría).
+
 ### Reorganización de la SNT: mapa de estatus (borrador, 2026-12-23)
 
 - `docs/REORGANIZACION_SNT_2026-12-23.md`: clasifica cada pieza de la teoría en núcleo, abierta o retirada, con su evidencia y sus límites, los antecedentes bibliográficos y las decisiones pendientes del autor. No cambia el marco v34, ninguna etiqueta ni ningún resultado.

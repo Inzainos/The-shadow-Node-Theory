@@ -1,8 +1,73 @@
-# Shadow Node Theory (SNT) · v2.9.0 · DOI (todas las versiones) https://doi.org/10.5281/zenodo.19027089
+# Shadow Node Theory (SNT) · v2.9.0
 
-[![Release](https://img.shields.io/badge/release-v2.9.0-6f42c1)](CHANGELOG.md)
-[![Marco teórico](https://img.shields.io/badge/marco-v34-0e8a8a)](papers/marco_teorico.md)
-[![Python CI](https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/readme/banner_dark.svg">
+    <img src="figures/readme/banner_light.svg" alt="Shadow Node Theory: un hub y un nodo en órbita; R(t) = a·t^b, ACO-A y tela de incertidumbre" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="CHANGELOG.md"><img alt="Release" src="https://img.shields.io/badge/release-v2.9.0-6f42c1"></a>
+  <a href="https://doi.org/10.5281/zenodo.19027089"><img alt="DOI (todas las versiones)" src="https://zenodo.org/badge/DOI/10.5281/zenodo.19027089.svg"></a>
+  <a href="https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml"><img alt="Python CI" src="https://github.com/Inzainos/The-shadow-Node-Theory/actions/workflows/python-package-conda.yml/badge.svg"></a>
+  <a href="reconstruction_real/claims.yaml"><img alt="Cifras del README verificadas en CI" src="https://img.shields.io/badge/cifras_del_README-verificadas_en_CI-2ea44f"></a>
+  <a href="papers/marco_teorico.md"><img alt="Marco teórico" src="https://img.shields.io/badge/marco-v34-0e8a8a"></a>
+  <a href="https://ssrn.com/abstract=6418778"><img alt="SSRN" src="https://img.shields.io/badge/SSRN-6418778-1f6feb"></a>
+  <a href="LICENSE"><img alt="Licencias" src="https://img.shields.io/badge/licencias-MIT_%C2%B7_CC_BY_4.0_%C2%B7_CC_BY--NC_4.0-555"></a>
+</p>
+
+<p align="center">
+  <a href="#qué-es-snt-capas-y-fórmulas">Qué es</a> ·
+  <a href="#mapa-de-evidencia">Mapa de evidencia</a> ·
+  <a href="#números-clave-v290">Números clave</a> ·
+  <a href="#reproducir">Reproducir</a> ·
+  <a href="#zenodo-y-ssrn">Citar</a> ·
+  <a href="#what-is-snt-layers-and-formulas">English</a>
+</p>
+
+> **En 30 segundos.** SNT compara la escala de un hub con la de un nodo, `R(t) = hub / nodo`, y resume la
+> trayectoria con `R(t) = a·t^b`. Es un **marco descriptivo**, no una ley universal ni un predictor validado:
+> cada hipótesis se preregistra, se corre una vez y se reporta pase lo que pase, incluidas las que no se sostienen.
+
+## Mapa de evidencia
+
+Estado de cada hipótesis según las auditorías y preregistros del repo. El detalle y las salvedades están en
+[Postura de evidencia](#postura-de-evidencia-auditoría-de-la-teoría-2026-12-08).
+
+| Hipótesis | Estado | Alcance |
+|---|---|---|
+| `b` decae con la madurez del nodo (H-bt1) | ![Respaldada](https://img.shields.io/badge/-respaldada-2ea44f) | 6 de 7 dominios; no es general ([adenda 2](reconstruction_real/preregistro/ADENDA2_BT_RESULTADO_2026-12-15.md)) |
+| El retador abrupto gana terreno más rápido (disparadores a ciegas) | ![Respaldada](https://img.shields.io/badge/-respaldada-2ea44f) | Pregunta estrecha, n = 8 |
+| El ritmo `d` distingue dominios mejor que `b` (H-bt2) | ![No respaldada](https://img.shields.io/badge/-no_respaldada-cf222e) | Clasifica peor que `b` |
+| Fricción `φ` → `b` | ![No respaldada](https://img.shields.io/badge/-no_respaldada-cf222e) | `φ` queda sin soporte empírico |
+| `b ≥ 1` como régimen superlineal | ![No respaldada](https://img.shields.io/badge/-no_respaldada-cf222e) | Error de selección AIC alto |
+| El signo de `b` predice la dirección futura (H3-E, H3-BIS retro) | ![No respaldada](https://img.shields.io/badge/-no_respaldada-cf222e) ![No concluyente](https://img.shields.io/badge/-no_concluyente-8c959f) | Por debajo de la clase mayoritaria |
+| Pruebas prospectivas (H3 de Estado, H3-BIS-P, H3-E-P, ACO-A) | ![Pendiente](https://img.shields.io/badge/-pendiente-0969da) | Ventanas de 2026–2027 |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/readme/bt_d_por_dominio_dark.svg">
+    <img src="figures/readme/bt_d_por_dominio_light.svg" alt="Distribución del ritmo d por dominio en la corrida única de b(t): 446 de 588 nodos con d menor que cero; en PIB de EE.UU. la mediana es positiva" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/readme/tela_composicion_dark.svg">
+    <img src="figures/readme/tela_composicion_light.svg" alt="Tela integrada: 740 trayectorias, 699 series reales (B 446, E3 234, ACO 18, G 1) y 41 sombras" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/readme/releases_2026_dark.svg">
+    <img src="figures/readme/releases_2026_light.svg" alt="Releases de 2026 con DOI de Zenodo, de V2.2 en marzo a v2.9.0 en diciembre" width="100%">
+  </picture>
+</p>
+
+<sub>Las figuras de esta portada se generan desde los CSV versionados con
+[`figures/readme/generar_figuras_readme.py`](figures/readme/generar_figuras_readme.py).</sub>
+
+---
+
 
 **Shadow Node Theory** estudia trayectorias relativas entre un hub y un nodo.
 Su objeto empírico es la razón `R(t) = métrica_del_hub / métrica_del_nodo`,
@@ -64,10 +129,7 @@ Tela integrada de 740 trayectorias con 699 series reales versionadas y 41 sombra
 `φ: 𝒞 × T → ℝ⁺`
 
 **Layer 4 — Uncertainty cloth**
-Integrated cloth of 740 trajectories
-
-**Layer 5 — Simatic cloth**
-Cymatic representation of resonance patterns
+Integrated cloth of 740 trajectories (699 real versioned series and 41 shadows). The cymatic view of the cloth is a shape analogy, not a layer of the theory.
 
 **Utility:** descriptive diagnosis of relative drift, regime change detection, and uncertainty quantification.
 
