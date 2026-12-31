@@ -37,10 +37,24 @@ Son los términos contra los que se definen los B. Sin ellos, los B quedan colga
 | **Hub** | Nodo dominante que absorbe la energía productiva residual de los nodos sombra y aumenta su masa gravitacional. | no | `README.md:313`; manuscritos v22/v23 **(Drive)** |
 | **Nodo sombra** | Producción extraída sistemáticamente por un hub, con divergencia progresiva. **Tres sentidos conviven** (ver §6): extracción (v2), proyección Π_θ(𝒞) (v34, Axioma 0.2) y ampliado a entidad/contrato/norma/ausencia de protocolo (docs Ueno). | no | `README.md:314`; `papers/marco_teorico.md` (v34, Axioma 0.2) |
 | **R(t)** | Razón hub/nodo en el tiempo; ley de potencia `R(t) = a·t^b`. | sí (con las salvedades de autocorrelación de `README.md` y `reconstruction_real/audits/`) | `AGENTS.md`; `README.md` |
-| **b** | Exponente de R(t). b > 0 satelización; b < 0 convergencia/leapfrog. | sí (ídem) | `README.md` |
+| **b** | Exponente de R(t). b > 0 satelización; b < 0 convergencia/leapfrog. **Esa lectura solo vale si pasa la regla R-CSA** (§2.1); sin control sin arista, b se reporta como descriptor de la deriva de R. | sí (ídem) | `README.md`; regla R-CSA (2026-12-30) |
 | **Δ / ACO-A** | Capa de colapso orbital acoplado: `A(τ) = c·τ^Δ`, absorción posterior al colapso. | sí, descriptivo; la prueba prospectiva está en curso | `papers/SNT_Colapso_Acoplado.md`; `README.md` |
 | **Tela de incertidumbre / Axioma 0** | Lienzo del cubo 𝒞(u, m, τ): m = R, τ = fase normalizada, **u = NULL en todos los dominios**; φ postulado. 740 trayectorias (699 reales + 41 sombras). | sí (reproducible; no es clasificador fiable de dominio) | `papers/marco_teorico.md`; `reconstruction_real/data/tela_de_incertidumbre.csv` |
 | **Nivel Exógeno** | El literal «Nivel Exógeno» no existe en el repo; el README usa «E Exógeno» (nivel E). | — | `README.md` |
+
+### 2.1 Regla R-CSA (control sin arista)
+
+Aprobada por el autor el 2026-12-30 (18:10, hora de Tlaxcala). Origen: el estudio de los 6 hubs de npm y su placebo y control, donde H1 y H2 de debug se retiraron porque paquetes **sin la arista** mostraban el mismo b.
+
+1. **Ningún b > 0 se lee como satelización, ni ningún Δb como efecto de un evento, sin un control sin la arista.** El control usa el **mismo hub** (mismo numerador de R) y nodos que **no** tienen la arista que se estudia, emparejados por edad y tamaño, sorteados con semilla fija y de una fuente declarada antes de mirar.
+2. **La comparación que cuenta es nodo contra control**, no b contra 0. La hipótesis se respalda solo si el nodo supera a su control en la dirección predicha, con la prueba y el umbral fijados en el preregistro.
+3. **Antes y después se miden con la misma longitud** de tramo (o con t continuo), nunca con tramos de longitudes distintas y t reiniciado.
+4. **Todo efecto atribuido a un evento lleva placebo:** las mismas unidades con fechas falsas sin evento, cuya ventana posterior no contenga el evento real.
+5. **La interpretación de cada combinación de resultados se escribe antes de correr**, en el preregistro.
+6. **Si no hay control posible**, el resultado se reporta como descriptivo: «R creció con exponente b», sin las palabras satelización, absorción o colapso como explicación.
+7. **Los resultados ya publicados no se reescriben en silencio:** se revisan uno por uno con el inventario de sesgo de control (2026-12-30) y cada cambio queda en el CHANGELOG con su motivo.
+
+**Excepciones:** pruebas cuyo resultado ya es negativo o que ya tienen un control equivalente (redes revueltas en el paper genómico v3, línea base fuera de muestra en H3-E y H3-BIS) no necesitan repetirse.
 
 ### Decaimiento — tres sentidos, no mezclar
 
